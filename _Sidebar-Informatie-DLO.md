@@ -1,5 +1,3 @@
-In Project Tech werk je aan de onderstaande competenties en bijbehorende leerdoelen.
-
 # Competenties
 ## A. Oriënteren en begrijpen
 * Kiest en verantwoordt passende technische oplossingen bij het ontwerpprobleem
