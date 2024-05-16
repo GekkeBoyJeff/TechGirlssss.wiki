@@ -20,7 +20,8 @@
 
 ### Mindmap 
 
-![mindmap](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/db41f639-928c-4706-9e00-920abb1d662a)
+![mindmap](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/1648b850-84fa-47d4-b777-54b5d77e3250)
+
 
 
 
