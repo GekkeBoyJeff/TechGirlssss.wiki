@@ -1,23 +1,15 @@
 # Welcome to the TechGirlssss wiki!
 
-## Opdracht week 1:
+## Voortgang week 1
 
-1. Denk na over een concept voor de matching site. Wie ga je matchen met wie of wat? Kun je een creatieve manier bedenken, om matches tot stand te brengen? Brainstorm over een aantal mogelijkheden. Door welke bestaande concepten kun je je laten inspireren? Documenteer je onderzoek op je wiki en kies vervolgens een concept uit om verder uit te werken.
-2. Denk na over je doelgroep. Wat zijn dit voor mensen, wat vinden ze leuk en wat voor functionaliteit verwachten ze? Wat zijn hun wensen en uitdagingen? Misschien kun je een aantal mensen interviewen of online informatie vinden over deze groep. Documenteer je onderzoek wederom op de wiki.
-3. Beschrijf op je wiki een aantal (ongeveer 5) [Job Stories](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) op om ideeën te genereren over de functionaliteit die nodig is op je matching site. Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken.
-4. Werk de gekozen job story op je wiki verder uit door hier een [requirements list](https://cmdmethods.nl/cards/stepping-stones/requirements-list) voor op te stellen.
-5.  ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/stepping-stones/design-specification) om een idee te krijgen van het gebruikers interface.
+Wij zijn samen gaan zitten om te brainstormen voor ons concept. Wij hadden aan het begin van het project een soort idee van een project bedacht, echter hebben wij dat bij onze eerste samenwerk sessie verder verwerkt.
 
+![afbeelding 1](https://private-user-images.githubusercontent.com/118111104/331164889-1648b850-84fa-47d4-b777-54b5d77e3250.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTU4NjEwMzYsIm5iZiI6MTcxNTg2MDczNiwicGF0aCI6Ii8xMTgxMTExMDQvMzMxMTY0ODg5LTE2NDhiODUwLTg0ZmEtNDdkNC1iNzc3LTU0YjVkNzdlMzI1MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNTE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDUxNlQxMTU4NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zMDFjZTVmOTc5MjY0NDA2MjFjN2VhN2VkODQ5OGJlNzNhN2Q0MjFlNWY2NjNjMzRiYTcxZTMzMzhkYjJhYjQyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.unDvlQK8_3iTSDZ5OqJ115tHuPc0ud92NTMDjNqIcK0)
 
-## Onze ideeën:
+In [afbeelding 1] hierboven kun je zien dat wij hebben onderzocht wat wij konden verwerken in ons concept. Hierbij ben ik de groene kleur en is te zien dat ik mij heb gefocust op persoonlijke voorkeuren / profieleigenschappen. Hiervoor heb ik dating apps als inspiratie gebruikt omdat de essentie van matchen daarin voorkomt. 
 
-* Met voorkeur: (tracker gaming platform waarop je je games kan toevoegen (die je speelt) en kan matchen met anderen op basis van games dat je speelt).
-* Tinder met vakantiebestemmingen
-* MovieDB: welke films/series zijn interessant op basis van jouw kijklijst.
-* Rijksmuseum: welke museumstukken vind jij interessant?
+Wat heb ik gedaan?
+Welke keuzes heb ik gemaakt
+Waarom heb ik deze keuzes gemaakt.
 
-## Ons concept
-
-
- 
-
+* we hebben gebruikersbelangen opgesteld, namelijk: afstand, aantal mensen etc (kijk naar afbeelding)
