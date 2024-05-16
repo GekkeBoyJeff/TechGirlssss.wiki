@@ -1,12 +1,20 @@
-# Voortgang 
+# Voortgang week 1
 
-## Voortgang week 1
+## Conceptontwikkeling
 
-Wij zijn samen gaan zitten om te brainstormen voor ons concept. Wij hadden aan het begin van het project een soort idee van een project bedacht, echter hebben wij dat bij onze eerste samenwerk sessie verder verwerkt.
+We zijn gestart met een gezamenlijke brainstormsessie om ons initiële projectidee verder te verfijnen. De mindmap hieronder visualiseert onze belangrijkste concepten en gebruikersdoelen:
 
 ![afbeelding die een mindmap toont voor het matchen](https://private-user-images.githubusercontent.com/118111104/331164889-1648b850-84fa-47d4-b777-54b5d77e3250.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTU4NjEwMzYsIm5iZiI6MTcxNTg2MDczNiwicGF0aCI6Ii8xMTgxMTExMDQvMzMxMTY0ODg5LTE2NDhiODUwLTg0ZmEtNDdkNC1iNzc3LTU0YjVkNzdlMzI1MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNTE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDUxNlQxMTU4NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zMDFjZTVmOTc5MjY0NDA2MjFjN2VhN2VkODQ5OGJlNzNhN2Q0MjFlNWY2NjNjMzRiYTcxZTMzMzhkYjJhYjQyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.unDvlQK8_3iTSDZ5OqJ115tHuPc0ud92NTMDjNqIcK0)
 
-In de afbeelding hierboven hierboven kun je zien dat wij gebruikersdoelen hebben onderzocht wat wij konden verwerken in ons concept. Hierbij ben ik de groene kleur en is te zien dat ik mij heb gefocust op persoonlijke voorkeuren / profieleigenschappen. Hiervoor heb ik dating apps als inspiratie gebruikt omdat de essentie van matchen daarin voorkomt. 
+Mijn focus lag op het onderzoeken van persoonlijke voorkeuren en profieleigenschappen. Ik heb inspiratie gehaald uit dating apps, aangezien de essentie van matchen daarin centraal staat
+
+
+***
+
+
+## Development iteraties
+
+### Basis Website Structuur
 
 Het is van belang dat gebruikers werkelijk een website hebben om door te kunnen navigeren. Daarom ben ik begonnen met het opzetten van een basis van de website.
 
@@ -38,12 +46,24 @@ app.listen(port, function () {
 
 Hierboven zie je een basis van de Express structuur die ik heb opgezet. inclusief wat standaard HTMl code in de EJS templating engine. Ik heb partials en pages in mappen onder verdeeld.
 
-Dit vond ik echter nog niet goed genoeg dus heb ik layout en router functionaliteit toegevoegd.
+De basisstructuur omvat:
+
+* app.js: Hoofdbestand voor configuratie en routes.
+* public/: Statische bestanden (CSS, afbeeldingen, etc.).
+
+## layout en router functionaliteit
+Hetgene hierboven was echter nog niet goed genoeg omdat het in grote projecten te rommelig en slecht te onderhouden wordt dus heb ik layout en router functionaliteit toegevoegd.
+
+toegevoegde structuur:
+
+* views/pages/: EJS templates voor individuele pagina's.
+* views/partials/: Herbruikbare EJS componenten (header, footer, etc.).
+
 
 in app.js heb ik de volgende wijzigingen toegepast:
 ![Hierin zie je wijzigingen die ik in app.js heb aangebracht. Met name het toevoegen van de layout en het verplaatsen van de routes naar een ander bestand dat hieronder word laten zien](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/af108851-f895-42b7-8ac4-5f83e62fbee4)
 
-mijn routes heb ik dus verplaatst naar een ander bestand. Verder heb ik het bestand aangevuld met extra routes
+mijn routes heb ik dus verplaatst naar een ander bestand. Verder heb ik het bestand aangevuld met extra routes en een title attribuut die in de head van iedere pagina word geladen.
 ```routes.js
 export default function (app) {
     app.get('/', async (req, res) => {
@@ -70,15 +90,164 @@ export default function (app) {
 }
 ```
 
+Verder heb ik in het layout bestand de plekken aangegeven waarin de andere templates moeten worden ingeladen.
+```default.ejs
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('../partials/head'); %>
+</head>
+<body>
+    <%- include('../partials/header'); %>
+    <main>
+        <%- body %>
+    </main>
+    <%- include('../partials/footer'); %>
+</body>
+</html>
+```
+
+Hierdoor kan mijn index.ejs zo klein zijn als het voorbeeld hieronder en hoef ik niet elke keer hetzelfde opnieuw dezelfde code toe te voegen.
+```index.ejs
+<section>
+    <h1>Home</h1>
+</section>
+```
+
+### mongoDB, route addon & static css
+
+Ik heb standaard CSS toegevoegd maar dat mag later worden vervangen. Dit maakte ik om te te testen of het stijlbestand goed werd ingeladen.
+
+Verder was ik begonnen met het maken van een database connectie.
+
+Hiervoor heb ik een functie aangemaakt die word uitgevoerd zodra de app start.
+```app.js
+import connectDB from "./config/db.js"
+
+dotenv.config()
+
+	@@ -17,4 +18,9 @@ routes(app)
+
+app.listen(port, function () {
+    console.log(`De app werkt op http://localhost:${port}`)
+    try {
+        connectDB();
+    } catch (err) {
+        console.error(err.message);
+    }
+});
+```
+
+Zoals je ziet heb ik een try-catch methode gebruikt om te zorgen dat de app niet crashed als het fout gaat. 
+
+```db.js
+import mongoose from "mongoose"
+import dotenv from 'dotenv'
+
+dotenv.config()
+
+export default function connectDB() {
+    const url = process.env.mongoURI
+
+    try {
+        mongoose.connect(url);
+    } catch (err) {
+        console.error(err.message);
+        process.exit(1);
+    }
+    const dbConnection = mongoose.connection;
+    dbConnection.once("open", (_) => {
+        console.log(`Database connected: ${url}`);
+    });
+
+    dbConnection.on("error", (err) => {
+        console.error(`connection error: ${err}`);
+    });
+    return;
+}
+
+```
+
+
+***
+
+Ik heb scripts toegevoegd aan iedere route, dit omdat we wellicht scripts zullen moeten inladen voor later en omdat ik wou leren omgaan met het meegeven van parameters
+
+```routes.jsexport default function (app) {
+    app.get('/', async (req, res) => {
+        res.render('pages/index', { title: 'Home of techGirlsss', layouts: 'default.ejs', script: ['script', 'test'] },)
+    })
+
+    app.get('/login', async (req, res) => {
+        res.render('pages/login', { title: 'Login', script: null })
+    })
+    // ... andere routes 
+```
+
+In default.ejs zie je hoe dit uiteindelijk werkt:
+```default.ejs
+</head>
+<body>
+    <%- include('../partials/header'); %>
+    <main>
+        <%- body %>
+    </main>
+    <%- include('../partials/footer'); %>
+    <% if (script) { %>
+        <% script.forEach(function(scripts) { %>
+            <script src="/js/<%= scripts %>.js"></script>
+        <% }) %>
+    <% } %>
+</body>
+</html>
+```
+In de code hierboven zie je hoe ik een forEach functie heb geschreven die elke script inlaadt (als er een script is meegegeven). Dit doe ik expres onderaan mijn body zodat javascript pas inlaadt nadat mijn DOM is geladen.
+
+***
+
+Toen ik met mongoose aan de slag ging wou ik het expres stuk laten lopen om de foutafhandeling goed te laten verlopen. Ik kwam erachter dat mongoose.connect een promise returnd en dus niet goed word afgehandeld met behulp van een try-catch (binnenin app.js) dus heb ik dit herschreven. ik heb de try-catch in app.js weg gehaald en heb de mongoDB connectie verbeterd. Ook heb ik een import weg gehaald omdat ik erachter kwam dat ik dotenv al in app.js import en dus in het gehele project kan gebruiken.
+
+```db.js
+import mongoose from "mongoose"
+
+export default async function connectDB(url = process.env.mongoURI || null) {
+    if (!url) {
+        console.log("Geen MONOGO_URI gevonden in .env bestand. Voeg deze toe en probeer opnieuw.");
+        return
+    }
+
+    const dbConnection = mongoose.connection
+    dbConnection.on("error", (err) => {
+        console.log(`connection error: ${err}`)
+    })
+
+    dbConnection.once("open", (_) => {
+        console.log(`Database connected: ${url}`)
+    })
+
+    try {
+        await mongoose.connect(url);
+    } catch (err) {
+        console.log(`Error connecting to the database: ${err}`);
+    }
+}
+```
+
+
+
 Hiervoor heb ik de volgende bronnen gebruikt:
-* https://colinmackay.scot/tag/express-ejs-layouts/
-* https://github.com/soarez/express-ejs-layouts
-* https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-3-adding-the-ejs-partials-to-views
+- [Express ejs layouts](https://colinmackay.scot/tag/express-ejs-layouts/)
+- [Express ejs layouts](https://github.com/soarez/express-ejs-layouts)
+- [Express ejs partials & views](https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-3-adding-the-ejs-partials-to-views)
+- [Express best practices file structure](https://srobbin01.medium.com/node-express-js-project-structure-best-practice-starter-kit-2292364625d3)
 
-### Competentie 
+### Competenties
 
-> Verbeelden en conceptualiseren
-* Vertaalt het belang van eindgebruikers naar ideeën en concepten.
+1. **Verbeelden en conceptualiseren**
+* Concept opstellen aan de hand van vooronderzoek en een mindmap
+
+2. **Prototype en uitwerken**
+* Het uitwerken van codes en daarop itereren om kwaliteit te waarborgen.
 
 
 ***
