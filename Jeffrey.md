@@ -13,17 +13,13 @@ Het is van belang dat gebruikers werkelijk een website hebben om door te kunnen 
 ```app.js
 import express from 'express'
 import dotenv from 'dotenv'
-import routes from './routes/routes.js'
-import expressLayouts from 'express-ejs-layouts'
 dotenv.config()
 
 const app = express()
 const port = process.env.port
 
 app.set('view engine', 'ejs')
-app.set('layout', 'layouts/default');
 app.use(express.static('public'))
-app.use(expressLayouts)
 
 app.get('/', async (req, res) => {
     res.render('pages/index');
@@ -32,12 +28,66 @@ app.get('/', async (req, res) => {
 app.get('/about', async (req, res) => {
     res.render('pages/about');
 });
-routes(app)
 
 app.listen(port, function () {
     console.log(`Example app listening on port http://localhost:${port}`)
+});
 ```
 
+![image](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/893626a5-aa01-4f8f-891e-39ffc1a11e40)
+
+Hierin zie je een basis van de Express structuur die ik heb opgezet. inclusief wat standaard HTMl code in de EJS templating engine. Ik heb partials en pages in mappen onder verdeeld.
+
+Dit vond ik echter nog niet goed genoeg dus heb ik layout en router functionaliteit toegevoegd.
+
+in app.js heb ik het volgende:
+```app.js
+app.get('/', async (req, res) => {
+    res.render('pages/index');
+});
+
+app.get('/about', async (req, res) => {
+    res.render('pages/about');
+});
+```
+Vervangen met
+```app.js
+import routes from './routes/routes.js'
+import expressLayouts from 'express-ejs-layouts'
+
+app.set('layout', 'layouts/default');
+
+app.use(expressLayouts)
+
+routes(app)
+```
+
+mijn routes heb ik dus verplaatst naar een ander bestand. Verder heb ik het bestand aangevuld met extra routes
+```routes.js
+export default function (app) {
+    app.get('/', async (req, res) => {
+        res.render('pages/index', { title: 'Home of techGirlsss', layouts: 'default.ejs' },)
+    })
+
+    app.get('/login', async (req, res) => {
+        res.render('pages/login', { title: 'Login' })
+    })
+
+    app.get('/register', async (req, res) => {
+        res.render('pages/register', { title: 'Register' })
+    })
+
+    app.get('/about', async (req, res) => {
+        res.render('pages/about', { title: 'About' })
+    }
+    )
+
+    app.get('/contact', async (req, res) => {
+        res.render('pages/contact', { title: 'Contact' })
+    }
+    )
+}
+```
 
 ### Competentie 
 
