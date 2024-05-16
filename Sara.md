@@ -10,3 +10,7 @@ Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
 
 Welke feedbackvragen heb ik?
 Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+# voortgang concept bedenken (week 4)
+
+Ik en mijn teamleden zijn samen gaan zitten
