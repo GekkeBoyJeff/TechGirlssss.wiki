@@ -1,6 +1,6 @@
 # 👩🏼‍💻👾 
 
-## Week 5
+## ~ Week 5 ~
 
 Deze week zijn we begonnen met het concretiseren van ons concept. Dit hebben we gedaan door samen te brainstormen over gerelateerde onderwerpen die met kunst te maken hebben, en met wie of wat er gematched gaat worden. De brainstorm heeft geleid tot het volgende concept, in het kort: De gebruiker matchen aan een creatieve workshop of evenement op basis van zijn/haar kunstintresses. 
 
