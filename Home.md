@@ -1,4 +1,6 @@
-Welcome to the TechGirlssss wiki!\
+# Welcome to the TechGirlssss wiki!
+
+## Opdracht week 1:
 
 1. Denk na over een concept voor de matching site. Wie ga je matchen met wie of wat? Kun je een creatieve manier bedenken, om matches tot stand te brengen? Brainstorm over een aantal mogelijkheden. Door welke bestaande concepten kun je je laten inspireren? Documenteer je onderzoek op je wiki en kies vervolgens een concept uit om verder uit te werken.
 2. Denk na over je doelgroep. Wat zijn dit voor mensen, wat vinden ze leuk en wat voor functionaliteit verwachten ze? Wat zijn hun wensen en uitdagingen? Misschien kun je een aantal mensen interviewen of online informatie vinden over deze groep. Documenteer je onderzoek wederom op de wiki.
@@ -7,7 +9,7 @@ Welcome to the TechGirlssss wiki!\
 5.  ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/stepping-stones/design-specification) om een idee te krijgen van het gebruikers interface.
 
 
-Onze ideeën:
+## Onze ideeën:
 
 * Met voorkeur: (tracker gaming platform waarop je je games kan toevoegen (die je speelt) en kan matchen met anderen op basis van games dat je speelt).
 * Tinder met vakantiebestemmingen
