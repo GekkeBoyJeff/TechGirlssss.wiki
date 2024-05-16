@@ -8,8 +8,12 @@ Wij zijn samen gaan zitten om te brainstormen voor ons concept. Wij hadden aan h
 
 In [afbeelding 1] hierboven kun je zien dat wij hebben onderzocht wat wij konden verwerken in ons concept. Hierbij ben ik de groene kleur en is te zien dat ik mij heb gefocust op persoonlijke voorkeuren / profieleigenschappen. Hiervoor heb ik dating apps als inspiratie gebruikt omdat de essentie van matchen daarin voorkomt. 
 
+
+```
 Wat heb ik gedaan?
 Welke keuzes heb ik gemaakt
 Waarom heb ik deze keuzes gemaakt.
 
 * we hebben gebruikersbelangen opgesteld, namelijk: afstand, aantal mensen etc (kijk naar afbeelding)
+```
+
