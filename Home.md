@@ -24,8 +24,9 @@
 
 ### Doelgroep
 
-### Job stories 
-**1. Voorkeuren aangeven**
+### Job stories (functionaliteiten)
+**1. Voorkeuren aangeven **
+
 Wanneer ik tijd heb om aan kunstactiviteiten deel te nemen, wil ik mijn voorkeuren kunnen aangeven.
 
 Wil ik gematcht worden aan evenementen en workshops die aansluiten bij mijn specifieke interesses.
