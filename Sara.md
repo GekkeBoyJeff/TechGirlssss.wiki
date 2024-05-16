@@ -21,5 +21,5 @@ Wij hebben beide competenties gebruikt, **oriënteren en begrijpen & verbeelden 
 
 
 
-Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn maar misschien niet haalbaar zijn.
-* Aan de hand van 
+Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn maar misschien niet haalbaar zijn:
+* Aan de hand van de gebruiker hun persoonlijke voorkeuren zijn er workshop/evenementen voorgesteld en kunnen groepen gevormd worden met mensen met dezelfde voorkeuren.
