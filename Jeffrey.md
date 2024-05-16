@@ -427,7 +427,10 @@ export async function registerUser(req, res) {
 }
 ```
 
-Hiervoor heb ik de volgende bronnen gebruikt om goede code standaarden te hanteren en te leren:
+
+***
+
+Voor de code, structuur en technieken die ik deze week heb opgezet heb ik de volgende bronnen gebruikt om goede code standaarden te hanteren en te leren: <a id="bronnen"></a>
 - [Express ejs layouts](https://colinmackay.scot/tag/express-ejs-layouts/)
 - [Express ejs layouts](https://github.com/soarez/express-ejs-layouts)
 - [Express ejs partials & views](https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-3-adding-the-ejs-partials-to-views)
@@ -441,16 +444,13 @@ Hiervoor heb ik de volgende bronnen gebruikt om goede code standaarden te hanter
 
 A. Orienteren & begrijpen
 * Het oplossen van <a href="#mongooseProblem1">code problemen</a> en onderbouwd waarom dit veranderd is
+* Het kiezen van verantwoorde technische oplossingen door middel van onderzoek. Zie <a href="#bronnen">bronnen</a>
 
 B. **Verbeelden en conceptualiseren**
 * Concept opstellen aan de hand van vooronderzoek en een <a href="#Conceptontwikkeling">mindmap</a> 
 
-
 C. **Prototype en uitwerken**
-* Het uitwerken van codes en daarop itereren om kwaliteit te waarborgen. <a href="#iteratieslag-1">iteratieslagen</a>
-
-
-
+* Het uitwerken van technisch uitdagende code om kwaliteit te waarborgen. <a href="#iteratieslag-1">iteratieslagen</a> 
 
 ***
 
