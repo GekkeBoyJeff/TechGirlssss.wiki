@@ -30,7 +30,7 @@ Wanneer ik tijd heb om aan kunstactiviteiten deel te nemen, wil ik mijn voorkeur
 
 Wil ik gematcht worden aan evenementen en workshops die aansluiten bij mijn specifieke interesses.
 
-Zodat ik mijn passie voor kunst verder kan ontwikkelen en genieten van relevante activiteiten.
+Zodat ik mijn passie voor kunst verder kan ontwikkelen en geïnspireerd word door relevante activiteiten.
 
 **2. Beschikbaarheid**
 
