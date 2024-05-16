@@ -5,11 +5,7 @@
 Deze week zijn we begonnen met het concretiseren van ons concept. Dit hebben we gedaan door samen te brainstormen over gerelateerde onderwerpen die met kunst te maken hebben, en met wie of wat er gematched gaat worden. De brainstorm heeft geleid tot het volgende concept, in het kort: De gebruiker matchen aan een creatieve workshop of evenement op basis van zijn/haar kunstintresses. 
 
 ### Oriënteren en begrijpen
-In welke onderwerpen (technisch/visual/_interactie_
-***
-
-***
-) heb je je deze week verdiept?
+In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdiept?
 
 We hebben nagedacht over, hoe gebruikers zullen interacteren met onze app, met extra aandacht voor hun voorkeuren. Dit betekent dat gebruikers hun interesses kunnen aangeven, zodat we workshops en evenementen kunnen aanbieden die daarbij passen. We hebben als team wat vragen opgesteld die gebruikers bij registratie of in het account zullen beantwoorden zodat we een idee krijgen van hun kunstinteresses. 
 
