@@ -451,6 +451,9 @@ B. **Verbeelden en conceptualiseren**
 
 C. **Prototype en uitwerken**
 * Het uitwerken van technisch uitdagende code om kwaliteit te waarborgen. <a href="#iteratieslag-1">iteratieslagen</a> 
+* Ik heb een functioneel prototype van de website <a href="#Basis-Website-Structuur">opgezet</a> met behulp van Express, EJS en basis HTML/CSS. 
+* De implementatie van layouts, <a href="#layout-en-router-functionaliteit">router</a> functionaliteit en een 404-handler toont aan dat ik best practices toepas om de kwaliteit en gebruikersvriendelijkheid van het prototype te waarborgen.
+* De implementatie van <a href="#Registratie-functionaliteit">registratiefunctionaliteit</a> met MongoDB, Mongoose en een gebruikersmodel toont aan dat ik in staat ben om complexe functies te realiseren
 
 ***
 
