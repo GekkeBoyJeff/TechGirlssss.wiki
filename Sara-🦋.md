@@ -10,7 +10,7 @@ In het kort: gebruikers laten matchen met passende workshops & evenementen aan d
 Wij hebben samen onderzoek gedaan naar vragen die handig zijn om te stellen tijdens het inlog proces van de gebruiker. Tijdens dit proces is het belangrijk dat er een goed beeld wordt gemaakt van de gebruiker en op basis daarvan passende workshops of evenementen worden getoond op de gebruiker zijn scherm. 
 
 Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn maar misschien niet haalbaar zijn:
-* Op basis van de persoonlijke voorkeuren van de gebruiker worden er suggesties gegeven van evenementen & workshops waarbij er groepen aanbevolen worden met dezelfde voorkeuren. 
+* Op basis van de persoonlijke voorkeuren van de gebruiker worden er suggesties gegeven van evenementen & workshops waarbij er groepen van gebruikers aanbevolen worden met dezelfde voorkeuren. 
 * Interactie hebben met andere gebruikers
-* Zelf evenementen bedenken en groepen vormen.
+* Zelf evenementen bedenken en groepen creëren.
 
