@@ -25,35 +25,35 @@
 ### Doelgroep
 
 ### Job stories 
-1.
+**1. Voorkeuren aangeven**
 Wanneer ik tijd heb om aan kunstactiviteiten deel te nemen, wil ik mijn voorkeuren kunnen aangeven.
 
 Wil ik gematcht worden aan evenementen en workshops die aansluiten bij mijn specifieke interesses.
 
 Zodat ik mijn passie voor kunst verder kan ontwikkelen en genieten van relevante activiteiten.
 
-2.
+**2. Beschikbaarheid**
 Wanneer ik mijn agenda plan, wil ik kunnen aangeven wanneer ik beschikbaar ben voor kunstgerelateerde activiteiten.
 
 Wil ik gematcht worden aan evenementen en workshops die plaatsvinden op momenten dat ik vrij ben.
 
 Zodat ik mijn tijd effectief kan besteden aan activiteiten die ik leuk vind en die passen binnen mijn planning.
 
-3.
+**3. Evenement organiseren**
 Wanneer ik een kunstevenement organiseer, wil ik mijn evenement kunnen promoten op het platform.
 
 Wil ik een breder publiek kunnen bereiken en mijn evenement laten opvallen tussen andere kunstactiviteiten.
 
 Zodat ik meer deelnemers kan aantrekken en mijn evenement succesvol kan maken.
 
-4.
+**4. Recensies en beoordelingen**
 Wanneer ik een keuze maak uit verschillende kunstactiviteiten, wil ik recensies en beoordelingen kunnen lezen van eerdere deelnemers.
 
 Wil ik een weloverwogen beslissing kunnen nemen bij het kiezen van een evenement of workshop.
 
 Zodat ik mijn ervaring kan verbeteren door te leren van de ervaringen van anderen en kan deelnemen aan activiteiten die goed worden beoordeeld.
 
-5.
+**5. In contact komen**
 Wanneer ik mijn passie voor kunst wil delen en in contact wil komen met kunstliefhebbers, wil ik de mogelijkheid hebben om deel te nemen aan workshops waar ik anderen met dezelfde interesses kan ontmoeten.
 
 Wil ik de kans krijgen om mijn ervaringen en ideeën te delen en nieuwe connecties te maken binnen een community
