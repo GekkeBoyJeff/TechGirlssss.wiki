@@ -1,1 +1,80 @@
-One of the girls, slay
+### Inleiding
+
+Wiki met verslag van mijn persoonlijke voortgang m.b.t. de CMD competenties per week tijdens het blok TECH(Jaar 2, Blok 4).
+
+# Week 4
+
+## Verslag 
+
+Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
+
+**A. Oriënteren en begrijpen**
+
+* Ik heb mij thuis en buiten de lessen om weer meer verdiept in JavaScript om dit weer op te halen en ook ben ik over de eerdere lesstof en opdrachten gegaan.
+
+**B. Verbeelden en conceptualiseren**
+
+* Mijn het team hebben we onze eerste ideeën verder uitgewerkt tot een echt concept. We zijn hierbij verder gegaan op ons eerste idee om een matching website te maken omtrent kunst, omdat het een breed onderwerp is en daardoor voor iedereen iets leuks uit te halen valt en ook veel mogelijkheden biedt. 
+* Door gebruik te maken van een mindmap/bloom association als brainstorm methode hebben we ons match component uitgedacht tot het matchen van mensen aan evenementen/workshops. We kozen voor deze methode omdat we hierdoor snel op allerlei dingen en ideeën kwamen om mee of op te matchen. Ook dingen die niet zo zeer bij kunst horen. Hierbij konden we ook makkelijk op elkaars ideeën doorwerken, waardoor er nog meer ideeën kwamen. Uiteindelijk hebben we voor evenementen/workshops gekozen, omdat dit goed past bij ons eerste idee en we hierop verder kunnen met leuke functionaliteiten en vormgeving.
+
+* Verder heb ik al wat eerste vormgeving inspiratie verzameld op Pinterest om zo een indruk te krijgen van andere websites met een vergelijkbaar doel en hoe hun ontwerp eruit ziet
+<img width="800" alt="Screenshot 2024-05-17 at 00 44 22" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/465bc85c-3dec-4bec-9143-6fe485cdd153">
+
+* Ook hebben we overlegt over hoe we de data gaan aanpakken(dummydata of, dat we grenzen moeten bedenken en geven aan kunst, welke vragen we moeten stellen en functionaliteiten die we willen toevoegen
+
+* Bij het bedenken van mogelijke vragen (en functionaliteiten) die we de gebruiker willen en moeten stellen hebben we vooral eerst geprobeerd na te denken over wat van belang is voor de gebruiker, hoofdzakelijk het vinden van een leuk evenement wat bij de gebruiker past. Door na te denken wat maakt dat een evenement bij een gebruiker past hebben we mogelijke vragen opgesteld om te kunnen stellen:
+
+### Persoonlijke vragen
+* Naam
+* Leeftijd
+* Stad/woonplaats
+* Introvert/extrovert
+* Ochtend/avond mens
+
+Wat hoop je te kunnen vinden?
+Hoe breng je het liefste tijd door met vrienden of familie?
+
+### Art vragen
+
+Welke kunststijl spreekt jou het meest aan?
+
+Welke thema’s spreken je aan in kunst?(natuur, menselijke figuren, abstract, maatschappelijkritiek)
+
+Wat is je favoriete muziekgenre?
+
+### Visuele keuzevraag
+
+Welk kunstwerk spreekt je het meeste aan? (Worden afbeeldingen getoond van verschillende kunststijlen/werken 3D, game-art, 			beeldende kunst, fashion, fotografie)
+
+This or that
+Voor welk werk/welke versie/welke stijl heb je een voorkeur?
+
+
+### Sfeer en emotie vragen
+Welke emotie wil je graag voelen of uitdrukken door kunst? (Vreugde, nostalgie, rust, opwinding)
+
+### Funtionaliteit ideeën
+Met groep en anderen connecten
+
+Chatten
+
+Eigen evenementen organiseren
+
+**C. Prototypen en uitwerken**
+* In Figma hebben we een project aangemaakt en de eerste pages voor moodboarden die we willen maken en wireframes. Door ieder een loodboard te maken voor de vormgeving en functionaliteiten voor de website kunnen we eerst individueel inspiratie opdoen en dit later met elkaar delen, vergelijken en tot één stijl en vormgeving komen waar iedereen blij van wordt.
+
+**D. Evalueren**
+
+
+## Feedbackvragen
+* Matching proces (visueel) uitdenken.
+
+* Hoe ziet het pad van de gebruiker eruit?
+
+* Wat kan de gebruiker? Welke functionaliteiten horen daarbij of willen we toevoegen? Wat is hierin must have, should have, could have, won't have?
+
+* Specifiek wie doet wat, taken verdelen?
+
+## Hulpvragen
+
+## Opbrengst van de feedback
