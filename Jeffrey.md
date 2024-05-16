@@ -205,6 +205,7 @@ In de code hierboven zie je hoe ik een forEach functie heb geschreven die elke s
 
 ***
 
+<a id="mongooseProblem1"></a>
 Toen ik met mongoose aan de slag ging wou ik het expres stuk laten lopen om de foutafhandeling goed te laten verlopen. Ik kwam erachter dat mongoose.connect een promise returnd en dus niet goed word afgehandeld met behulp van een try-catch (binnenin app.js) dus heb ik dit herschreven. ik heb de try-catch in app.js weg gehaald en heb de mongoDB connectie verbeterd. Ook heb ik een import weg gehaald omdat ik erachter kwam dat ik dotenv al in app.js import en dus in het gehele project kan gebruiken.
 
 ```db.js
@@ -313,22 +314,142 @@ Ik heb de routes opgedeeld in verschillende bestanden, nu zijn er 3 bestanden, n
 2. postRoutes.js
 3. routes.js
 
-get en post routes hebben beide bijna dezelfde code dat lijkt op [#iteratieslag-2]
+deze heb ik moeten importeren in app.js:
+```
+import getRoutes from './routes/getRoutes.js'
+import postRoutes from './routes/postRoutes.js'
+```
 
+get en post routes hebben beide bijna dezelfde code dat lijkt op <a href="#iteratieslag-2">iteratieverslag 2</a>. Verder heeft routes.js de routes als object apart staan in het bestand.
 
-Hiervoor heb ik de volgende bronnen gebruikt:
+***
+
+### Registratie functionaliteit
+
+Tijdens het toevoegen van de registratiefunctionaliteit kwam ik erachter dat mijn 404 handler (binnen getRoutes.js) werd aangeroepen zodra ik een formulier postte, om dit op te lossen heb ik deze onder de get & post routes in app.js geplaatst. Zodat de 404 pagina als **laatst** word afgehandeld.
+
+Ik heb een controller aangemaakt, namelijk: userController.js . Deze heb ik toegevoegd als functie in de router
+```routes.js
+import { registerUser } from '../controllers/userController.js';
+
+export const routes = {
+    // andere routes....
+    '/register' : { view: 'pages/register', title: 'Register', scripts: [], functions: [registerUser]},
+    // andere routes....
+```
+
+Ik heb een login formulier aangemaakt met als actie post:
+```ejs
+<section>
+    <h1>Register</h1>
+    <form action="/register" method="post">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" name="confirmPassword">
+        <button type="submit">Register</button>
+    </form>
+</section>
+```
+
+ik heb een guide gevolgd om voor Mongoose een model op te zetten. Dit model heb ik gebruikt om een gebruiker aan te maken
+```js
+import mongoose from 'mongoose'
+
+const userSchema = new mongoose.Schema({
+    email: {
+        type: String,
+        required: true,
+        unique: true,
+        trim: true
+    },
+    username: {
+        type: String,
+        required: true,
+        unique: true,
+        trim: true
+    },
+    password: {
+        type: String,
+        required: true,
+        trim: true,
+        minlength: 6
+    },
+    profilePic: {
+        type: String,
+        default: '',
+        required: false
+    },
+    date: {
+        type: Date,
+        default: Date.now
+    }
+}, {
+    timestamps: true
+})
+
+const User = mongoose.model('User', userSchema)
+
+export default User
+```
+
+Dit heb ik in de userController.js geimporteerd en gebruikt:
+```userController.js
+import User from '../models/userModel.js'
+
+export async function registerUser(req, res) {
+    console.log('start registerUser', req.body)
+
+    try {
+        const user = await User.findOne({ email: req.body.email });
+        if (user) {
+            console.log('User already exists')
+            return
+        } else {
+            const newUser = new User({
+                email: req.body.email,
+                username: req.body.username,
+                password: req.body.password
+            })
+            await newUser.save()
+            console.log('User saved', newUser)
+        }
+    }
+    catch (err) {
+        console.error(err);
+    }
+
+    res.redirect('/')
+}
+```
+
+Hiervoor heb ik de volgende bronnen gebruikt om goede code standaarden te hanteren en te leren:
 - [Express ejs layouts](https://colinmackay.scot/tag/express-ejs-layouts/)
 - [Express ejs layouts](https://github.com/soarez/express-ejs-layouts)
 - [Express ejs partials & views](https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-3-adding-the-ejs-partials-to-views)
 - [Express best practices file structure](https://srobbin01.medium.com/node-express-js-project-structure-best-practice-starter-kit-2292364625d3)
+- [MongoDB & Mongoose](https://blog.appsignal.com/2023/08/09/how-to-use-mongodb-and-mongoose-for-nodejs.html)
+- [MongoDB & Mongoose](https://mongoosejs.com/docs/guide.html)
+- [Mongoose user registration](https://soufiane-oucherrou.medium.com/user-registration-with-mongoose-models-81f80d9933b0)
+- [ExpressJS tips & Tricks](https://medium.com/@arulvalananto/5-advanced-nodejs-techniques-6ac0b7b024a8)
 
 ### Competenties
 
-1. **Verbeelden en conceptualiseren**
-* Concept opstellen aan de hand van vooronderzoek en een mindmap
+A. Orienteren & begrijpen
+* Het oplossen van <a href="#mongooseProblem1">code problemen</a> en onderbouwd waarom dit veranderd is
 
-2. **Prototype en uitwerken**
-* Het uitwerken van codes en daarop itereren om kwaliteit te waarborgen.
+B. **Verbeelden en conceptualiseren**
+* Concept opstellen aan de hand van vooronderzoek en een <a href="#Conceptontwikkeling">mindmap</a> 
+
+
+C. **Prototype en uitwerken**
+* Het uitwerken van codes en daarop itereren om kwaliteit te waarborgen. <a href="#iteratieslag-1">iteratieslagen</a>
+
+
 
 
 ***
