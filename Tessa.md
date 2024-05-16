@@ -2,7 +2,7 @@
 
 ## Week 5
 
-Deze week zijn we
+
 
 ### Oriënteren en begrijpen
 ### Competentie 1
