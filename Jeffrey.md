@@ -40,27 +40,8 @@ Hierin zie je een basis van de Express structuur die ik heb opgezet. inclusief w
 
 Dit vond ik echter nog niet goed genoeg dus heb ik layout en router functionaliteit toegevoegd.
 
-in app.js heb ik het volgende:
-```app.js
-app.get('/', async (req, res) => {
-    res.render('pages/index');
-});
-
-app.get('/about', async (req, res) => {
-    res.render('pages/about');
-});
-```
-Vervangen met
-```app.js
-import routes from './routes/routes.js'
-import expressLayouts from 'express-ejs-layouts'
-
-app.set('layout', 'layouts/default');
-
-app.use(expressLayouts)
-
-routes(app)
-```
+in app.js heb ik de volgende wijzigingen toegepast:
+![image](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/af108851-f895-42b7-8ac4-5f83e62fbee4)
 
 mijn routes heb ik dus verplaatst naar een ander bestand. Verder heb ik het bestand aangevuld met extra routes
 ```routes.js
@@ -88,6 +69,11 @@ export default function (app) {
     )
 }
 ```
+
+Hiervoor heb ik de volgende bronnen gebruikt:
+* https://colinmackay.scot/tag/express-ejs-layouts/
+* https://github.com/soarez/express-ejs-layouts
+* https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application#step-3-adding-the-ejs-partials-to-views
 
 ### Competentie 
 
