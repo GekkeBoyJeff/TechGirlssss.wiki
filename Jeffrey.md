@@ -313,7 +313,7 @@ Ik heb de routes opgedeeld in verschillende bestanden, nu zijn er 3 bestanden, n
 2. postRoutes.js
 3. routes.js
 
-get en post routes hebben beide bijna dezelfde code dat lijkt op [[#iteratieslag-2]]
+get en post routes hebben beide bijna dezelfde code dat lijkt op [#iteratieslag-2]
 
 
 Hiervoor heb ik de volgende bronnen gebruikt:
