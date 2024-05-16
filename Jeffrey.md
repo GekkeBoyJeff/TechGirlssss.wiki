@@ -34,14 +34,14 @@ app.listen(port, function () {
 });
 ```
 
-![image](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/893626a5-aa01-4f8f-891e-39ffc1a11e40)
+![Afbeelding waarin je de basisstructuur die hieronder word beschreven word uitgebeeld](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/893626a5-aa01-4f8f-891e-39ffc1a11e40)
 
-Hierin zie je een basis van de Express structuur die ik heb opgezet. inclusief wat standaard HTMl code in de EJS templating engine. Ik heb partials en pages in mappen onder verdeeld.
+Hierboven zie je een basis van de Express structuur die ik heb opgezet. inclusief wat standaard HTMl code in de EJS templating engine. Ik heb partials en pages in mappen onder verdeeld.
 
 Dit vond ik echter nog niet goed genoeg dus heb ik layout en router functionaliteit toegevoegd.
 
 in app.js heb ik de volgende wijzigingen toegepast:
-![image](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/af108851-f895-42b7-8ac4-5f83e62fbee4)
+![Hierin zie je wijzigingen die ik in app.js heb aangebracht. Met name het toevoegen van de layout en het verplaatsen van de routes naar een ander bestand dat hieronder word laten zien](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/af108851-f895-42b7-8ac4-5f83e62fbee4)
 
 mijn routes heb ik dus verplaatst naar een ander bestand. Verder heb ik het bestand aangevuld met extra routes
 ```routes.js
