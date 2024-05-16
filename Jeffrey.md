@@ -8,6 +8,36 @@ Wij zijn samen gaan zitten om te brainstormen voor ons concept. Wij hadden aan h
 
 In de afbeelding hierboven hierboven kun je zien dat wij gebruikersdoelen hebben onderzocht wat wij konden verwerken in ons concept. Hierbij ben ik de groene kleur en is te zien dat ik mij heb gefocust op persoonlijke voorkeuren / profieleigenschappen. Hiervoor heb ik dating apps als inspiratie gebruikt omdat de essentie van matchen daarin voorkomt. 
 
+Het is van belang dat gebruikers werkelijk een website hebben om door te kunnen navigeren. Daarom ben ik begonnen met het opzetten van een basis van de website.
+
+```app.js
+import express from 'express'
+import dotenv from 'dotenv'
+import routes from './routes/routes.js'
+import expressLayouts from 'express-ejs-layouts'
+dotenv.config()
+
+const app = express()
+const port = process.env.port
+
+app.set('view engine', 'ejs')
+app.set('layout', 'layouts/default');
+app.use(express.static('public'))
+app.use(expressLayouts)
+
+app.get('/', async (req, res) => {
+    res.render('pages/index');
+});
+
+app.get('/about', async (req, res) => {
+    res.render('pages/about');
+});
+routes(app)
+
+app.listen(port, function () {
+    console.log(`Example app listening on port http://localhost:${port}`)
+```
+
 
 ### Competentie 
 
