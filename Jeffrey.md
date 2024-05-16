@@ -233,6 +233,87 @@ export default async function connectDB(url = process.env.mongoURI || null) {
 }
 ```
 
+### rework router
+
+Ik heb de router een keer opnieuw bekeken en vond dat de code enorm werd herhaald. Dus wou ik dit versimpelen. Hier heb ik twee iteratieslagen over gemaakt:
+
+#### iteratieslag 1
+```js
+const routes = [
+    { path: '/', view: 'pages/index', title: 'Home of techGirlsss', layouts: 'default.ejs', scripts: ['script', 'test'] },
+    { path: '/login', view: 'pages/login', title: 'Login', scripts: null },
+    { path: '/register', view: 'pages/register', title: 'Register', scripts: null },
+    { path: '/about', view: 'pages/about', title: 'About', scripts: null },
+    { path: '/contact', view: 'pages/contact', title: 'Contact', scripts: null }
+];
+
+export default function (app) {
+    routes.forEach(route => {
+        app.get(route.path, (req, res) => {
+            res.render(route.view, { title: route.title, layouts: route.layouts, scripts: route.scripts });
+        });
+    });
+}
+```
+
+Hierin zie je dat ik een array maak met allemaal objecten, deze objecten omvatten het pad, view, title en scripts.
+
+<a href=#iteratieverslag2></a>
+#### iteratieslag 2
+```js
+const routes = {
+    '/' : { view: 'pages/index', title: 'Home of techGirlsss', layouts: 'default.ejs', scripts: ['script', 'test'] },
+    '/login' : { view: 'pages/login', title: 'Login', scripts: null },
+    '/register' : { view: 'pages/register', title: 'Register', scripts: null },
+    '/about' : { view: 'pages/about', title: 'About', scripts: null },
+    '/contact' : { view: 'pages/contact', title: 'Contact', scripts: null }
+}
+
+export default function (app) {
+    for (const [path, route] of Object.entries(routes)) {  // Object.entries() returns an array of a given object's own enumerable string-keyed property [key, value] pairs
+        app.get(path, (req, res) => { 
+            res.render(route.view, route); // route is an object with view, title, layouts, and scripts properties
+        });
+    }
+}
+```
+
+Dus in plaats van een array met objecten vullen heb ik het object gevuld met data, daar ga ik doorheen met een for loop, de magie zit echter achter Object.entries, zoals de omschrijving al zegt returnt de waardes die bij elkaar horen.
+
+
+***
+
+### 404 middleware
+
+Ik heb een middleware functie toegevoegd, als de pagina niet bestaat, dan word de gebruiker naar een 404 pagina geleidt.
+
+De code ``` app.use(pageNotFoundHandler); ``` staat onderaan mijn routes.js.
+
+in het bestand zelf staat een simpele render.
+
+```js
+export default function(req, res, err) {
+    res.render('pages/404', { title: '404', scripts: null, title: '404'});
+};
+```
+
+
+***
+
+### Codevoorbeeld voor groepsgenoten
+één van de eerdere opdrachten omvatte het fetchen van een api, ik heb de opdracht zelf uitgewerkt en in een codevoorbeeld mapje gestopt zodat wij allen terug kunnen kijken naar hoe het fetchen ookalweer moet.
+
+
+***
+
+### folder structure optimisation.
+
+Ik heb de routes opgedeeld in verschillende bestanden, nu zijn er 3 bestanden, namelijk:
+1. getRoutes.js
+2. postRoutes.js
+3. routes.js
+
+get en post routes hebben beide een eigen stuk code
 
 
 Hiervoor heb ik de volgende bronnen gebruikt:
@@ -251,6 +332,8 @@ Hiervoor heb ik de volgende bronnen gebruikt:
 
 
 ***
+
+
 
 
 
