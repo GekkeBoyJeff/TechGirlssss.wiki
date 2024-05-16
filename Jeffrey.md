@@ -9,7 +9,9 @@ Wij zijn samen gaan zitten om te brainstormen voor ons concept. Wij hadden aan h
 In de afbeelding hierboven hierboven kun je zien dat wij gebruikersdoelen hebben onderzocht wat wij konden verwerken in ons concept. Hierbij ben ik de groene kleur en is te zien dat ik mij heb gefocust op persoonlijke voorkeuren / profieleigenschappen. Hiervoor heb ik dating apps als inspiratie gebruikt omdat de essentie van matchen daarin voorkomt. 
 
 
-> Competentie Verbeelden en conceptualiseren
+### Competentie 
+
+> Verbeelden en conceptualiseren
 * Vertaalt het belang van eindgebruikers naar ideeën en concepten.
 
 
