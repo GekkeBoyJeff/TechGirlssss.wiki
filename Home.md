@@ -120,6 +120,7 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 
 ### Requirements list MoSCoW
 
+![image](https://github.com/GekkeBoyJeff/TechGirlssss/assets/74112414/91cc2abd-9ca1-4d5b-94b1-29b1d3d282ea)
 
  
 
