@@ -19,3 +19,5 @@ Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn
 * Interactie hebben met andere gebruikers
 * Zelf evenementen bedenken en groepen creëren.
 
+
+
