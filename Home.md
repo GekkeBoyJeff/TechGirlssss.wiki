@@ -118,6 +118,8 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 - De gebruiker moet met behulp van een zoekfunctie, evenementen kunnen opzoeken.
 - De gebruiker moet zich ook kunnen aanmelden op een evenement zonder hierop gematched te zijn. (hierdoor worden matches eerder voorstellen maar met een meer persoonlijke touch).
 
+### Requirements list MoSCoW
+
 
  
 
