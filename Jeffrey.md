@@ -456,7 +456,11 @@ C. **Prototype en uitwerken**
 ***
 
 
+## Feedbacksessie 1
+Tijdens de feedbacksessie in deze week heb ik een actieve rol gespeeld in het beantwoorden van vragen die Sara mij vroeg.
+`Ja, ik vind de doelgroep 18-30 duidelijk, echter vind ik het ontwerpen daarvoor lastig vanwege de vele kunststijlen` is wat ik zei. Hieruit hebben wij gehaald dat we niet te veel kunst stijlen moeten uitwerken in ons prototype.
 
+Verder heb ik het gehad over mijn opgezette prototype, echter had ik hier geen vragen over en dus geen feedback bij gekregen helaas.
 
 
 
