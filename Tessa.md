@@ -15,6 +15,9 @@ Welke belangen van de eindgebruiker heb je verwerkt in het concept?
 
 Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze gebruikers zouden kunnen weergeven. Zoals nieuwe vriendschappen of inspiratie opdoen. Deze belangen helpen ons om nieuwe ideeën te bedenken en zullen later deze week de basis vormen voor het uitwerken van de belangrijkste functie van onze website. (Requirment list)
 
+## ~ Feedbacksessie 1 ~
+- Requiremnetlist meetbaar maken, dus bijv. snel, wat is snel? 1, 5 of 10 minuten. 
+
 
 ***
 
