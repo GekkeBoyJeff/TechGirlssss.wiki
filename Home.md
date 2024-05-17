@@ -116,7 +116,7 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 - De gebruiker moet kunnen kiezen of hij/zij naar de workshop wil gaan waarmee hij/zij is gematched.
 - De gebruiker moet zijn account kunnen verwijderen. 
 - De gebruiker moet met behulp van een zoekfunctie, evenementen kunnen opzoeken.
-- De gebruiker moet zich ook kunnen aanmelden op een evenement zonder hierop gematched te zijn. (hierdoor worden matches eerder voorstellen maar met een meer persoonlijke touch).
+- De gebruiker moet zich ook kunnen aanmelden op een evenement zonder hierop gematched te zijn. (hierdoor  worden matches eerder voorstellen maar met een meer persoonlijke touch).
 
 ### Requirements list MoSCoW
 
@@ -124,7 +124,8 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 
 
 ## Moodboard look & feel
-![Scherm­afbeelding 2024-05-17 om 11 49 23](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/c4a2a066-d790-49e3-b81a-645217c883e1)
+![Scherm­afbeelding 2024-05-17 om 11 50 34](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/407c3e4c-4cee-45d5-883a-3bf331103348)
+
 
 
 
