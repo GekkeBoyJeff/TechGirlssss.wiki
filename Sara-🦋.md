@@ -19,5 +19,7 @@ Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn
 * Interactie hebben met andere gebruikers
 * Zelf evenementen bedenken en groepen creëren.
 
+## Opbrengst feedback week 4
 
+Het is belangrijk dat we duidelijk een beeld hebben van alle must haves die wij willen uitwerken. Ook is het belangrijk dat we een aantal kunststromingen kiezen, zodat het niet te breed wordt.
 
