@@ -117,8 +117,8 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 
 
 #### Performance
-- De website moet snel zijn
-- De afbeeldingen op de website moeten worden gecomprimeerd
+- De website moet snel zijn (meetbaar snel, dus laadsnelheid onder de 3 seconde)
+- De afbeeldingen op de website moeten worden gecomprimeerd (max 0,3mb)
 - De afbeeldingen op de website moeten in een webp format weergeven worden
 - De afbeeldingen op de website moeten juist geschaald zijn.
 - De videos (if any) moeten ook worden verkleind en met lazyload worden ingeladen.
