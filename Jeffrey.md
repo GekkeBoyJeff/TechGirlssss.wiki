@@ -126,8 +126,6 @@ import connectDB from "./config/db.js"
 
 dotenv.config()
 
-	@@ -17,4 +18,9 @@ routes(app)
-
 app.listen(port, function () {
     console.log(`De app werkt op http://localhost:${port}`)
     try {
