@@ -24,6 +24,12 @@ Mensen worden gematcht met een evenement/workshop aanbevolen op basis van hun ar
 
 ### Doelgroep
 
+Onze doelgroep zijn jong volwassenen (18-30) die creatief zijn en interesse hebben in verschillende soorten kunst design en technologie en inspiratie willen opdoen. Naast dit zijn ze graag actief bezig en ondernemen ze graag sociale activiteiten. 
+Onze doelgroep wil graag nieuwe ervaring opdoen, nieuwe mensen ontmoeten die gelijk stemt zijn, workshops doen die aansluiten bij hun voorkeuren en een goed beeld hebben van de mogelijkheden en leuke ideeën hebben. 
+
+Hun uitdaging hierbij is, dat ze uit hun comfortzone willen stappen en hierbij een duwtje in de rug kunnen gebruiken.
+
+
 ### Job stories (functionaliteiten)
 **1. Voorkeuren aangeven**
 
