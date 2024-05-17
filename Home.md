@@ -79,7 +79,7 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 
 ### Requirements list
 **The user**
-* Je moet je beschikbaarheid door kunnen geven
+* Je moet je beschikbaarheid door kunnen geven 
 * je moet je voorkeuren kunnen aangeven
 * je moet je interesses kunnen aangeven
 * Je moet je profiel kunnen opstellen
@@ -89,12 +89,16 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 * je moet je passie op kunst verder kunnen ontwikkelen?
 * je moet geinspireerd worden door relevante activiteiten
 * Het product moet een duidelijke happy flow hebben
+* Je moet interactie kunnen hebben met andere gebruikers
+* Je kunt als gebruiker evenementen aanmaken
 
 **Design**
 * Het product moet responsive zijn
 * Het product moet kwa look en feel bij ons concept & doelgroep passen
 * Het design moet aansporen op het inspireren van mensen
 * Het design moet een consistent kleurenschema en typografie bevatten
+* Het design moet gebruik maken van een thema switcher toevoegen.
+* Het product moet van taal kunnen switchen. 
 
 #### Context
 - De gebruiker moet worden geinformeerd zodra hij is gematcht aan een evenement.
