@@ -3,7 +3,7 @@
 Ik en mijn teamleden zijn samen gekomen om te brainstormen over het concept. We hadden al een richting gekozen, maar we wisten nog niet hoe wij gebruikers gaan matchen op onze website en welke functionaliteiten wij willen gebruiken. 
 
 ## oriënteren en begrijpen  
-Tijdens de lessen en naast school heb ik mij verdiept in Javascript. Ook heb ik samen met mijn teamleden gezeten en uitleg gekregen van Jeffrey over back-end stof.
+Tijdens de lessen en buiten school heb ik mij verdiept in Javascript. Ook heb ik samen met mijn teamleden gezeten en uitleg gekregen van Jeffrey over back-end stof.
 
 
 ## verbeelden en conceptualiseren 
