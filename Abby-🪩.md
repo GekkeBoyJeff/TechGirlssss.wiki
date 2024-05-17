@@ -78,3 +78,4 @@ Eigen evenementen organiseren
 ## Hulpvragen
 
 ## Opbrengst van de feedback
+Bevestiging dat het idee en onderwerp heel groot, klein houden en goed onderscheiden wat must have is en wat extra is(wat we graag willen uitwerken als er tijd voor is).
