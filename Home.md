@@ -29,7 +29,11 @@ Onze doelgroep wil graag nieuwe ervaring opdoen, nieuwe mensen ontmoeten die gel
 
 Hun uitdaging hierbij is, dat ze uit hun comfortzone willen stappen en hierbij een duwtje in de rug kunnen gebruiken.
 
-[Ilovecreatives](https://ilovecreatives.com/)
+Wij hebben onderzoek gedaan naar verschillende online community platforms met creatieve uitgangspunten. Zo heb je:
+
+* [Ilovecreatives](https://ilovecreatives.com/) Een website die creatieve workshops aanbied en gebruikers kunnen hun profiel aanmaken en de resultaten van de workshops met elkaar delen.
+* [Behance](https://www.behance.net/) 
+* [DeviantArt](https://www.deviantart.com/) Een online community platform voor artists om hun werk met elkaar te delen en te contact met elkaar hebben over verschillende art topics. 
 
 
 ### Job stories (functionaliteiten)
