@@ -33,7 +33,7 @@ Wij hebben onderzoek gedaan naar verschillende online community platforms met cr
 
 * [Ilovecreatives](https://ilovecreatives.com/) Een website die creatieve workshops aanbied en gebruikers kunnen hun profiel aanmaken en de resultaten van de workshops met elkaar delen.
 * [Behance](https://www.behance.net/) 
-* [DeviantArt](https://www.deviantart.com/) Een online community platform voor artists om hun werk met elkaar te delen en praten over verschillende art topics.
+* [DeviantArt](https://www.deviantart.com/) Een online community platform voor artists om hun werk met elkaar te delen en te contact met elkaar hebben over verschillende art topics. 
 
 
 ### Job stories (functionaliteiten)
@@ -78,52 +78,52 @@ Wil ik de kans krijgen om mijn ervaringen en ideeën te delen en nieuwe connecti
 Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen met mensen die dezelfde passie voor kunst delen.
 
 ### Requirements list
-- The user
-Je moet je beschikbaarheid door kunnen geven
-je moet je voorkeuren kunnen aangeven
-je moet je interesses kunnen aangeven
-Je moet je profiel kunnen opstellen
-je moet gematched kunnen worden aan workshops 
-je moet gematched kunnen worden aan evenementen
-je moet je interesses kunnen aangeven
-je moet je passie op kunst verder kunnen ontwikkelen?
-je moet geinspireerd worden door relevante activiteiten
-Het product moet een duidelijke happy flow hebben
+#### The user
+- Je moet je beschikbaarheid door kunnen geven
+- je moet je voorkeuren kunnen aangeven
+- je moet je interesses kunnen aangeven
+- Je moet je profiel kunnen opstellen
+- je moet gematched kunnen worden aan workshops 
+- je moet gematched kunnen worden aan evenementen
+- je moet je interesses kunnen aangeven
+- je moet je passie op kunst verder kunnen ontwikkelen?
+- je moet geinspireerd worden door relevante activiteiten
+- Het product moet een duidelijke happy flow hebben
 
-- Design
-Het product moet responsive zijn
-Het product moet kwa look en feel bij ons concept & doelgroep passen
-Het design moet aansporen op het inspireren van mensen
-Het design moet een consistent kleurenschema en typografie bevatten.
+#### Design
+- Het product moet responsive zijn
+- Het product moet kwa look en feel bij ons concept & doelgroep passen
+- Het design moet aansporen op het inspireren van mensen
+- Het design moet een consistent kleurenschema en typografie bevatten.
 
-- Context
-De gebruiker moet worden geinformeerd zodra hij is gematcht aan een evenement.
-Terwijl de gebruiker onderweg is, moet de gebruiker de website anders zien. (dus bijvoorbeeld als de gebruiker op de dag van het evenement beweegt (geolocation API), laat je een andere view zien met bv een google maps link en wens je hem veel plezier.
+#### Context
+- De gebruiker moet worden geinformeerd zodra hij is gematcht aan een evenement.
+- Terwijl de gebruiker onderweg is, moet de gebruiker de website anders zien. (dus bijvoorbeeld als de gebruiker op de dag van het evenement beweegt (geolocation API), laat je een andere view zien met bv een google maps link en wens je hem veel plezier.
 
-- Technical aspects
-De gebruikers moeten zich kunnen registreren met hun e-mailadres en wachtwoord
-De gebruiker moet zijn naam tijdens het registreren meegeven.
-De gebruiker moet een wachtwoord reset kunnen uitvoeren bij het vergeten van...
-Tijdens het registreren moet de gebruiker een aantal stijl preferences opgeven (verplicht).
-Na het registeren moet de gebruiker de stijl preferences weer kunnen veranderen.
-De gebruiker moet kunnen inloggen met zijn/haar email address
-De gebruiker moet kunnen inloggen via social media (google)
-De gebruiker moet zijn persoonlijke informatie & interesses kunnen bijwerken in zijn account.
-De gebruiker moet kunnen kiezen of hij/zij naar de workshop wil gaan waarmee hij/zij is gematched.
-De gebruiker moet zijn account kunnen verwijderen. 
-De gebruiker moet met behulp van een zoekfunctie, evenementen kunnen opzoeken.
-De gebruiker moet zich ook kunnen aanmelden op een evenement zonder hierop gematched te zijn. (hierdoor worden matches eerder voorstellen maar met een meer persoonlijke touch).
+#### Technical aspects
+- De gebruikers moeten zich kunnen registreren met hun e-mailadres en wachtwoord
+- De gebruiker moet zijn naam tijdens het registreren meegeven.
+- De gebruiker moet een wachtwoord reset kunnen uitvoeren bij het vergeten van...
+- Tijdens het registreren moet de gebruiker een aantal stijl preferences opgeven (verplicht).
+- Na het registeren moet de gebruiker de stijl preferences weer kunnen veranderen.
+- De gebruiker moet kunnen inloggen met zijn/haar email address
+- De gebruiker moet kunnen inloggen via social media (google)
+- De gebruiker moet zijn persoonlijke informatie & interesses kunnen bijwerken in zijn account.
+- De gebruiker moet kunnen kiezen of hij/zij naar de workshop wil gaan waarmee hij/zij is gematched.
+- De gebruiker moet zijn account kunnen verwijderen. 
+- De gebruiker moet met behulp van een zoekfunctie, evenementen kunnen opzoeken.
+- De gebruiker moet zich ook kunnen aanmelden op een evenement zonder hierop gematched te zijn. (hierdoor worden matches eerder voorstellen maar met een meer persoonlijke touch).
 
 
 
-- Performance
-De website moet snel zijn
-De afbeeldingen op de website moeten worden gecomprimeerd
-De afbeeldingen op de website moeten in een webp format weergeven worden
-De afbeeldingen op de website moeten juist geschaald zijn.
-De videos (if any) moeten ook worden verkleind en met lazyload worden ingeladen.
-De website moet toegankelijk zijn voor mensen met een schermlezer (semantisch coderen pls :D)
-De contrastchecker moet akkoord geven op onze website.
+#### Performance
+- De website moet snel zijn
+- De afbeeldingen op de website moeten worden gecomprimeerd
+- De afbeeldingen op de website moeten in een webp format weergeven worden
+- De afbeeldingen op de website moeten juist geschaald zijn.
+- De videos (if any) moeten ook worden verkleind en met lazyload worden ingeladen.
+- De website moet toegankelijk zijn voor mensen met een schermlezer (semantisch coderen pls :D)
+- De contrastchecker moet akkoord geven op onze website.
 
 ### Lo-Fi wireframes
 
