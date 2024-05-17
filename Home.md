@@ -78,23 +78,23 @@ Wil ik de kans krijgen om mijn ervaringen en ideeën te delen en nieuwe connecti
 Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen met mensen die dezelfde passie voor kunst delen.
 
 ### Requirements list
-#### The user
-- Je moet je beschikbaarheid door kunnen geven
-- je moet je voorkeuren kunnen aangeven
-- je moet je interesses kunnen aangeven
-- Je moet je profiel kunnen opstellen
-- je moet gematched kunnen worden aan workshops 
-- je moet gematched kunnen worden aan evenementen
-- je moet je interesses kunnen aangeven
-- je moet je passie op kunst verder kunnen ontwikkelen?
-- je moet geinspireerd worden door relevante activiteiten
-- Het product moet een duidelijke happy flow hebben
+**The user**
+* Je moet je beschikbaarheid door kunnen geven
+* je moet je voorkeuren kunnen aangeven
+* je moet je interesses kunnen aangeven
+* Je moet je profiel kunnen opstellen
+* je moet gematched kunnen worden aan workshops 
+* je moet gematched kunnen worden aan evenementen
+* je moet je interesses kunnen aangeven
+* je moet je passie op kunst verder kunnen ontwikkelen?
+* je moet geinspireerd worden door relevante activiteiten
+* Het product moet een duidelijke happy flow hebben
 
-#### Design
-- Het product moet responsive zijn
-- Het product moet kwa look en feel bij ons concept & doelgroep passen
-- Het design moet aansporen op het inspireren van mensen
-- Het design moet een consistent kleurenschema en typografie bevatten.
+**Design**
+* Het product moet responsive zijn
+* Het product moet kwa look en feel bij ons concept & doelgroep passen
+* Het design moet aansporen op het inspireren van mensen
+* Het design moet een consistent kleurenschema en typografie bevatten
 
 #### Context
 - De gebruiker moet worden geinformeerd zodra hij is gematcht aan een evenement.
