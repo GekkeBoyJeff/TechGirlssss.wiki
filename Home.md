@@ -33,7 +33,7 @@ Wij hebben onderzoek gedaan naar verschillende online community platforms met cr
 
 * [Ilovecreatives](https://ilovecreatives.com/) Een website die creatieve workshops aanbied en gebruikers kunnen hun profiel aanmaken en de resultaten van de workshops met elkaar delen.
 * [Behance](https://www.behance.net/) 
-* [DeviantArt](https://www.deviantart.com/) Een online community platform voor artists om hun werk met elkaar te delen en te contact met elkaar hebben over verschillende art topics. 
+* [DeviantArt](https://www.deviantart.com/) Een online community platform voor artists om hun werk met elkaar te delen en praten over verschillende art topics.
 
 
 ### Job stories (functionaliteiten)
