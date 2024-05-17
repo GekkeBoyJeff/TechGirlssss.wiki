@@ -124,7 +124,8 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 
 
 ## Moodboard look & feel
-[moodboard.pdf](https://github.com/GekkeBoyJeff/TechGirlssss/files/15347076/moodboard.pdf)
+![Scherm­afbeelding 2024-05-17 om 11 49 23](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/c4a2a066-d790-49e3-b81a-645217c883e1)
+
 
 
 
