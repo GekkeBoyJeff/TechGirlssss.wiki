@@ -129,7 +129,8 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 ![Scherm­afbeelding 2024-05-17 om 11 50 34](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/407c3e4c-4cee-45d5-883a-3bf331103348)
 
 ### Sara:
-![Sara](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/26f37a9b-95fa-45de-876f-2f2261eb3f58)
+![Sara](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/d2106aaf-9737-48f4-a91e-ad5f87922dfc)
+
 
 
 
