@@ -132,6 +132,12 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 ![Sara](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/d2106aaf-9737-48f4-a91e-ad5f87922dfc)
 
 
+## Sitemap website 
+
+![Frame 1](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/7fd222ed-b9e3-4911-ac95-f19de5211168)
+
+
+
 
 
 
