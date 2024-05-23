@@ -36,7 +36,10 @@ Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanne
 
 <img width="824" alt="Screenshot 2024-05-23 at 13 43 01" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2883644c-6c67-44bb-adef-3cb10885a1a7">
 
-We hebben onze ideeën en uitwerkingen met Jeffrey besproken en vroegen ook om feedback. Voor ons was het nog onduidelijk hoe wij de gebruikers aan de hand van de vragen kunnen matchen aan evenementen. We hebben het internet afgezocht naar evenementen Api's. Het was lastig zoeken, maar Jeffrey had uiteindelijk een website gevonden die een passende api leverde [https://www.eventbrite.com/](Eventbrite)
+We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevraagd. We waren nog onzeker over hoe we de gebruikers aan de hand van de gestelde vragen kunnen matchen aan evenementen. Daarom hebben we het internet afgezocht naar evenementen-API's. Het kostte wat moeite, maar uiteindelijk vond Jeffrey een website die een geschikte API bood: [Eventbrite](https://www.eventbrite.com/). We hebben alles doorgenomen en onderzoek gedaan naar de attributen. Op basis hiervan hebben we notities gemaakt voor aanpassingen aan onze me-fi pagina's, die we later zullen uitwerken.
+
+<img width="509" alt="Screenshot 2024-05-23 at 16 17 35" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5c8989f7-9c07-4a70-b043-d7571c42be4d">
+
 
 
 
