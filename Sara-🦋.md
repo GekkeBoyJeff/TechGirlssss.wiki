@@ -36,6 +36,9 @@ Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanne
 
 <img width="824" alt="Screenshot 2024-05-23 at 13 43 01" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2883644c-6c67-44bb-adef-3cb10885a1a7">
 
+We hebben onze ideeën en uitwerkingen met Jeffrey besproken en vroegen ook om feedback. Voor ons was het nog onduidelijk hoe wij de gebruikers aan de hand van de vragen kunnen matchen aan evenementen. We hebben het internet afgezocht naar evenementen Api's. Het was lastig zoeken, maar Jeffrey had uiteindelijk een website gevonden die een passende api leverde [https://www.eventbrite.com/](Eventbrite)
+
+
 
 
 ***
