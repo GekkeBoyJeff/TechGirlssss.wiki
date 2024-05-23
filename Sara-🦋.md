@@ -42,6 +42,10 @@ We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevr
 
 <img width="509" alt="Screenshot 2024-05-23 at 16 17 35" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5c8989f7-9c07-4a70-b043-d7571c42be4d">
 
+### Feedback vragen voor docent 
+1. Is het noodzakelijk om de mogelijkheid voor het aanpassen van profielinstellingen te implementeren op onze website?
+2. Zijn de filters die wij gebruiken voor het zoeken naar evenementen duidelijk of zijn hier nog aanpassingen voor nodig?
+3. Waar moeten wij opletten voor het gebruiken van de gekozen API?
 
 
 
