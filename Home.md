@@ -136,7 +136,47 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 
 ![Frame 1](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/7fd222ed-b9e3-4911-ac95-f19de5211168)
 
+Week 5
 
+Wireframes vragen, aantekeningen en aanpassingen
+
+Wat we nog willen toevoegen
+
+* Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs
+
+* Social highlight toevoegen aan homepage
+
+Wat we gaan veranderen of tweaken
+
+* Upcoming events/this week toevoegen?
+
+* Footer iets uitgebreider, Get involved
+
+* Start your own event onderdeel toevoegen aan event pagina
+
+* Amount of people(attendees)/capacity
+
+* Reserve a spot/tickets veranderen
+
+* Images impression van internet halen
+
+* Duur in totale tijd toevoegen
+
+* Organisator/host toevoegen
+
+* Google maps functie bij location
+
+* Like en deel button toevoegen
+
+* Which artistic themes spark joy for you? Weglaten
+
+* Pinterest board functie weglaten
+
+* Een personal recommendations pagina maken en homepagina laten aanpassen als je ingelogd bent
+
+* Light/dark mode knop/language en cookies in dunne banner
+
+* Profielpagina, edit en settings uitwerken?
 
 
 
