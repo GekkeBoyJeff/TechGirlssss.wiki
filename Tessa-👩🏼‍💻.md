@@ -1,10 +1,12 @@
 # joe 
 
-# WEEK 5
+# WEEK 4
 
 Deze week zijn we begonnen met het concretiseren van ons concept. Dit hebben we gedaan door samen te brainstormen over gerelateerde onderwerpen die met kunst te maken hebben, en met wie of wat er gematched gaat worden. De brainstorm heeft geleid tot het volgende concept, in het kort: De gebruiker matchen aan een creatieve workshop of evenement op basis van zijn/haar kunstintresses. 
 
-## Oriënteren en begrijpen
+## Competenties
+
+### Oriënteren en begrijpen
 In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdiept?
 
 * Ik heb mezelf voorafgaand week 5 verdiept in de technische theorie die in de kennisbank staat. Ik heb enkele onderwerpen zoals variablen, functies, arrays, logica etc. in eigen woorden herschreven en in het kort genoteerd, zodat ik het beter begrijp en hier makkelijker op terug kan komen.  
@@ -12,7 +14,7 @@ In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdi
 * We hebben nagedacht over, hoe gebruikers zullen interacteren met onze app, met extra aandacht voor hun voorkeuren. Dit betekent dat gebruikers hun interesses kunnen aangeven, zodat we workshops en evenementen kunnen aanbieden die daarbij passen. We hebben als team wat vragen opgesteld die gebruikers bij registratie of in het account zullen beantwoorden zodat we een idee krijgen van hun kunstinteresses. 
 
 
-## Verbeelden en conceptualiseren 
+### Verbeelden en conceptualiseren 
 
 * We hebben dus gebruik gemaakt voor een mindmap als brainstorm methode, om tot allerlei ideeën te komen omtrent matchen en kunst (in de breedste zin van het woord). Dit was de snelste manier om binnen een korte tijd zoveel mogelijk ideeën te genereren. En in te gaan op de ideeën van een ander teamlid. Waardoor nieuwe perspectieven ontstonden over het concept. 
 
@@ -30,8 +32,20 @@ Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze 
 
 ***
 
-# ~ Week 6 ~
+# WEEK 5
 
+## Competenties
+
+inleiding tekstje? deze week wireframes gemaakt + concept aangescherpt
+
+### Competenties blablabla waar aan je hebt gewerkt
+* tekst uitleg
+
+### Competenties blablabla waar aan je hebt gewerkt
+* tekst uitleg
+
+### Competenties blablabla waar aan je hebt gewerkt
+* tekst uitleg
 
 
 ## ~ Feedbacksessie 2 ~
