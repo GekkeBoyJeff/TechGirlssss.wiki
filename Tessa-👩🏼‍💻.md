@@ -7,21 +7,45 @@ Deze week zijn we begonnen met het concretiseren van ons concept. Dit hebben we 
 ### Oriënteren en begrijpen
 In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdiept?
 
+* Ik heb mezelf voorafgaand week 5 verdiept in de technische theorie die in de kennisbank staat. Ik heb enkele onderwerpen zoals variablen, functies, arrays, logica etc. in eigen woorden herschreven en in het kort genoteerd, zodat ik het beter begrijp en hier makkelijker op terug kan komen.  
+
 * We hebben nagedacht over, hoe gebruikers zullen interacteren met onze app, met extra aandacht voor hun voorkeuren. Dit betekent dat gebruikers hun interesses kunnen aangeven, zodat we workshops en evenementen kunnen aanbieden die daarbij passen. We hebben als team wat vragen opgesteld die gebruikers bij registratie of in het account zullen beantwoorden zodat we een idee krijgen van hun kunstinteresses. 
 
 
 ### Verbeelden en conceptualiseren 
-Welke belangen van de eindgebruiker heb je verwerkt in het concept? 
 
-* 
+* We hebben dus gebruik gemaakt voor een mindmap als brainstorm methode, om tot allerlei ideeën te komen omtrent matchen en kunst (in de breedste zin van het woord). Dit was de snelste manier om binnen een korte tijd zoveel mogelijk ideeën te genereren. En in te gaan op de ideeën van een ander teamlid. Waardoor nieuwe perspectieven ontstonden over het concept. 
 
-* Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze gebruikers zouden kunnen weergeven. Zoals nieuwe vriendschappen of inspiratie opdoen. Deze belangen helpen ons om nieuwe ideeën te bedenken en zullen later deze week de basis vormen voor het uitwerken van de belangrijkste functie van onze website. (Requirment list)
+* Uiteindelijk hebben we middels de brainstorm, gekozen om verder te gaan met het onderwerp ‘De gebruiker matchen aan evenementen en workshops’. Hierbij zou je kunnen denken aan een graffiti workshop of een creatief event. Het eerste vereenvoudigde idee om iets te doen met kunst hebben we dus nu wat concreter gemaakt door er dit label aan te koppelen. 
 
-## ~ Feedbacksessie 1 ~
+* **Welke belangen van de eindgebruiker heb je verwerkt in het concept?** 
+Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze gebruikers zouden kunnen weergeven. Zoals nieuwe vriendschappen of inspiratie opdoen. Deze belangen helpen ons om nieuwe ideeën te bedenken en zullen later deze week de basis vormen voor het uitwerken van de belangrijkste functie van onze website. (Requirment list)
+
+### ~ Feedbacksessie 1 ~
 - Requiremnetlist meetbaar maken, dus bijv. snel, wat is snel? 1, 5 of 10 minuten. 
 
-
 ***
+
+## ~ Week 5 ~
+
+## ~ Feedbacksessie 2 ~
+
+### Hulpvragen
+* Sommige hastags/Keywoorden zijn niet helemaal passend (bijv, event in Amsterdam) want wij zijn meer opzoek naar keywoorden zoals Nature, Zen, happy etc.) Is het mogelijk om zulke dan aan te passen/ weglaten? > Ja, dat kan!
+* Programma kunnen we dan ook inladen toch? Want elk programma/agenda wordt op een andere manier weergegeven (of helemaal niet). Dat is dan toch gewoon een CSS kwestie? en wat als een event geen agenda data heeft?
+* Taal: Sommige detailpagina's zijn Nederlands, frans of engels. Kunnen we ook alleen de Nederlandse events tonen? **Ja, je kan ervoor kiezen om alleen Nederlandse events te fetchen. Je kiest er zelf voor welke data je ophaalt.**
+* Maar 1 plaatje per detailpagina te zien, maar wij hebben met onze “impression slider” meerdere afbeeldingen nodig, hoe kunnen we dat aanpakken? 
+**- Afbeeldingen zelf verzamelen **
+**- Andere API daarvoor gebruiken **
+
+### Opmerkingen
+* Andere evenementen kan ook / suggesties onderaan pagina ;)
+
+
+- [ ] Gaaf Maps locatie bij de locatie laten zien ;)
+- [x] Aantal mensen per event?? Staat nergens op de website? Dat klopt, maar je kunt het staat wel in de API, onder “capacity”. Hierbij kan je zelf de “value” invullen. 
+- [ ] Mis leuk hebben hun ook op homepagina is op homepagina zoeken op stad/plek
+
 
 
 Wat heb ik deze week gedaan per competentie? Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
