@@ -18,8 +18,10 @@ In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdi
 
 * Uiteindelijk hebben we middels de brainstorm, gekozen om verder te gaan met het onderwerp ‘De gebruiker matchen aan evenementen en workshops’. Hierbij zou je kunnen denken aan een graffiti workshop of een creatief event. Het eerste vereenvoudigde idee om iets te doen met kunst hebben we dus nu wat concreter gemaakt door er dit label aan te koppelen. 
 
-* **Welke belangen van de eindgebruiker heb je verwerkt in het concept?** 
+* Welke belangen van de eindgebruiker heb je verwerkt in het concept? 
 Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze gebruikers zouden kunnen weergeven. Zoals nieuwe vriendschappen of inspiratie opdoen. Deze belangen helpen ons om nieuwe ideeën te bedenken en zullen later deze week de basis vormen voor het uitwerken van de belangrijkste functie van onze website. (Requirment list)
+
+* Samen met Jeffrey heb ik de Requirment list gemaakt op basis van de jobstorsies. We hebben bepaald welke functies het belangrijkste zullen zijn d.m.v. MoSCoW. Feedback Abby: "Wat heb je nodig om de website te laten werken?" Dit is dan een 'must have'. 
 
 * Daarnaast heeft elk teamlid een moodboard gemaakt, om aan andere teamleden te laten zien welke stijl iedereen vind passen bij het concept. Om dit uiteindelijk weer samen te voegen tot 1 stijl.
 
