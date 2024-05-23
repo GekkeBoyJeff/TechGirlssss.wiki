@@ -33,10 +33,10 @@ Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze 
 ### Hulpvragen
 * Sommige hastags/Keywoorden zijn niet helemaal passend (bijv, event in Amsterdam) want wij zijn meer opzoek naar keywoorden zoals Nature, Zen, happy etc.) Is het mogelijk om zulke dan aan te passen/ weglaten? > Ja, dat kan!
 * Programma kunnen we dan ook inladen toch? Want elk programma/agenda wordt op een andere manier weergegeven (of helemaal niet). Dat is dan toch gewoon een CSS kwestie? en wat als een event geen agenda data heeft?
-* Taal: Sommige detailpagina's zijn Nederlands, frans of engels. Kunnen we ook alleen de Nederlandse events tonen? **Ja, je kan ervoor kiezen om alleen Nederlandse events te fetchen. Je kiest er zelf voor welke data je ophaalt.**
+* Taal: Sommige detailpagina's zijn Nederlands, frans of engels. Kunnen we ook alleen de Nederlandse events tonen? Ja, je kan ervoor kiezen om alleen Nederlandse events te fetchen. Je kiest er zelf voor welke data je ophaalt.
 * Maar 1 plaatje per detailpagina te zien, maar wij hebben met onze “impression slider” meerdere afbeeldingen nodig, hoe kunnen we dat aanpakken? 
-**- Afbeeldingen zelf verzamelen **
-**- Andere API daarvoor gebruiken **
+> Afbeeldingen zelf verzamelen
+> Andere API daarvoor gebruiken
 
 ### Opmerkingen
 * Andere evenementen kan ook / suggesties onderaan pagina ;)
