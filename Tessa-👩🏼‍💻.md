@@ -21,6 +21,8 @@ In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdi
 * **Welke belangen van de eindgebruiker heb je verwerkt in het concept?** 
 Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze gebruikers zouden kunnen weergeven. Zoals nieuwe vriendschappen of inspiratie opdoen. Deze belangen helpen ons om nieuwe ideeën te bedenken en zullen later deze week de basis vormen voor het uitwerken van de belangrijkste functie van onze website. (Requirment list)
 
+* Daarnaast heeft elk teamlid een moodboard gemaakt, om aan andere teamleden te laten zien welke stijl iedereen vind passen bij het concept. Om dit uiteindelijk weer samen te voegen tot 1 stijl.
+
 ### ~ Feedbacksessie 1 ~
 - Requiremnetlist meetbaar maken, dus bijv. snel, wat is snel? 1, 5 of 10 minuten. 
 
@@ -31,22 +33,28 @@ Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze 
 ## ~ Feedbacksessie 2 ~
 
 ### Hulpvragen
-* Sommige hastags/Keywoorden zijn niet helemaal passend (bijv, event in Amsterdam) want wij zijn meer opzoek naar keywoorden zoals Nature, Zen, happy etc.) Is het mogelijk om zulke dan aan te passen/ weglaten? > Ja, dat kan!
+* Sommige hastags/Keywoorden zijn niet helemaal passend (bijv, event in Amsterdam) want wij zijn meer opzoek naar keywoorden zoals Nature, Zen, happy etc.) Is het mogelijk om zulke dan aan te passen/ weglaten? <br/> 
+_"Ja, dat kan!"_
 * Programma kunnen we dan ook inladen toch? Want elk programma/agenda wordt op een andere manier weergegeven (of helemaal niet). Dat is dan toch gewoon een CSS kwestie? en wat als een event geen agenda data heeft?
-* Taal: Sommige detailpagina's zijn Nederlands, frans of engels. Kunnen we ook alleen de Nederlandse events tonen? Ja, je kan ervoor kiezen om alleen Nederlandse events te fetchen. Je kiest er zelf voor welke data je ophaalt.
-* Maar 1 plaatje per detailpagina te zien, maar wij hebben met onze “impression slider” meerdere afbeeldingen nodig, hoe kunnen we dat aanpakken? 
-> Afbeeldingen zelf verzamelen
-> Andere API daarvoor gebruiken
+![VB_Agenda01](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/61a61353-49f1-4994-a740-7929bed56355) 
+![VB_Agenda02](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/493a2bc3-bac3-4555-a0f1-e105870b1f09)
+
+* Taal: Sommige detailpagina's zijn Nederlands, frans of engels. Kunnen we ook alleen de Nederlandse events tonen? <br/> 
+_"Ja, je kan ervoor kiezen om alleen Nederlandse events te fetchen. Je kiest er zelf voor welke data je ophaalt"_
+* Er is maar 1 plaatje per detailpagina te zien, maar wij hebben met onze 'impression slider' meerdere afbeeldingen nodig, hoe kunnen we dat aanpakken? <br/>
+_"Afbeeldingen zelf verzamelen +_ <br/>
+_Andere API daarvoor gebruiken"_
+* Aantal mensen per event?? Staat nergens op de website?<br/> 
+_"Dat klopt, maar staat wel in de API, onder 'capacity'. Hierbij kan je zelf de 'value' invullen" _
 
 ### Opmerkingen
 * Andere evenementen kan ook / suggesties onderaan pagina ;)
+* Gaaf! Evt. Google Maps kaart bij de locatie kop, laten zien ;)
+* Misschien is het leuk om op de homepagina een section te zetten met de events in de grootste steden van NL?
 
+### Feedbackvragen
 
-- [ ] Gaaf Maps locatie bij de locatie laten zien ;)
-- [x] Aantal mensen per event?? Staat nergens op de website? Dat klopt, maar je kunt het staat wel in de API, onder “capacity”. Hierbij kan je zelf de “value” invullen. 
-- [ ] Mis leuk hebben hun ook op homepagina is op homepagina zoeken op stad/plek
-
-
+***
 
 Wat heb ik deze week gedaan per competentie? Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
 
