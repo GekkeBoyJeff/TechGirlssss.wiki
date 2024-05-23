@@ -38,6 +38,7 @@ We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens h
 **Sfeer en emotie vragen**
 * Welke emotie wil je graag voelen of uitdrukken door kunst? (Vreugde, nostalgie, rust, opwinding)
 
+## Secundaire functies
 
 Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn maar misschien niet haalbaar zijn:
 * Op basis van de persoonlijke voorkeuren van de gebruiker worden er suggesties gegeven van evenementen & workshops waarbij er groepen van gebruikers aanbevolen worden met dezelfde voorkeuren. 
