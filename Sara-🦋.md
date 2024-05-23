@@ -13,8 +13,35 @@ In het kort: gebruikers laten matchen met passende workshops & evenementen aan d
 
 We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens het inlogproces van de gebruiker. Het is belangrijk dat we een goed profiel van de gebruiker opstellen, zodat we gepersonaliseerde workshops en evenementen kunnen aanbevelen. Daarnaast hebben we nagedacht over de manier waarop we deze data gaan verzamelen.
 
+### Vragen:
+
+**Persoonlijke vragen**
+* Naam
+* Leeftijd
+* Stad/woonplaats
+* Introvert/extrovert
+* Ochtend/avond mens
+* Wat hoop je te kunnen vinden? Hoe breng je het liefste tijd door met vrienden of familie?
+
+**Art vragen**
+* Welke kunststijl spreekt jou het meest aan?
+
+* Welke thema’s spreken je aan in kunst?(natuur, menselijke figuren, abstract, maatschappelijkritiek)
+
+* Wat is je favoriete muziekgenre?
+
+**Visuele keuzevraag**
+* Welk kunstwerk spreekt je het meeste aan? (Worden afbeeldingen getoond van verschillende kunststijlen/werken 3D, game-art, beeldende kunst, fashion, fotografie)
+
+* This or that Voor welk werk/welke versie/welke stijl heb je een voorkeur?
+
+**Sfeer en emotie vragen**
+* Welke emotie wil je graag voelen of uitdrukken door kunst? (Vreugde, nostalgie, rust, opwinding)
+
+
 Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn maar misschien niet haalbaar zijn:
 * Op basis van de persoonlijke voorkeuren van de gebruiker worden er suggesties gegeven van evenementen & workshops waarbij er groepen van gebruikers aanbevolen worden met dezelfde voorkeuren. 
+* Kunnen chatten met andere gebruikers en volg verzoeken sturen
 * Interactie hebben met andere gebruikers
 * Zelf evenementen bedenken en groepen creëren.
 
