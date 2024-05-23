@@ -24,5 +24,9 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 
 # WEEK 5
 
-We zijn ons concept verder gaan uitwerken en we hebben onze me-fi schermen uitgewerkt in Figma.
+## verbeelden en conceptualiseren 
+
+In week 5 zijn ik, Abby en Tessa samen gekomen om het concept beter uit te werken. We hebben samen op school afgesproken om de me-fi schermen uit te werken en functionaliteiten te bespreken. We hebben alle me-fi schermen online verder uitgewerkt en samen besproken. 
+
+ 
 
