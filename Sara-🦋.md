@@ -37,5 +37,15 @@ Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanne
 <img width="824" alt="Screenshot 2024-05-23 at 13 43 01" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2883644c-6c67-44bb-adef-3cb10885a1a7">
 
 
+
+***
+Wat heb ik deze week gedaan per competentie? Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+
+Welke hulpvragen heb ik? Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+
+Welke feedbackvragen heb ik? Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+
+
  
 
