@@ -79,3 +79,25 @@ Eigen evenementen organiseren
 
 ## Opbrengst van de feedback
 Bevestiging dat het idee en onderwerp heel groot, klein houden en goed onderscheiden wat must have is en wat extra is(wat we graag willen uitwerken als er tijd voor is).
+
+# Week 5
+
+## Verslag
+
+Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
+
+**A. Oriënteren en begrijpen**
+
+**B. Verbeelden en conceptualiseren**
+
+**C. Prototypen en uitwerken**
+
+**D. Evalueren**
+
+## Feedbackvragen
+
+## Hulpvragen
+
+## Opbrengst van de feedback
+
+
