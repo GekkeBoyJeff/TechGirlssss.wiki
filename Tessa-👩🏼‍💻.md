@@ -1,10 +1,10 @@
 # joe 
 
-## ~ Week 5 ~
+# WEEK 5
 
 Deze week zijn we begonnen met het concretiseren van ons concept. Dit hebben we gedaan door samen te brainstormen over gerelateerde onderwerpen die met kunst te maken hebben, en met wie of wat er gematched gaat worden. De brainstorm heeft geleid tot het volgende concept, in het kort: De gebruiker matchen aan een creatieve workshop of evenement op basis van zijn/haar kunstintresses. 
 
-### Oriënteren en begrijpen
+## Oriënteren en begrijpen
 In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdiept?
 
 * Ik heb mezelf voorafgaand week 5 verdiept in de technische theorie die in de kennisbank staat. Ik heb enkele onderwerpen zoals variablen, functies, arrays, logica etc. in eigen woorden herschreven en in het kort genoteerd, zodat ik het beter begrijp en hier makkelijker op terug kan komen.  
@@ -12,7 +12,7 @@ In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdi
 * We hebben nagedacht over, hoe gebruikers zullen interacteren met onze app, met extra aandacht voor hun voorkeuren. Dit betekent dat gebruikers hun interesses kunnen aangeven, zodat we workshops en evenementen kunnen aanbieden die daarbij passen. We hebben als team wat vragen opgesteld die gebruikers bij registratie of in het account zullen beantwoorden zodat we een idee krijgen van hun kunstinteresses. 
 
 
-### Verbeelden en conceptualiseren 
+## Verbeelden en conceptualiseren 
 
 * We hebben dus gebruik gemaakt voor een mindmap als brainstorm methode, om tot allerlei ideeën te komen omtrent matchen en kunst (in de breedste zin van het woord). Dit was de snelste manier om binnen een korte tijd zoveel mogelijk ideeën te genereren. En in te gaan op de ideeën van een ander teamlid. Waardoor nieuwe perspectieven ontstonden over het concept. 
 
@@ -25,12 +25,14 @@ Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze 
 
 * Daarnaast heeft elk teamlid een moodboard gemaakt, om aan andere teamleden te laten zien welke stijl iedereen vind passen bij het concept. Om dit uiteindelijk weer samen te voegen tot 1 stijl.
 
-### ~ Feedbacksessie 1 ~
+## ~ Feedbacksessie 1 ~
 - Requiremnetlist meetbaar maken, dus bijv. snel, wat is snel? 1, 5 of 10 minuten. 
 
 ***
 
-## ~ Week 5 ~
+# ~ Week 6 ~
+
+
 
 ## ~ Feedbacksessie 2 ~
 
@@ -47,15 +49,15 @@ _"Ja, je kan ervoor kiezen om alleen Nederlandse events te fetchen. Je kiest er 
 _"Afbeeldingen zelf verzamelen +_ <br/>
 _Andere API daarvoor gebruiken"_
 * Aantal mensen per event?? Staat nergens op de website?<br/> 
-_"Dat klopt, maar staat wel in de API, onder 'capacity'. Hierbij kan je zelf de 'value' invullen" _
+_"Dat klopt, maar staat wel in de API, onder 'capacity'. Hierbij kan je zelf de 'value' invullen"_
 
-### Opmerkingen
-* Andere evenementen kan ook / suggesties onderaan pagina ;)
-* Gaaf! Evt. Google Maps kaart bij de locatie kop, laten zien ;)
+### Mijn opmerkingen
+* Suggesties onderaan de homepagina
+* Evt. Google Maps kaart bij de locatie kop, laten zien
 * Misschien is het leuk om op de homepagina een section te zetten met de events in de grootste steden van NL?
 
 ### Feedbackvragen
-
+n.v.t.
 ***
 
 Wat heb ik deze week gedaan per competentie? Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
