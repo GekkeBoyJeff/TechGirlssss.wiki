@@ -24,9 +24,17 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 
 # WEEK 5
 
-## verbeelden en conceptualiseren 
+## Samen ontwerpen
 
 In week 5 zijn ik, Abby en Tessa samen gekomen om het concept beter uit te werken. We hebben samen op school afgesproken om de me-fi schermen uit te werken en functionaliteiten te bespreken. We hebben alle me-fi schermen online verder uitgewerkt en samen besproken. 
+
+Ik zelf heb de notities gemaakt over welke schermen je krijgt te zien en welke links je daar op krijgt te zien.
+<img width="646" alt="Screenshot 2024-05-23 at 13 43 08" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/c6f984fb-6432-4717-96d7-d106acb11a19">
+
+Verder hebben wij nagedacht over wat voor informatie de gebruiker krijgt te zien als degene net op onze website terecht komt en hoe de gebruiker zo door onze website wordt geleid. We hebben inspiratie gedaan op Pinterest en andere websites om onze me-fi compleet te maken.
+
+<img width="824" alt="Screenshot 2024-05-23 at 13 43 01" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2883644c-6c67-44bb-adef-3cb10885a1a7">
+
 
  
 
