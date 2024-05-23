@@ -7,13 +7,15 @@ Deze week zijn we begonnen met het concretiseren van ons concept. Dit hebben we 
 ### Oriënteren en begrijpen
 In welke onderwerpen (technisch/visual/**interactie**) heb je je deze week verdiept?
 
-We hebben nagedacht over, hoe gebruikers zullen interacteren met onze app, met extra aandacht voor hun voorkeuren. Dit betekent dat gebruikers hun interesses kunnen aangeven, zodat we workshops en evenementen kunnen aanbieden die daarbij passen. We hebben als team wat vragen opgesteld die gebruikers bij registratie of in het account zullen beantwoorden zodat we een idee krijgen van hun kunstinteresses. 
+* We hebben nagedacht over, hoe gebruikers zullen interacteren met onze app, met extra aandacht voor hun voorkeuren. Dit betekent dat gebruikers hun interesses kunnen aangeven, zodat we workshops en evenementen kunnen aanbieden die daarbij passen. We hebben als team wat vragen opgesteld die gebruikers bij registratie of in het account zullen beantwoorden zodat we een idee krijgen van hun kunstinteresses. 
 
 
 ### Verbeelden en conceptualiseren 
 Welke belangen van de eindgebruiker heb je verwerkt in het concept? 
 
-Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze gebruikers zouden kunnen weergeven. Zoals nieuwe vriendschappen of inspiratie opdoen. Deze belangen helpen ons om nieuwe ideeën te bedenken en zullen later deze week de basis vormen voor het uitwerken van de belangrijkste functie van onze website. (Requirment list)
+* 
+
+* Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze gebruikers zouden kunnen weergeven. Zoals nieuwe vriendschappen of inspiratie opdoen. Deze belangen helpen ons om nieuwe ideeën te bedenken en zullen later deze week de basis vormen voor het uitwerken van de belangrijkste functie van onze website. (Requirment list)
 
 ## ~ Feedbacksessie 1 ~
 - Requiremnetlist meetbaar maken, dus bijv. snel, wat is snel? 1, 5 of 10 minuten. 
