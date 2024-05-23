@@ -1,17 +1,17 @@
 # WEEK 4
 
-Ik en mijn teamleden zijn samen gekomen om te brainstormen over het concept. We hadden al een richting gekozen, maar we wisten nog niet hoe wij gebruikers gaan matchen op onze website en welke functionaliteiten wij willen gebruiken. 
+Deze week heb ik samen met mijn teamleden gebrainstormd over het concept dat we willen uitwerken. In de voorgaande lessen hebben we besloten om ons te richten op kunst, een richting die ons allemaal aanspreekt. We hebben echter nog niet precies bepaald hoe we gebruikers willen matchen en welke functionaliteiten onze website moet bevatten.
 
 ## oriënteren en begrijpen  
-Tijdens de lessen en buiten school heb ik mij verdiept in Javascript. Ook heb ik samen met mijn teamleden gezeten en uitleg gekregen van Jeffrey over back-end stof. 
+Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript. Daarnaast hebben mijn teamleden en ik een sessie gehad met Jeffrey, waarin hij ons meer uitleg gaf over back-end technologieën.
 
 ## verbeelden en conceptualiseren 
-Wij hebben samen een mindmap/woordweb gemaakt. We hebben in deze mindmap verschillende ideeën bedacht en beschreven die passend zijn bij het thema kunst. Hieruit zijn we samen op een concept gekomen waarbij iedereen het met elkaar eens was. 
+Samen hebben we een mindmap/woordweb gemaakt waarin we verschillende ideeën rondom het thema kunst hebben vastgelegd. Iedereen droeg veel ideeën aan en we hebben uiteindelijk gezamenlijk besloten hoe we ons concept verder zouden uitwerken.
 
 ### Ons concept
 In het kort: gebruikers laten matchen met passende workshops & evenementen aan de hand van persoonlijke kunst voorkeuren.
 
-Wij hebben samen onderzoek gedaan naar vragen die handig zijn om te stellen tijdens het inlog proces van de gebruiker. Tijdens dit proces is het belangrijk dat er een goed beeld wordt gemaakt van de gebruiker en op basis daarvan passende workshops of evenementen worden getoond op de gebruiker zijn scherm. Daarnaast hebben wij nagedacht over hoe de data wordt verzameld. 
+We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens het inlogproces van de gebruiker. Het is belangrijk dat we een goed profiel van de gebruiker opstellen, zodat we gepersonaliseerde workshops en evenementen kunnen aanbevelen. Daarnaast hebben we nagedacht over de manier waarop we deze data gaan verzamelen.
 
 Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn maar misschien niet haalbaar zijn:
 * Op basis van de persoonlijke voorkeuren van de gebruiker worden er suggesties gegeven van evenementen & workshops waarbij er groepen van gebruikers aanbevolen worden met dezelfde voorkeuren. 
@@ -20,7 +20,7 @@ Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn
 
 ## Opbrengst feedback week 4
 
-Het is belangrijk dat we duidelijk een beeld hebben van alle must haves die wij willen uitwerken. Ook is het belangrijk dat we een aantal kunststromingen kiezen, zodat het niet te breed wordt. 
+Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we willen uitwerken. Daarnaast moeten we een selectie van kunststromingen maken om de focus te behouden en het project niet te breed te maken.
 
 # WEEK 5
 
