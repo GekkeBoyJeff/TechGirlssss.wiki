@@ -67,7 +67,8 @@ Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanne
 ## Oriënteren en begrijpen
 
 We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevraagd. We waren nog onzeker over hoe we de gebruikers aan de hand van de gestelde vragen kunnen matchen aan evenementen. Daarom hebben we het internet afgezocht naar evenementen-API's. Het kostte wat moeite, maar uiteindelijk vond Jeffrey een website die een geschikte API bood: [Eventbrite](https://www.eventbrite.com/). We hebben alles doorgenomen en onderzoek gedaan naar de attributen. Op basis hiervan hebben we notities gemaakt voor aanpassingen aan onze me-fi pagina's, die we later zullen uitwerken.
-Wireframes vragen, aantekeningen en aanpassingen
+
+## Wireframes vragen, aantekeningen en aanpassingen
 
 ### Wat we nog willen toevoegen:
 
