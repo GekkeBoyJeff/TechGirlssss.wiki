@@ -1,4 +1,4 @@
-https://dlo.mijnhva.nl/d2l/le/content/537749/Home
+https://dlo.mijnhva.nl/d2l/le/content/537749/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-2037229
 
 # Wiki
 Je bereidt je voor op de wekelijkse feedbacksessies door aan de hand van de competenties een bondig verslag te schrijven van je voortgang van die week. Dit doe je in een persoonlijke wiki op Github. Je laat zien wat je hebt gedaan (product, experiment) en welke keuzes je hebt gemaakt (proces). Ook bereid je op basis van je voortgang feedbackvragen voor. Wanneer nodig formuleer je ook hulpvragen over taken of verantwoordelijkheden die je niet of niet goed genoeg in je eentje kan uitvoeren. Deze vragen en de feedback die je van medestudenten en docenten hierop ontvangt, verwerk je ook in het verslag.
