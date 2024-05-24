@@ -108,6 +108,8 @@ U* pcoming events/this week toevoegen?
 
 * Profielpagina, edit en settings uitwerken?
 
+Eventbrite attributes
+
 <img width="509" alt="Screenshot 2024-05-23 at 16 17 35" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5c8989f7-9c07-4a70-b043-d7571c42be4d">
 
 ### Feedback vragen voor docent 
