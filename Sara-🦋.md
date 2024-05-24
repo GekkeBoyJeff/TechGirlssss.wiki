@@ -78,7 +78,7 @@ We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevr
 
 ### Wat we gaan veranderen of tweaken
 
-U* pcoming events/this week toevoegen?
+* Upcoming events/this week toevoegen?
 
 * Footer iets uitgebreider, Get involved
 
