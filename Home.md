@@ -136,11 +136,11 @@ Zodat ik mijn sociale kring kan uitbreiden en nieuwe vriendschappen kan opbouwen
 
 ![Frame 1](https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/7fd222ed-b9e3-4911-ac95-f19de5211168)
 
-Week 5
+# Week 5
 
-Wireframes vragen, aantekeningen en aanpassingen
+## Wireframes vragen, aantekeningen en aanpassingen
 
-Wat we nog willen toevoegen
+### Wat we nog willen toevoegen
 
 * Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs
 
