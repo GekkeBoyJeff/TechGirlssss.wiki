@@ -90,6 +90,8 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 **B. Verbeelden en conceptualiseren**
 
+* We zijn week 5 begonnen met het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die we hierin moeten en die we willen toevoegen. Hierna hebben we de schermen Me/Fi uitgewerkt 
+
 **C. Prototypen en uitwerken**
 
 **D. Evalueren**
