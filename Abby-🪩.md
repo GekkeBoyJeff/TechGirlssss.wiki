@@ -90,7 +90,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 **B. Verbeelden en conceptualiseren**
 
-* We zijn week 5 begonnen met het samenkomen buiten de lessen en het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die hierin moeten en die we willen toevoegen. Hierna hebben we de schermen Me/Fi uitgewerkt en deze punten verwerkt.
+* We zijn week 5 begonnen met het samenkomen buiten de les om en het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die hierin moeten en die we willen toevoegen. Hierna hebben we de schermen Me/Fi uitgewerkt en deze punten verwerkt.
 
 * 
 
@@ -98,14 +98,16 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 * Na het bespreken van de Me-Fi schermen met ons team hebben we een stijlblad gemaakt om duidelijk beeld te krijgen van onze stijl en de opmaak van de elementen.
 
+* Met drie vooral designers in het team wilde we de schermen eerst volledig Hi/Fi uitwerken om een goed beeld te krijgen van hoe het resultaat eruit komt te zien en dit zo voor ons als designers makkelijker te kunnen coderen. Dit omdat we vaak gaan de weg ontwerpen en dingen dus vaak nog achteraf aangepast worden. Door eerst dit visueel uit te werken in plaats van tijdens het coderen dit op te bouwen en te bedenken, waardoor je continu aanpassingen moet doen en experimenteren met de code, scheelt dit een heleboel tijd, onduidelijkheid en latere aanpassingen.
+
 
 **D. Evalueren**
 
-> * Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Onderstaand het overzicht met onze aantekeningen:
+* Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Onderstaand het overzicht met onze aantekeningen:
 
 **Wireframes aantekeningen, aanpassingen en vragen**
 
-
+</br>
 **Wat we (mogelijk) nog willen toevoegen**
 
 * Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs, zodat gebruikers hier meteen op kunnen zoeken
@@ -129,6 +131,24 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 * Een personal recommendations pagina maken en homepagina laten aanpassen als je ingelogd bent met nieuwe aanbevelingen, om na het matching proces dit persoonlijker te maken
 
 * Light/dark mode knop, language en cookies in dunne banner bovenaan met light/dark mode en language weergeven op basis van browser instellingen
+
+
+Wat we gaan veranderen of tweaken en waarom
+
+* Footer iets uitgebreider, Get involved, om mensen aan te sporen te starten met verschillende acties
+
+* Amount of people(attendees) gebruiken wanneer er geen max. aantal mensen is en capacity gebruiken wanneer beperkte plekken zijn
+
+* Reserve a spot/tickets knop veranderen, waarbij je meteen je plek/ticket kan reserveren en ook voor meerdere tegelijk, als je iemand wilt meenemen bijvoorbeeld
+
+* Kopje toevoegen met hoe populair een evenement is, met bijvoorbeeld ‘Almost full’ of ‘Only a few tickets left’
+
+* Images impression van internet halen ipv API, we willen foto’s van een evenement of locatie toevoegen om een indruk te geven, deze staan niet in de API en willen we toevoegen door deze van het internet te halen
+
+* Which artistic themes spark joy for you? -vraag weglaten, omdat we dit achteraf gezien niet echt kunnen combineren met de API en heeft waarschijnlijk geen meerwaarde voor het matchen van mensen 
+
+* Pinterest board functie weglaten, achteraf gezien willen we toch een API gebruiken voor de informatie en data voor de evenementen in plaats van het kunnen toevoegen van de gebruiker zijn/haar Pinterest in het matching proces. Dit omdat het linken van deze Pinterest afbeeldingen aan onze events erg moeilijk blijkt te zijn.
+
 
 
 ## Feedbackvragen
