@@ -90,11 +90,47 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 **B. Verbeelden en conceptualiseren**
 
-* We zijn week 5 begonnen met het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die we hierin moeten en die we willen toevoegen. Hierna hebben we de schermen Me/Fi uitgewerkt 
+* We zijn week 5 begonnen met het samenkomen buiten de lessen en het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die hierin moeten en die we willen toevoegen. Hierna hebben we de schermen Me/Fi uitgewerkt en deze punten verwerkt.
+
+* 
 
 **C. Prototypen en uitwerken**
 
+* Na het bespreken van de Me-Fi schermen met ons team hebben we een stijlblad gemaakt om duidelijk beeld te krijgen van onze stijl en de opmaak van de elementen.
+
+
 **D. Evalueren**
+
+* Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Onderstaand het overzicht met onze aantekeningen:
+
+
+**Wireframes aantekeningen, aanpassingen en vragen**
+
+
+**Wat we (mogelijk) nog willen toevoegen**
+
+* Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs, zodat gebruikers hier meteen op kunnen zoeken
+
+* Social highlight toevoegen aan homepage
+
+* Upcoming events/this week toevoegen
+
+* Bij de event overzichten wat basisinfo als locatie, tijd en prijs als secundaire info toevoegen, zodat dit in één opslag duidelijk is voor de gebruiker en deze niet helemaal door hoeft te klikken naar de detail pagina van het event
+
+* Start your own event onderdeel toevoegen aan event pagina
+
+* Duur in totale tijd toevoegen
+
+* Organisator/host toevoegen
+
+* Google maps functie bij location toevoegen
+
+* Like/opslaan en deel button toevoegen
+
+* Een personal recommendations pagina maken en homepagina laten aanpassen als je ingelogd bent met nieuwe aanbevelingen, om na het matching proces dit persoonlijker te maken
+
+* Light/dark mode knop, language en cookies in dunne banner bovenaan met light/dark mode en language weergeven op basis van browser instellingen
+
 
 ## Feedbackvragen
 
