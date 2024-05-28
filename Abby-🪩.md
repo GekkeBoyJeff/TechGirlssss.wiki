@@ -79,6 +79,7 @@ Eigen evenementen organiseren
 
 ## Opbrengst van de feedback
 Bevestiging dat het idee en onderwerp heel groot, klein houden en goed onderscheiden wat must have is en wat extra is(wat we graag willen uitwerken als er tijd voor is).
+Engels en Nederlands ondersteunen met alleen een module en knop is niet complex genoeg, kan wel via browser instellingen.
 
 # Week 5
 
@@ -98,17 +99,17 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 * Na het bespreken van de Me-Fi schermen met ons team hebben we een stijlblad gemaakt om duidelijk beeld te krijgen van onze stijl en de opmaak van de elementen.
 
-* Met drie vooral designers in het team wilde we de schermen eerst volledig Hi/Fi uitwerken om een goed beeld te krijgen van hoe het resultaat eruit komt te zien en dit zo voor ons als designers makkelijker te kunnen coderen. Dit omdat we vaak gaan de weg ontwerpen en dingen dus vaak nog achteraf aangepast worden. Door eerst dit visueel uit te werken in plaats van tijdens het coderen dit op te bouwen en te bedenken, waardoor je continu aanpassingen moet doen en experimenteren met de code, scheelt dit een heleboel tijd, onduidelijkheid en latere aanpassingen.
+* Met drie vooral designers in het team wilde we de schermen eerst volledig Hi/Fi uitwerken om een goed beeld te krijgen van hoe het resultaat eruit komt te zien en dit zo voor ons als designers makkelijker te kunnen coderen. Dit omdat we vaak gaan de weg ontwerpen en dingen dus vaak nog achteraf aangepast worden. Door eerst dit visueel uit te werken in plaats van tijdens het coderen dit op te bouwen en te bedenken, waardoor je continu aanpassingen moet doen en moet experimenteren met de code, scheelt dit een heleboel tijd, onduidelijkheid en latere aanpassingen.
 
 
 **D. Evalueren**
 
 * Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Onderstaand het overzicht met onze aantekeningen:
 
-**Wireframes aantekeningen, aanpassingen en vragen**
+### Wireframes aantekeningen, aanpassingen en vragen
 
-</br>
-**Wat we (mogelijk) nog willen toevoegen**
+
+### Wat we (mogelijk) nog willen toevoegen
 
 * Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs, zodat gebruikers hier meteen op kunnen zoeken
 
@@ -133,7 +134,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 * Light/dark mode knop, language en cookies in dunne banner bovenaan met light/dark mode en language weergeven op basis van browser instellingen
 
 
-Wat we gaan veranderen of tweaken en waarom
+**Wat we gaan veranderen of tweaken en waarom**
 
 * Footer iets uitgebreider, Get involved, om mensen aan te sporen te starten met verschillende acties
 
