@@ -101,8 +101,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 **D. Evalueren**
 
-* Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Onderstaand het overzicht met onze aantekeningen:
-
+> * Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Onderstaand het overzicht met onze aantekeningen:
 
 **Wireframes aantekeningen, aanpassingen en vragen**
 
