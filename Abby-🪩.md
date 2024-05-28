@@ -20,7 +20,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 * Verder heb ik al wat eerste vormgeving inspiratie verzameld op Pinterest om zo een indruk te krijgen van andere websites met een vergelijkbaar doel en hoe hun ontwerp eruit ziet
 <img width="800" alt="Screenshot 2024-05-17 at 00 44 22" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/465bc85c-3dec-4bec-9143-6fe485cdd153">
 
-* Ook hebben we overlegt over hoe we de data gaan aanpakken(dummydata of, dat we grenzen moeten bedenken en geven aan kunst, welke vragen we moeten stellen en functionaliteiten die we willen toevoegen
+* Ook hebben we overlegt over hoe we de data gaan aanpakken(dummydata en data van Pinterest API fetchen), dat we grenzen moeten bedenken en geven aan kunst, welke vragen we moeten stellen en functionaliteiten die we willen toevoegen
 
 * Bij het bedenken van mogelijke vragen (en functionaliteiten) die we de gebruiker willen en moeten stellen hebben we vooral eerst geprobeerd na te denken over wat van belang is voor de gebruiker, hoofdzakelijk het vinden van een leuk evenement wat bij de gebruiker past. Door na te denken wat maakt dat een evenement bij een gebruiker past hebben we mogelijke vragen opgesteld om te kunnen stellen:
 
@@ -87,29 +87,29 @@ Engels en Nederlands ondersteunen met alleen een module en knop is niet complex 
 
 Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
-**A. Oriënteren en begrijpen**
+### A. Oriënteren en begrijpen
 
-**B. Verbeelden en conceptualiseren**
+### B. Verbeelden en conceptualiseren
 
 * We zijn week 5 begonnen met het samenkomen buiten de les om en het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die hierin moeten en die we willen toevoegen. Hierna hebben we de schermen Me/Fi uitgewerkt en deze punten verwerkt.
 
 * 
 
-**C. Prototypen en uitwerken**
+### C. Prototypen en uitwerken
 
 * Na het bespreken van de Me-Fi schermen met ons team hebben we een stijlblad gemaakt om duidelijk beeld te krijgen van onze stijl en de opmaak van de elementen.
 
 * Met drie vooral designers in het team wilde we de schermen eerst volledig Hi/Fi uitwerken om een goed beeld te krijgen van hoe het resultaat eruit komt te zien en dit zo voor ons als designers makkelijker te kunnen coderen. Dit omdat we vaak gaan de weg ontwerpen en dingen dus vaak nog achteraf aangepast worden. Door eerst dit visueel uit te werken in plaats van tijdens het coderen dit op te bouwen en te bedenken, waardoor je continu aanpassingen moet doen en moet experimenteren met de code, scheelt dit een heleboel tijd, onduidelijkheid en latere aanpassingen.
 
 
-**D. Evalueren**
+### D. Evalueren
 
 * Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Onderstaand het overzicht met onze aantekeningen:
 
-### Wireframes aantekeningen, aanpassingen en vragen
+#### Wireframes aantekeningen, aanpassingen en vragen
 
 
-### Wat we (mogelijk) nog willen toevoegen
+#### Wat we (mogelijk) nog willen toevoegen
 
 * Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs, zodat gebruikers hier meteen op kunnen zoeken
 
@@ -134,7 +134,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 * Light/dark mode knop, language en cookies in dunne banner bovenaan met light/dark mode en language weergeven op basis van browser instellingen
 
 
-**Wat we gaan veranderen of tweaken en waarom**
+#### Wat we gaan veranderen of tweaken en waarom
 
 * Footer iets uitgebreider, Get involved, om mensen aan te sporen te starten met verschillende acties
 
@@ -154,7 +154,10 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 ## Feedbackvragen
 
+
 ## Hulpvragen
+
+* Moeten we de profielpagina uitwerken met edit en settings zodat de gebruiker zijn account kan aanpassen?
 
 ## Opbrengst van de feedback
 
