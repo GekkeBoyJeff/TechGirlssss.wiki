@@ -104,7 +104,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 ### D. Evalueren
 
-* Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Bij deze besprekingen kwamen we ook tot de conclusie dat het misschien toch beter is om een API te gebruiken voor de van Onderstaand het overzicht met onze aantekeningen:
+* Tijdens het bespreken en doornemen van de schermen, hebben we vragen gesteld aan elkaar en aantekeningen gemaakt van verbeteringen voor de Hi-Fi versie. Bij deze besprekingen kwamen we ook tot de conclusie dat het misschien toch beter is om een API te gebruiken voor de data en informatie van evenementen ipv van Onderstaand het overzicht met onze aantekeningen:
 
 #### Wireframes aantekeningen, aanpassingen en vragen
 
