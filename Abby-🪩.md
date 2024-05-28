@@ -15,14 +15,19 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 ### B. Verbeelden en conceptualiseren
 
 * Mijn het team hebben we onze eerste ideeën verder uitgewerkt tot een echt concept. We zijn hierbij verder gegaan op ons eerste idee om een matching website te maken omtrent kunst, omdat het een breed onderwerp is en daardoor voor iedereen iets leuks uit te halen valt en ook veel mogelijkheden biedt. 
-* Door gebruik te maken van een mindmap/bloom association als brainstorm methode hebben we ons match component uitgedacht tot het matchen van mensen aan evenementen/workshops. We kozen voor deze methode omdat we hierdoor snel op allerlei dingen en ideeën kwamen om mee of op te matchen. Ook dingen die niet zo zeer bij kunst horen. Hierbij konden we ook makkelijk op elkaars ideeën doorwerken, waardoor er nog meer ideeën kwamen. Uiteindelijk hebben we voor evenementen/workshops gekozen, omdat dit goed past bij ons eerste idee en we hierop verder kunnen met leuke functionaliteiten en vormgeving.
+
+* Door gebruik te maken van een mindmap/bloom association als brainstorm methode hebben we ons match component uitgedacht tot het matchen van mensen aan evenementen/workshops. We kozen voor deze methode omdat we hierdoor snel op allerlei dingen en ideeën kwamen om mee ,of op te matchen. Ook dingen die niet zo zeer bij kunst horen. Hierbij konden we ook makkelijk op elkaars ideeën doorwerken, waardoor er nog meer ideeën kwamen. Uiteindelijk hebben we voor evenementen/workshops gekozen, omdat dit goed past bij ons eerste idee en we hierop verder kunnen met leuke functionaliteiten en vormgeving.
 
 * Verder heb ik al wat eerste vormgeving inspiratie verzameld op Pinterest om zo een indruk te krijgen van andere websites met een vergelijkbaar doel en hoe hun ontwerp eruit ziet
 <img width="800" alt="Screenshot 2024-05-17 at 00 44 22" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/465bc85c-3dec-4bec-9143-6fe485cdd153">
 
-* Ook hebben we overlegt over hoe we de data gaan aanpakken(dummydata en data van Pinterest API fetchen), dat we grenzen moeten bedenken en geven aan kunst, welke vragen we moeten stellen en functionaliteiten die we willen toevoegen
+* Ook hebben we overlegt over hoe we de data gaan aanpakken(dummydata en data van Pinterest API fetchen), dat we grenzen moeten bedenken en geven aan kunst, welke vragen we moeten stellen en welke functionaliteiten we willen toevoegen
 
-* Bij het bedenken van mogelijke vragen (en functionaliteiten) die we de gebruiker willen en moeten stellen hebben we vooral eerst geprobeerd na te denken over wat van belang is voor de gebruiker, hoofdzakelijk het vinden van een leuk evenement wat bij de gebruiker past. Door na te denken wat maakt dat een evenement bij een gebruiker past hebben we mogelijke vragen opgesteld om te kunnen stellen:
+Een goede evenementen en workshop API vinden was vrij lastig, waardoor we bedacht hebben data van een API te fetchen en te gebruiken in het matching proces, waarbij de gebruiker zijn/haar voorkeuren aangeeft mbt kunst en sfeer. We willen hierbij de gebruiker de mogelijkheid geven zijn/haar Pinterest borden en pins toevoegen om zo een beter beeld van de gebruiker en zijn/haar voorkeuren te krijgen en beter te kunnen matchen aan een event. Specifiek willen we deze link leggen door keywords. Data voor evenementen schieten we zelf in mbv dummydata die we zelf verzamelen. Twee mensen maken bijvoorbeeld een lijst voor de database met de evenementen(zelf bedacht of van het internet gehaald) en de benodigde informatie en data hiervan voor de functionaliteiten, zoals filters.
+
+Dat we het kunstonderdeel en 'wat is kunst' klein moeten houden willen we doen door voor onszelf een aantal kunststromingen en onderwerpen uit te zoeken en het hierbij te houden.
+
+* Bij het bedenken van mogelijke vragen (en functionaliteiten) die we de gebruiker willen en moeten stellen hebben we vooral eerst geprobeerd na te denken over wat van belang is voor de gebruiker, hoofdzakelijk het vinden van een leuk evenement wat bij de gebruiker past. Door te kijken naar kenmerken van evenementen, zoals of ze groot/klein zijn(hoeveelheid mensen), de locatie en het tijdstrip(in ochtend of avond) weten we wat we van de gebruiker te weten moeten komen. Is hij/zij een avondmens of ochtendmens en een introvert of extravert? Mogelijke vragen die we hebben opgesteld:
 
 #### Persoonlijke vragen
 * Naam
