@@ -104,6 +104,8 @@ We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevr
 
 * Een personal recommendations pagina maken en homepagina laten aanpassen als je ingelogd bent
 
+Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces, krijgt hij een persoonlijke aanbevelingspagina te zien met evenementen en workshops die bij zijn voorkeuren passen. Mijn teamleden en ik twijfelden of we deze persoonlijke aanbevelingen op de homepage moesten tonen, zodat er bij elk bezoek nieuwe aanbevelingen worden gegenereerd en zichtbaar zijn op de homepage, of dat we deze aanbevelingen op de evenementenpagina moesten plaatsen in een aparte sectie. Uiteindelijk hebben we besloten om een speciale pagina te maken waar gebruikers hun persoonlijke aanbevelingen kunnen bekijken. Deze persoonlijke pagina kun je ook vinden in de navigatie menu (my events).
+
 * Light/dark mode knop/language en cookies in dunne banner
 
 * Profielpagina, edit en settings uitwerken?
