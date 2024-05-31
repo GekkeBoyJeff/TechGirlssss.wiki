@@ -117,6 +117,7 @@ Eventbrite attributes
 2. Zijn de filters die wij gebruiken voor het zoeken naar evenementen duidelijk of zijn hier nog aanpassingen voor nodig?
 3. Waar moeten wij opletten voor het gebruiken van de gekozen API?
 
+## Opbrengst feedback week 5
 
 
 
