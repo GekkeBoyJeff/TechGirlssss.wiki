@@ -8,6 +8,7 @@ Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript. Daarnaa
 ## verbeelden en conceptualiseren 
 Samen hebben we een mindmap/woordweb gemaakt waarin we verschillende ideeën rondom het thema kunst hebben vastgelegd. Iedereen droeg veel ideeën aan en we hebben uiteindelijk gezamenlijk besloten hoe we ons concept verder zouden uitwerken.
 
+
 ### Ons concept
 In het kort: gebruikers laten matchen met passende workshops & evenementen aan de hand van persoonlijke kunst voorkeuren.
 
