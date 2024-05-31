@@ -139,6 +139,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 Na het persoonlijke registratieproces komt de gebruiker op een persoonlijke aanbevelingspagina met de evenementen en workshops waaraan de gebruiker is gematcht. En nadat een gebruiker de website opnieuw bezoekt worden er nieuwe matches verzameld en getoond, op basis van het profiel van de gebruiker, uit de nieuwe evenementen en workshops op de homepagina.
 Eerst wilde we deze persoonlijke resultaten op de evenementen overzichtspagina in een carousel zetten of de resultaten alleen bij het profiel zetten. 
 Omdat ons hele concept om persoonlijke aanbevelingen en matches gaat, mag je ervan uit gaan dat gebruikers om deze reden de website bezoeken, daarom hebben we concept zo uitgewerkt dat er een ‘dedicated’ pagina is na het registratieproces met de matches en dat elke keer als de gebruiker opnieuw de website bezoekt er weer nieuwe persoonlijke matches klaar staan. Zo wordt het persoonlijker voor de gebruiker en krijgt deze meteen te zien waar hij/zij voor komt, zonder hiervoor te moeten navigeren of moeite te doen.
+**Screenshots toevoegen**
 
 * Light/dark mode knop, language en cookies in dunne banner bovenaan met light/dark mode en language weergeven op basis van browser instellingen
 
