@@ -220,7 +220,7 @@ Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback
   }
 
 
-Ik heb dit toen proberen aan te passen om de grid-column-end te zetten op 2, zodat de tekst dan zou doorlopen. Dit werkte niet. Ik heb gespeeld met de columns en de rows, maar niks heeft geholpen. Ik heb hulp gevraagd aan Chat GPT. Chat GPT kwam met een oplossing, namelijk twee columns van 0.5fr en een row van 0.2 en eentje automatisch. Ook heb ik dit aan de h1 en p toegevoegd (grid-columns: 1 / 3;), zodat beide elementen uitgestrekt zijn over beide columns.
+Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lopen, maar dit werkte niet. Ik heb geëxperimenteerd met de kolommen en rijen, maar niets hielp. Daarom heb ik hulp gevraagd aan ChatGPT. ChatGPT stelde voor om twee kolommen van 0.5fr te gebruiken en een rij van 0.2fr en één automatisch. Daarnaast heb ik dit toegepast op de h1- en p-elementen (grid-columns: 1 / 3;), zodat beide elementen zich over beide kolommen uitstrekken.
 
 /*///////////////*/
 /*💻💻BANNER HOMEPAGE💻💻*/
