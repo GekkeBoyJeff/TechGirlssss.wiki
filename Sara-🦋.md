@@ -191,7 +191,9 @@ Hi-fi Figma banner
 
 Ik ben begonnen in een eigen branch genaamd homepageBanner. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Alles verliep prima. Ook met mijn css verliep het soepel. 
 
-Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback van Abby om de titel (h1) en p nog langer door te laten lopen over de images, zoals je kan zien bij de hi-fi. Bij mij stond het nog in 1 vak, namelijk column 1. Ook liep de tekst niet helemaal lekker.
+<img width="695" alt="Screenshot 2024-06-06 at 19 35 41" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/93f4a142-a312-44cc-bdaf-bf631a1cd935">
+
+Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback van Abby om de titel (h1) en p nog langer door te laten lopen over de images, zoals je kan zien bij de hi-fi. Bij mij stond het nog in 1 vak, namelijk column 1. Ook liep de tekst niet helemaal lekker. 
 
 <img width="1400" alt="Screenshot 2024-06-06 at 19 43 06" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/eb88dfc2-fdbc-46fb-9e87-0cbadc9f82a0">
 
@@ -218,10 +220,76 @@ Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback
   }
 
 
+Ik heb dit toen proberen aan te passen om de grid-column-end te zetten op 2, zodat de tekst dan zou doorlopen. Dit werkte niet. Ik heb gespeeld met de columns en de rows, maar niks heeft geholpen. Ik heb hulp gevraagd aan Chat GPT. Chat GPT kwam met een oplossing, namelijk twee columns van 0.5fr en een row van 0.2 en eentje automatisch. Ook heb ik dit aan de h1 en p toegevoegd (grid-columns: 1 / 3;), zodat beide elementen uitgestrekt zijn over beide columns.
 
-<img width="695" alt="Screenshot 2024-06-06 at 19 35 41" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/93f4a142-a312-44cc-bdaf-bf631a1cd935">
+/*///////////////*/
+/*💻💻BANNER HOMEPAGE💻💻*/
+/*//////////////*/
 
-Ik heb dit toen proberen aan te passen om de grid-column-end te zetten op 2, zodat de tekst dan zou doorlopen. Dit werkte niet.
+.home_banner {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr;
+    grid-template-rows: 0.2fr 0;
+    height: 80vh;
+}
+
+.home_banner img:nth-of-type(1) {
+    filter: contrast(105%) brightness(100%) grayscale(10%);
+    width: 100%;
+    height: 75vh;
+    object-fit: cover;
+
+    grid-column-start: 1;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    z-index: 0;
+}
+
+.home_banner img:nth-of-type(2) {
+    filter: contrast(120%) brightness(100%) grayscale(10%);
+    width: 100%;
+    height: 75vh;
+    object-fit: cover;
+
+    grid-column-start: 2;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    z-index: 0;
+}
+  .home_banner h1 {
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
+
+    grid-column: 1 / 3;
+    grid-row-start: 1;
+    z-index: 100;
+    margin: 2rem;
+  }
+
+  .home_banner p {
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
+
+    grid-column: 1 / 3;
+    grid-row-start: 1;
+    z-index: 100;
+    align-self: flex-start;
+    margin: 14rem 0rem 0rem 2rem;
+    padding: 0;
+  }
+
+  .container_primarybtn {
+    grid-column: 1 / 3;
+    grid-row-start: 1;
+    z-index: 100;
+    align-self: center;
+    margin: 14rem 0rem 0rem 2rem;
+}
+
+<img width="1435" alt="Screenshot 2024-06-06 at 19 46 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2dffd2d3-2422-44af-8d98-7441fb67f415">
+
 
 
 
