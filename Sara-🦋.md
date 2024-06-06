@@ -59,10 +59,12 @@ Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn
 * Interactie hebben met andere gebruikers
 * Zelf evenementen bedenken en groepen creëren.
 
-## Vragen voor de teamleden
+## Feedbackvragen
 * Wie doet wat? (takenverdeling)
 * Hoe gaat de vormgeving eruit zien?
 * Welke functies zijn must haves? 
+
+## Hulpvragen
 
 ## Opbrengst feedback week 4
 
@@ -142,16 +144,18 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 * Profielpagina, edit en settings uitwerken?
 
 
-### Feedback vragen voor docent 
+## Feedback vragen voor docent 
 1. Is het noodzakelijk om de mogelijkheid voor het aanpassen van profielinstellingen te implementeren op onze website?
 2. Zijn de filters die wij gebruiken voor het zoeken naar evenementen duidelijk of zijn hier nog aanpassingen voor nodig?
 3. Waar moeten wij opletten voor het gebruiken van de gekozen API?
+
+## Hulpvragen
 
 ## Opbrengst feedback week 5
 
 **Berry:** Het is niet nodig om profielinstellingen te verwerken op jullie website, als de basis functies maar werken.
 
-
+# WEEK 6
 
 
 ***
