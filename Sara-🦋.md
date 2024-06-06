@@ -153,7 +153,10 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 
 ## Opbrengst feedback week 5
 
-**Berry:** Het is niet nodig om profielinstellingen te verwerken op jullie website, als de basis functies maar werken.
+**Berry:** 
+* Het is niet nodig om profielinstellingen te verwerken op jullie website, als de basis functies maar werken.
+* Het is belangrijk om te kijken of de gekozen filters overeenkomen met jullie gekozen API
+
 
 # WEEK 6
 
