@@ -2,19 +2,18 @@
 
 Deze week heb ik samen met mijn teamleden gebrainstormd over het concept dat we willen uitwerken. In de voorgaande lessen hebben we besloten om ons te richten op kunst, een richting die ons allemaal aanspreekt. We hebben echter nog niet precies bepaald hoe we gebruikers willen matchen en welke functionaliteiten onze website moet bevatten.
 
-## oriënteren en begrijpen  
+## A. Oriënteren en begrijpen
+
 Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript (kennisbank en huiswerkopdrachten). Daarnaast hebben mijn teamleden en ik een sessie gehad met Jeffrey, waarin hij ons meer uitleg gaf over back-end stof.
 
-## verbeelden en conceptualiseren 
+## B. Verbeelden en conceptualiseren
+
 Samen hebben we een mindmap/woordweb gemaakt waarin we verschillende ideeën rondom het thema kunst hebben vastgelegd. Iedereen droeg veel ideeën aan en we hebben uiteindelijk gezamenlijk besloten hoe we ons concept verder zouden uitwerken.
 
 ### Ons concept
 In het kort: gebruikers laten matchen met passende workshops & evenementen aan de hand van persoonlijke kunst voorkeuren.
 
 We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens het inlogproces van de gebruiker. Het is belangrijk dat we een goed profiel van de gebruiker opstellen, zodat we gepersonaliseerde workshops en evenementen kunnen aanbevelen. Daarnaast hebben we nagedacht over de manier waarop we deze data gaan verzamelen.
-
-Daarnaast hebben Abby en ik ons verdiept in de doelgroep. We hebben onderzoek gedaan naar verschillende websites die dezelfde soort functies hebben en content leveren. We hebben de basis informatie van de doelgroep op de home wiki geschreven.
-
 ### Vragen:
 
 **Persoonlijke vragen**
@@ -40,6 +39,18 @@ Daarnaast hebben Abby en ik ons verdiept in de doelgroep. We hebben onderzoek ge
 **Sfeer en emotie vragen**
 * Welke emotie wil je graag voelen of uitdrukken door kunst? (Vreugde, nostalgie, rust, opwinding)
 
+Daarnaast hebben Abby en ik ons verdiept in de doelgroep. We hebben onderzoek gedaan naar verschillende websites die dezelfde soort functies hebben en content leveren. We hebben de basis informatie van de doelgroep op de home wiki geschreven.
+
+
+## C. Prototypen en uitwerken
+
+-
+
+
+## D. Evalueren
+
+-
+
 ## Secundaire functies
 
 Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn maar misschien niet haalbaar zijn:
@@ -59,15 +70,9 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 
 # WEEK 5
 
-## Samen ontwerpen
+## A. Oriënteren en begrijpen
 
 In week 5 hebben Abby, Tessa en ik samengewerkt om ons concept verder uit te werken. We hebben op school afgesproken om de me-fi schermen te ontwerpen en de functionaliteiten te bespreken. Vervolgens hebben we alle me-fi schermen online verder uitgewerkt en gezamenlijk besproken. 
-
-
-## Prototypen en uitwerken 
-
-Daarna hebben wij samen een stijlblad gemaakt met de belangrijkste stijlelementen, zodat wij allemaal een duidelijk beeld hebben over hoe de website eruit komt te zien. 
-
 
 Ik zelf heb notities gemaakt over welke schermen wij willen uitwerken en wat voor informatie je krijgt te zien als gebruiker.
 <img width="646" alt="Screenshot 2024-05-23 at 13 43 08" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/c6f984fb-6432-4717-96d7-d106acb11a19">
@@ -76,8 +81,13 @@ Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanne
 
 <img width="824" alt="Screenshot 2024-05-23 at 13 43 01" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2883644c-6c67-44bb-adef-3cb10885a1a7">
 
-## Oriënteren en begrijpen
+## B. Verbeelden en conceptualiseren
 
+## C. Prototypen en uitwerken
+
+Wij hebben samen een stijlblad gemaakt met d
+
+## D. Evalueren
 We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevraagd. We waren nog onzeker over hoe we de gebruikers aan de hand van de gestelde vragen kunnen matchen aan evenementen. Daarom hebben we het internet afgezocht naar evenementen-API's. Het kostte wat moeite, maar uiteindelijk vond Jeffrey een website die een geschikte API bood: [Eventbrite](https://www.eventbrite.com/). We hebben alles doorgenomen en onderzoek gedaan naar de attributen. Op basis hiervan hebben we notities gemaakt voor aanpassingen aan onze me-fi pagina's, die we later zullen uitwerken.
 
 Eventbrite attributes
@@ -147,6 +157,19 @@ Wat heb ik deze week gedaan per competentie? Beschrijf wat je deze week hebt ged
 Welke hulpvragen heb ik? Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
 
 Welke feedbackvragen heb ik? Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+A. Oriënteren en begrijpen
+
+B. Verbeelden en conceptualiseren
+
+
+C. Prototypen en uitwerken
+
+
+
+
+D. Evalueren
+
 
 
 
