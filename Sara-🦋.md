@@ -3,16 +3,17 @@
 Deze week heb ik samen met mijn teamleden gebrainstormd over het concept dat we willen uitwerken. In de voorgaande lessen hebben we besloten om ons te richten op kunst, een richting die ons allemaal aanspreekt. We hebben echter nog niet precies bepaald hoe we gebruikers willen matchen en welke functionaliteiten onze website moet bevatten.
 
 ## oriënteren en begrijpen  
-Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript. Daarnaast hebben mijn teamleden en ik een sessie gehad met Jeffrey, waarin hij ons meer uitleg gaf over back-end stof.
+Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript (kennisbank en huiswerkopdrachten). Daarnaast hebben mijn teamleden en ik een sessie gehad met Jeffrey, waarin hij ons meer uitleg gaf over back-end stof.
 
 ## verbeelden en conceptualiseren 
 Samen hebben we een mindmap/woordweb gemaakt waarin we verschillende ideeën rondom het thema kunst hebben vastgelegd. Iedereen droeg veel ideeën aan en we hebben uiteindelijk gezamenlijk besloten hoe we ons concept verder zouden uitwerken.
-
 
 ### Ons concept
 In het kort: gebruikers laten matchen met passende workshops & evenementen aan de hand van persoonlijke kunst voorkeuren.
 
 We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens het inlogproces van de gebruiker. Het is belangrijk dat we een goed profiel van de gebruiker opstellen, zodat we gepersonaliseerde workshops en evenementen kunnen aanbevelen. Daarnaast hebben we nagedacht over de manier waarop we deze data gaan verzamelen.
+
+Daarnaast hebben Abby en ik ons verdiept in de doelgroep. We hebben onderzoek gedaan naar verschillende websites die dezelfde soort functies hebben en content leveren. We hebben de basis informatie van de doelgroep op de home wiki geschreven.
 
 ### Vragen:
 
@@ -47,6 +48,11 @@ Bij dit concept hadden we ook nog secundaire functies bedacht, die erg leuk zijn
 * Interactie hebben met andere gebruikers
 * Zelf evenementen bedenken en groepen creëren.
 
+## Vragen voor de teamleden
+* Wie doet wat? (takenverdeling)
+* Hoe gaat de vormgeving eruit zien?
+* Welke functies zijn must haves? 
+
 ## Opbrengst feedback week 4
 
 Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we willen uitwerken. Daarnaast moeten we een selectie van kunststromingen maken om de focus te behouden en het project niet te breed te maken.
@@ -55,7 +61,7 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 
 ## Samen ontwerpen
 
-In week 5 hebben Abby, Tessa en ik samengewerkt om ons concept verder uit te werken. We hebben op school afgesproken om de me-fi schermen te ontwerpen en de functionaliteiten te bespreken. Vervolgens hebben we alle me-fi schermen online verder uitgewerkt en gezamenlijk besproken.
+In week 5 hebben Abby, Tessa en ik samengewerkt om ons concept verder uit te werken. We hebben op school afgesproken om de me-fi schermen te ontwerpen en de functionaliteiten te bespreken. Vervolgens hebben we alle me-fi schermen online verder uitgewerkt en gezamenlijk besproken. 
 
 
 Ik zelf heb notities gemaakt over welke schermen wij willen uitwerken en wat voor informatie je krijgt te zien als gebruiker.
@@ -76,6 +82,8 @@ Eventbrite attributes
 ## Wireframes vragen, aantekeningen en aanpassingen
 
 ### Wat we nog willen toevoegen:
+
+*Evenementen kunnen opslaan en terug vinden op je account
 
 * Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs
 
@@ -114,6 +122,7 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 * Light/dark mode knop/language en cookies in dunne banner
 
 * Profielpagina, edit en settings uitwerken?
+
 
 ### Feedback vragen voor docent 
 1. Is het noodzakelijk om de mogelijkheid voor het aanpassen van profielinstellingen te implementeren op onze website?
