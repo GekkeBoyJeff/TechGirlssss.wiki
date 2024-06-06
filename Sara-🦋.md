@@ -160,6 +160,23 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 
 # WEEK 6
 
+Deze week zijn we begonnen met het maken van de hi-fi schermen en ben ik zelf begonnen met een stukje coderen.
+
+
+# A. Oriënteren en begrijpen
+
+# B. Verbeelden en conceptualiseren
+
+
+# C. Prototypen en uitwerken
+
+
+
+
+# D. Evalueren
+
+
+
 
 ***
 Wat heb ik deze week gedaan per competentie? Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
@@ -168,17 +185,17 @@ Welke hulpvragen heb ik? Welke dingen zijn nog niet duidelijk of moeilijk, waarb
 
 Welke feedbackvragen heb ik? Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
 
-A. Oriënteren en begrijpen
+# A. Oriënteren en begrijpen
 
-B. Verbeelden en conceptualiseren
-
-
-C. Prototypen en uitwerken
+# B. Verbeelden en conceptualiseren
 
 
+# C. Prototypen en uitwerken
 
 
-D. Evalueren
+
+
+# D. Evalueren
 
 
 
