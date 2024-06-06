@@ -189,32 +189,10 @@ Ik ben als eerst begonnen met het maken van de homepage banner. Dit is het eerst
 Hi-fi Figma banner 
 <img width="785" alt="Screenshot 2024-06-06 at 19 30 56" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5331d6ae-eedb-4ef7-9ef6-6d0948a174dc">
 
-`<section class="home_banner">
-  <h1>
-    Ignite Your Imagination, Discover Cr8.<span class="pixel_text"><br>Workshops & Events</span>
-  </h1>
+Ik ben begonnen in een eigen branch genaamd homepageBanner. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Alles verliep prima.
 
-  <p>
-    Cr8 brings you handpicked workshops and events that match your interests and
-    artistic style.<br> Dive into creative experiences designed just for you. We
-    connect you with experiences that spark your creativity.<br> Join us and explore
-    a world of endless possibilities.
-  </p>
+<img width="695" alt="Screenshot 2024-06-06 at 19 35 41" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/93f4a142-a312-44cc-bdaf-bf631a1cd935">
 
-  <img src="images/girlwithart.jpeg" alt="banner photo 1"/>
-  <img src="images/womanonchair.jpg" alt="banner photo 2"/>
-
-<div class="container_primarybtn">
-  <a class="primary_button" href="x" aria-label="Click to go to the event page">Explore workshops & events
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M17.6568 6.34315L6.34314 17.6569" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"/>
-<path d="M18.101 16.7327L18.101 7.4373C18.1019 7.23513 18.0627 7.03471 17.9856 6.84767C17.9086 6.66062 17.7953 6.4907 17.6523 6.34768C17.5093 6.20465 17.3394 6.09137 17.1523 6.01443C16.9653 5.93732 16.7649 5.89814 16.5627 5.89898L7.2673 5.89899" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  </svg>
-  </a>
-</div>
-
-  
-</section>`
 
 
 
