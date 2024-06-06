@@ -64,6 +64,8 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 In week 5 hebben Abby, Tessa en ik samengewerkt om ons concept verder uit te werken. We hebben op school afgesproken om de me-fi schermen te ontwerpen en de functionaliteiten te bespreken. Vervolgens hebben we alle me-fi schermen online verder uitgewerkt en gezamenlijk besproken. 
 
 
+
+
 Ik zelf heb notities gemaakt over welke schermen wij willen uitwerken en wat voor informatie je krijgt te zien als gebruiker.
 <img width="646" alt="Screenshot 2024-05-23 at 13 43 08" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/c6f984fb-6432-4717-96d7-d106acb11a19">
 
