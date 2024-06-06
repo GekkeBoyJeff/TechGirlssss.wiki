@@ -160,15 +160,31 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 
 # WEEK 6
 
-Deze week zijn we begonnen met het maken van de hi-fi schermen en ben ik zelf begonnen met een stukje coderen.
+Tijdens deze ben ik bezig geweest met de hi-fi homepage scherm en ben ik begonnen met het schrijven van code. 
 
 
 # A. Oriënteren en begrijpen
+
+Als eerste hebben wij een taakverdeling gemaakt met wie wat doet voor de website. Andere onderdelen bespreken we nog.
+### Taakverdeling:
+* Navigatie menu - Sara
+* Footer - Abby
+* Hele registratie back-end - Jeffrey
+* Registratie formulier - Tessa
+* Filteren & sorteren - Tessa, Abby, Sara
+* Instagram implementeren - Tessa
+* Title event page - nog verdelen
+* Events & workshops page - nog verdelen 
+* Account pagina - Abby
+* Vragen pagina’s Sara/Tessa
+
 
 # B. Verbeelden en conceptualiseren
 
 
 # C. Prototypen en uitwerken
+
+
 
 
 
