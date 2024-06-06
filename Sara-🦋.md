@@ -85,9 +85,12 @@ Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanne
 
 ## C. Prototypen en uitwerken
 
-Wij hebben samen een stijlblad gemaakt met d
+We hebben gezamenlijk een stijlblad opgesteld met de gekozen kleuren, lettertypen, knoppen en afbeelding groottes. Vervolgens willen we enkele pagina's in hi-fi uitwerken, zodat we allemaal een duidelijk beeld hebben van hoe de website eruit moet zien. Ik heb namelijk eerder ervaren dat ik vastliep omdat ik nog geen duidelijke stijlkeuzes had gemaakt.
+
+<img width="563" alt="Screenshot 2024-06-06 at 17 24 39" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/1796e5db-e849-4bcb-8166-f78ca657db53">
 
 ## D. Evalueren
+
 We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevraagd. We waren nog onzeker over hoe we de gebruikers aan de hand van de gestelde vragen kunnen matchen aan evenementen. Daarom hebben we het internet afgezocht naar evenementen-API's. Het kostte wat moeite, maar uiteindelijk vond Jeffrey een website die een geschikte API bood: [Eventbrite](https://www.eventbrite.com/). We hebben alles doorgenomen en onderzoek gedaan naar de attributen. Op basis hiervan hebben we notities gemaakt voor aanpassingen aan onze me-fi pagina's, die we later zullen uitwerken.
 
 Eventbrite attributes
