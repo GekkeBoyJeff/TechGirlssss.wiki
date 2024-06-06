@@ -3,7 +3,7 @@
 Deze week heb ik samen met mijn teamleden gebrainstormd over het concept dat we willen uitwerken. In de voorgaande lessen hebben we besloten om ons te richten op kunst, een richting die ons allemaal aanspreekt. We hebben echter nog niet precies bepaald hoe we gebruikers willen matchen en welke functionaliteiten onze website moet bevatten.
 
 ## oriënteren en begrijpen  
-Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript. Daarnaast hebben mijn teamleden en ik een sessie gehad met Jeffrey, waarin hij ons meer uitleg gaf over back-end technologieën.
+Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript. Daarnaast hebben mijn teamleden en ik een sessie gehad met Jeffrey, waarin hij ons meer uitleg gaf over back-end stof.
 
 ## verbeelden en conceptualiseren 
 Samen hebben we een mindmap/woordweb gemaakt waarin we verschillende ideeën rondom het thema kunst hebben vastgelegd. Iedereen droeg veel ideeën aan en we hebben uiteindelijk gezamenlijk besloten hoe we ons concept verder zouden uitwerken.
@@ -121,6 +121,9 @@ Eventbrite attributes
 3. Waar moeten wij opletten voor het gebruiken van de gekozen API?
 
 ## Opbrengst feedback week 5
+
+**Berry:** Het is niet nodig om profielinstellingen te verwerken op jullie website, als de basis functies maar werken.
+
 
 
 
