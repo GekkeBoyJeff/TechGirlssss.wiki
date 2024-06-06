@@ -103,7 +103,7 @@ Eventbrite attributes
 
 ### Wat we nog willen toevoegen:
 
-*Evenementen kunnen opslaan en terug vinden op je account
+* Evenementen kunnen opslaan en terug vinden op je account
 
 * Uitklapbaar sub-menu met meteen filter opties voor locatie en prijs
 
@@ -115,13 +115,13 @@ Eventbrite attributes
 
 * Footer iets uitgebreider, Get involved
 
-* Start your own event onderdeel toevoegen aan event pagina
+* Start your own event onderdeel toevoegen aan event pagina (**secundaire functie**)
 
-* Amount of people(attendees)/capacity
+* Amount of people(attendees)/capacity - zodat gebruikers kunnen zien hoeveel mensen kunnen meedoen aan een evenement 
 
-* Reserve a spot/tickets veranderen
+* Reserve a spot/tickets veranderen - zodat gebruikers ook extra tickets kunnen kopen voor hun vrienden
 
-* Images impression van internet halen
+* Images impression van internet halen - images van het internet afhalen inplaats van een API
 
 * Duur in totale tijd toevoegen
 
