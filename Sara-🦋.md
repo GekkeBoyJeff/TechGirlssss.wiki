@@ -189,15 +189,11 @@ Ik ben als eerst begonnen met het maken van de homepage banner. Dit is het eerst
 Hi-fi Figma banner 
 <img width="785" alt="Screenshot 2024-06-06 at 19 30 56" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5331d6ae-eedb-4ef7-9ef6-6d0948a174dc">
 
-Ik ben begonnen in een eigen branch genaamd homepageBanner. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Alles verliep prima.
+Ik ben begonnen in een eigen branch genaamd homepageBanner. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Alles verliep prima. Ook met mijn css verliep het soepel. 
+
+Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback van Abby om de titel (h1) en p nog langer door te laten lopen over de images, zoals je kan zien bij de hi-fi. 
 
 <img width="695" alt="Screenshot 2024-06-06 at 19 35 41" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/93f4a142-a312-44cc-bdaf-bf631a1cd935">
-
-
-
-
-
-
 
 
 # D. Evalueren
