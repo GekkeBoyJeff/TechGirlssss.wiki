@@ -69,6 +69,10 @@ Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanne
 
 We hebben onze ideeën en uitwerkingen met Jeffrey besproken en om feedback gevraagd. We waren nog onzeker over hoe we de gebruikers aan de hand van de gestelde vragen kunnen matchen aan evenementen. Daarom hebben we het internet afgezocht naar evenementen-API's. Het kostte wat moeite, maar uiteindelijk vond Jeffrey een website die een geschikte API bood: [Eventbrite](https://www.eventbrite.com/). We hebben alles doorgenomen en onderzoek gedaan naar de attributen. Op basis hiervan hebben we notities gemaakt voor aanpassingen aan onze me-fi pagina's, die we later zullen uitwerken.
 
+Eventbrite attributes
+
+<img width="509" alt="Screenshot 2024-05-23 at 16 17 35" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5c8989f7-9c07-4a70-b043-d7571c42be4d">
+
 ## Wireframes vragen, aantekeningen en aanpassingen
 
 ### Wat we nog willen toevoegen:
@@ -110,10 +114,6 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 * Light/dark mode knop/language en cookies in dunne banner
 
 * Profielpagina, edit en settings uitwerken?
-
-Eventbrite attributes
-
-<img width="509" alt="Screenshot 2024-05-23 at 16 17 35" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5c8989f7-9c07-4a70-b043-d7571c42be4d">
 
 ### Feedback vragen voor docent 
 1. Is het noodzakelijk om de mogelijkheid voor het aanpassen van profielinstellingen te implementeren op onze website?
