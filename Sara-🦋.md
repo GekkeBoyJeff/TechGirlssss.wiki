@@ -64,6 +64,9 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 In week 5 hebben Abby, Tessa en ik samengewerkt om ons concept verder uit te werken. We hebben op school afgesproken om de me-fi schermen te ontwerpen en de functionaliteiten te bespreken. Vervolgens hebben we alle me-fi schermen online verder uitgewerkt en gezamenlijk besproken. 
 
 
+## Prototypen en uitwerken 
+
+Daarna hebben wij samen een stijlblad gemaakt met de belangrijkste stijlelementen, zodat wij allemaal een duidelijk beeld hebben over hoe de website eruit komt te zien. 
 
 
 Ik zelf heb notities gemaakt over welke schermen wij willen uitwerken en wat voor informatie je krijgt te zien als gebruiker.
