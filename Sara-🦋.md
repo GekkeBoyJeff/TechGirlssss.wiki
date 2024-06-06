@@ -196,29 +196,31 @@ Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback
 <img width="1400" alt="Screenshot 2024-06-06 at 19 43 06" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/eb88dfc2-fdbc-46fb-9e87-0cbadc9f82a0">
 
 
-<style>
-  .home_banner h1 {
-    color: white;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
+`<style>`
+  `.home_banner h1 {`
+    `color: white;`
+    `text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);`
 
-    grid-column-start: 1;
-    grid-row-start: 1;
-    z-index: 100;
-    padding-left: 2rem;
-  }
+    `grid-column-start: 1;`
+    `grid-row-start: 1;`
+    `z-index: 100;`
+    `padding-left: 2rem;`
+  `}`
 
-  .home_banner p {
-    color: white;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
+  `.home_banner p {`
+    `color: white;`
+    `text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);`
 
-    grid-column-start: 1;
-    grid-column-end: 2;
-    grid-row-start: 1;
-    z-index: 100;
-    margin-top: 17rem;
-    padding-left: 2rem;
-  }
-</style>
+    `grid-column-start: 1;`
+    `grid-column-end: 2;`
+    `grid-row-start: 1;`
+    `z-index: 100;`
+    `margin-top: 17rem;`
+    `padding-left: 2rem;`
+  `}`
+`</style>`
+
+
 
 <img width="695" alt="Screenshot 2024-06-06 at 19 35 41" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/93f4a142-a312-44cc-bdaf-bf631a1cd935">
 
