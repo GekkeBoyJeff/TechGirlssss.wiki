@@ -429,10 +429,12 @@ Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met
    </nav>
 </header>
 
-Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. Zo stond elke item netjes naast elkaar. Het enige probleem was dat de dropdown items nog onder de li item stonden buiten de navigatie. Ik wil er namelijk voor zorgen dat wanneer je over de li item (events & workshops) hovert dat de dropdown menu uitklapt en dat het ook weer verdwijnt wanneer je ervan af hovert. Ik heb de ul een class gegeven waarin de dropdown items zitten. Zo kon ik deze dropdown beter stylen.
+
+Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. Zo stond elke item netjes naast elkaar. Het enige probleem was dat de dropdown items nog onder de li item stonden buiten de navigatie. Ik wil er namelijk voor zorgen dat wanneer je over de li item (events & workshops) hovert dat de dropdown menu uitklapt en dat het ook weer verdwijnt wanneer je ervan af hovert. Ik heb de ul een class gegeven waarin de dropdown items zitten. Zo kon ik deze dropdown menu beter stylen. 
 
 /* Dropdown menu */
-.mega-menu {
+
+.mega-menu{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -447,9 +449,27 @@ Ik heb vervolgens de header een display flex gegeven en de items zo in de contai
     background: var(--white);
     border-radius: 0.8em;
     box-shadow: 0px 3px 10px 0px rgba(169, 169, 169, 0.20);
+}
 
+
+Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zichtbaar is met visibility op 0 en dat het weer visible wordt wanneer de gebruiker erover heen hovert. 
+
+
+/* Hidden state */
+.hidden {
+    visibility: hidden;
+    opacity: 0;
+}
+
+/* Dropdown hover */
+.dropdown:hover > .mega-menu,
+.dropdown:focus-within > .mega-menu,
+.mega-menu:hover,
+.mega-menu:focus-within {
+    visibility: visible;
+    opacity: 1;
     transition: opacity 0.10s ease, visibility 0.10s ease;
-    transition-delay: 300ms;
+    transition-delay: 0ms;
 }
 
 
