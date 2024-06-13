@@ -429,7 +429,30 @@ Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met
    </nav>
 </header>
 
-Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. 
+Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. Zo stond elke item netjes naast elkaar. Het enige probleem was dat de dropdown items nog onder de li item stonden buiten de navigatie. Ik wil er namelijk voor zorgen dat wanneer je over de li item (events & workshops) hovert dat de dropdown menu uitklapt en dat het ook weer verdwijnt wanneer je ervan af hovert. Ik heb de ul een class gegeven waarin de dropdown items zitten. Zo kon ik deze dropdown beter stylen.
+
+/* Dropdown menu */
+.mega-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    z-index: 102;
+
+    padding: 1.5em 3em 1.5em 1.5em;
+    top: 5.4em;
+    overflow: hidden;
+    white-space: nowrap;
+
+    background: var(--white);
+    border-radius: 0.8em;
+    box-shadow: 0px 3px 10px 0px rgba(169, 169, 169, 0.20);
+
+    transition: opacity 0.10s ease, visibility 0.10s ease;
+    transition-delay: 300ms;
+}
+
+
 
 
 
