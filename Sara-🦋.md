@@ -73,6 +73,9 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 # WEEK 5
 
 ## A. Oriënteren en begrijpen
+*
+
+## B. Verbeelden en conceptualiseren
 
 In week 5 hebben Abby, Tessa en ik samengewerkt om ons concept verder uit te werken. We hebben op school afgesproken om de me-fi schermen te ontwerpen en de functionaliteiten te bespreken. Vervolgens hebben we alle me-fi schermen online verder uitgewerkt en gezamenlijk besproken. 
 
@@ -82,8 +85,6 @@ Ik zelf heb notities gemaakt over welke schermen wij willen uitwerken en wat voo
 Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanneer deze voor het eerst onze website bezoekt, en hoe we de gebruiker door onze website kunnen leiden. Om onze me-fi volledig te maken, hebben we inspiratie opgedaan op Pinterest en andere websites.
 
 <img width="824" alt="Screenshot 2024-05-23 at 13 43 01" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2883644c-6c67-44bb-adef-3cb10885a1a7">
-
-## B. Verbeelden en conceptualiseren
 
 ## C. Prototypen en uitwerken
 
@@ -111,7 +112,7 @@ Eventbrite attributes
 
 ### Wat we gaan veranderen of tweaken
 
-* Upcoming events/this week toevoegen?
+* Upcoming events/this week toevoegen? extra submenu item
 
 * Footer iets uitgebreider, Get involved
 
@@ -162,7 +163,6 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 
 Tijdens deze ben ik bezig geweest met de hi-fi homepage scherm en ben ik begonnen met het schrijven van code. 
 
-
 # A. Oriënteren en begrijpen
 
 Als eerste hebben wij een taakverdeling gemaakt met wie wat doet voor de website. Andere onderdelen bespreken we nog.
@@ -184,12 +184,12 @@ Als eerste hebben wij een taakverdeling gemaakt met wie wat doet voor de website
 
 # C. Prototypen en uitwerken
 
-Ik ben als eerst begonnen met het maken van de homepage banner. Dit is het eerste onderdeel wat je krijgt te zien als je als gebruiker op onze website terecht komt. Het is een titel met twee images, een call to action button en wat extra informatie. Mijn plan was om dit onderdeel in een grid te zetten. 
+Ik ben als eerst begonnen met het maken van de homepage banner. Dit is het eerste onderdeel wat je krijgt te zien als je als gebruiker op onze website terecht komt. Ik heb eerst gekeken naar de hi-fi homepage in Figma om een beter beeld te krijgen over hoe het eruit komt te zien. Het is een titel met twee images, een call to action button en wat extra informatie. Mijn plan was om dit onderdeel in een grid te zetten, omdat je dan elk onderdeel op de juiste plek kan postioneren en het werkt vaak reponsive. 
 
 Hi-fi Figma banner 
 <img width="785" alt="Screenshot 2024-06-06 at 19 30 56" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5331d6ae-eedb-4ef7-9ef6-6d0948a174dc">
 
-Ik ben begonnen in een eigen branch genaamd homepageBanner. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Alles verliep prima. Ook met mijn css verliep het soepel. 
+Ik heb een eigen branch homepageBanner aangemaakt. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Het eerste stuk schrijven van mijn code ging erg soepel. Ook had ik al wat ervaring met het gebruiken van grid, hierdoor verliep het proces sneller.
 
 <img width="695" alt="Screenshot 2024-06-06 at 19 35 41" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/93f4a142-a312-44cc-bdaf-bf631a1cd935">
 
@@ -219,8 +219,7 @@ Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback
     padding-left: 2rem;
   }
 
-
-Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lopen, maar dit werkte niet. Ik heb geëxperimenteerd met de kolommen en rijen, maar niets hielp. Daarom heb ik hulp gevraagd aan ChatGPT. ChatGPT stelde voor om twee kolommen van 0.5fr te gebruiken en een rij van 0.2fr en één automatisch. Daarnaast heb ik dit toegepast op de h1- en p-elementen (grid-columns: 1 / 3;), zodat beide elementen zich over beide kolommen uitstrekken.
+Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lopen, maar dit werkte niet. Ik heb geëxperimenteerd met de kolommen en rijen, maar niets hielp. Daarom heb ik hulp gevraagd aan ChatGPT. ChatGPT stelde voor om twee kolommen van 0.5fr te gebruiken en een rij van 0.2fr en één automatisch. Daarnaast heb ik dit toegepast op de h1- en p-elementen (grid-columns: 1 / 3;), zodat beide elementen zich over beide kolommen uitstrekken. Het probleem was wel dat ik dan vaker margin moest gebruiken om de items beter te postioneren. Ik heb er toch voor gekozen om eerst verder te gaan met de navigatie menu. 
 
 /*///////////////*/
 /*💻💻BANNER HOMEPAGE💻💻*/
@@ -291,9 +290,22 @@ Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lop
 <img width="1435" alt="Screenshot 2024-06-06 at 19 46 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2dffd2d3-2422-44af-8d98-7441fb67f415">
 
 
+# D. Evalueren
+*
+
+
+# A. Oriënteren en begrijpen
+
+# B. Verbeelden en conceptualiseren
+
+
+# C. Prototypen en uitwerken
+
+
 
 
 # D. Evalueren
+
 
 
 
