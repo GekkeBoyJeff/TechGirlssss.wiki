@@ -290,6 +290,7 @@ Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lop
     margin: 14rem 0rem 0rem 2rem;
 }
 
+
 ## Resultaat:
 <img width="1435" alt="Screenshot 2024-06-06 at 19 46 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2dffd2d3-2422-44af-8d98-7441fb67f415">
 
@@ -305,6 +306,8 @@ Deze zag er simpel en clean uit.
 # C. Prototypen en uitwerken
 
 Vervolgens ben ik begonnen met het schrijven van de code en ben elke stap langs gegaan. Ik merkte dat er heel code werd gebruikt. Bij elke stap kwam er weer telkens een nieuw onderdeel bij. Hierdoor raakte ik in de war en kon ik niet de gehele code in 1 keer zien. Ik moest dan helemaal naar beneden scrollen op de pagina om de volledige html code te kunnen zien. Ik heb geprobeerd om alles goed uit te werken en daarna de css toe te passen. Nadat ik dat had gedaan zag het er niet compleet uit en zaten de onderdelen niet op de goede plek zoals in het voorbeeld. Ik heb gekeken naar de code of ik zelf wat op kon lossen, maar dit maakte het alleen maar erger.
+
+
 
 <!-- markup truncated for brevity-->
 <li>
@@ -396,7 +399,10 @@ class="nav-link dropdown-btn"
   </li>
 
 
+
 Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met het opzetten van een simpele navigatie in ejs. Hij had mij bij elk onderdeel dat ik had toegepast uitleg gegeven waarom het zo moet. Wij zijn begonnen met het maken van een header met daarin een navigatie. Daarin komen de ul en li items. De eerste ul zitten een aantal list items in en in de li zit ook nog een andere ul voor de dropdown menu. Daarbuiten zitten weer andere menu items. De svg iconen heb ik later zelf toegepast. 
+
+
 
 <header>
   <a href="index.ejs">
@@ -432,6 +438,8 @@ Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met
 
 Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. Zo stond elke item netjes naast elkaar. Het enige probleem was dat de dropdown items nog onder de li item stonden buiten de navigatie. Ik wil er namelijk voor zorgen dat wanneer je over de li item (events & workshops) hovert dat de dropdown menu uitklapt en dat het ook weer verdwijnt wanneer je ervan af hovert. Ik heb de ul een class gegeven waarin de dropdown items zitten. Zo kon ik deze dropdown menu beter stylen. 
 
+
+
 /* Dropdown menu */
 
 .mega-menu{
@@ -452,7 +460,9 @@ Ik heb vervolgens de header een display flex gegeven en de items zo in de contai
 }
 
 
+
 Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zichtbaar is met visibility op 0 en dat het weer visible wordt wanneer de gebruiker erover heen hovert. 
+
 
 
 /* Hidden state */
@@ -460,6 +470,10 @@ Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zicht
     visibility: hidden;
     opacity: 0;
 }
+
+
+
+
 
 /* Dropdown hover */
 .dropdown:hover > .mega-menu,
@@ -471,6 +485,46 @@ Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zicht
     transition: opacity 0.10s ease, visibility 0.10s ease;
     transition-delay: 0ms;
 }
+
+Het probleem waar ik nu tegen aan liep was dat er ruimte zat tussen de dropdown en de navigatie menu (voor styling redenen). Maar hierdoor verdween de dropdown heel snel en kan de gebruiker niet vanaf de dropdown items ook weer de li element selecteren. Ik heb om hulp gevraagd aan Chat GPT en die had mij geholpen met dit proces. 
+
+### Zo heeft ChatGPT eerst dit soort oplossingen aangeboden: 
+
+**1. Uitleg:**
+CSS-aanpassingen:
+
+De .mega-menu is standaard verborgen met visibility: hidden en opacity: 0.
+We gebruiken .dropdown:hover > .mega-menu, .dropdown:focus-within > .mega-menu, .mega-menu:hover, en .mega-menu:focus-within om het dropdown-menu zichtbaar te maken wanneer de gebruiker over de hoofdlink of het dropdown-menu zelf hovert of focust.
+
+HTML-structuur:
+
+De class dropdown wordt toegevoegd aan de li die de dropdown bevat. Dit maakt het mogelijk om zowel de hoofdlink als het dropdown-menu zelf te targeten met CSS.
+Met deze wijzigingen zou het dropdown-menu niet moeten verdwijnen wanneer de gebruiker over de gap tussen de hoofdlink en het dropdown-menu beweegt.
+
+**2. Uitleg:**
+Positionering van het dropdown-menu:
+
+top: 100% en left: 0 zorgen ervoor dat het dropdown-menu direct onder de hoofdlink verschijnt zonder een gap. Hierdoor hoeft de gebruiker niet over een gap te bewegen, waardoor het menu niet verdwijnt.
+Hover en focus:
+
+.dropdown:hover > .mega-menu en .dropdown:focus-within > .mega-menu maken het dropdown-menu zichtbaar wanneer de gebruiker over de hoofdlink hovert of wanneer een element binnen de li focus heeft.
+.mega-menu:hover en .mega-menu:focus-within zorgen ervoor dat het dropdown-menu zichtbaar blijft wanneer de gebruiker over het dropdown-menu zelf hovert.
+Zichtbaarheid en overgang:
+
+De overgang wordt toegepast op zowel opacity als visibility om een vloeiende overgang te creëren wanneer het dropdown-menu verschijnt en verdwijnt.
+
+***
+
+Verder had ChatGPT ook een oplossing aangeboden zoals het creeën van een onzichtbare bufferzone, maar dit werkte allemaal niet. Vervolgens kreeg ik als tip om een transition delay te geven. In combinatie met de andere transitions, bleef de dropdown menu wat langer open staan waardoor je makkelijker over de gap heen kon hoveren. 
+
+}
+transition: opacity 0.10s ease, visibility 0.10s ease;
+transition-delay: 300ms; 
+}
+
+
+
+
 
 
 
