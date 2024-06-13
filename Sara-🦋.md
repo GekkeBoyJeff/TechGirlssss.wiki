@@ -533,6 +533,11 @@ transition-delay: 300ms;
 }
 ``
 
+**Hover uitklapbare dropdown menu**
+
+<img width="303" alt="Screenshot 2024-06-05 at 11 54 45" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/7653f12b-ae2c-4bed-9338-7f0d678de424">
+
+
 # D. Evalueren
 *
 
@@ -557,15 +562,115 @@ Ik heb zelf aangegeven dat ik de titel, de zoekbalk en de filters ga maken voor 
 
 # A. Oriënteren en begrijpen
 
+Ik heb voor mijzelf onderzoek gedaan naar verschillende responsive menu's, zodat ik weet wat vaak gebruik wordt en wat fijn werkt. Ik zag vaker voorbeelden langs komen met responsive navigaties die vanuit de linkerkant of rechterkant uitklappen wanneer je op een hamburger menu klikt. 
+
+>voorbeeld website Jutka & Riska https://jutkaenriska.com/collections/new-arrivals-jutka-riska/?sort_by=title-ascending
+
+<img width="510" alt="Screenshot 2024-06-14 at 00 14 38" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/6bceeb7c-c85d-48ec-850f-ffc5ba696dc0">
+
+Zoiets wou ik zelf ook toepassen. Maar hoe ik dat moest doen was nog de vraag. 
 
 
 # B. Verbeelden en conceptualiseren
 
-Ik heb voor mijzelf onderzoek gedaan naar verschillende responsive menu's, zodat ik weet wat vaak gebruik wordt en wat fijn werkt. 
+Ik ben zelf eerst begonnen met het maken van een responsive menu door de menu items onder elkaar te plaatsen. 
+
+<img width="382" alt="Screenshot 2024-06-05 at 14 28 21" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/fb6fa8fc-b56c-4548-ab02-600fbbf7791f">
+
+Ik heb vervolgens hulp gevraagd aan Jeffrey, want ik liep vast met de opbouw van zo'n responsive navigatie. Hij heeft voor mij een voorbeeld opzetje gemaakt in Codepen met een aantal list items om te laten zien hoe het zou moeten werken. Hierdoor begreep ik het veel beter en kon ik dit toepassen.
+
+https://codepen.io/FGamerNL/pen/GRaEJaY 
 
 
 # C. Prototypen en uitwerken
 
+Zo ben ik bezig geweest met het maken van de responsive nav. Het lukte om de menu van de linkerkant open te laten klappen wanneer ik op de hamburger menu klikte. Het enige wat ik nog wou toepassen was een kruis icoon om de menu weer dicht te laten klappen, het logo ook boven de list items te postioneren en dat de dropdown werkt binnen de responsive navigatie. Ook hadden de list items heel veel spacing. Ik probeerde dit te fixen door te kijken naar de padding of margin of de gap die gebruikt was. Heel veel dingen werkte niet en ik zat hier lang mee te worstelen. Ik heb vervolgens gekeken in de inspector en proberen code aan te passen en te verwijderen. Ik heb vervolgens het kunnen fixen met align items en ze iets meer naar boven te plaatsen met margin-top. 
+
+Daarna heb ik nog geprobeerd om het logo in de responsive uitklapbare menu boven de list items te postioneren en de dropdown elements laten uitklappen wanneer je op het icoon drukt. Ik heb hiervoor hulp gevraagd aan Danny en Ivo omdat ik hier mee vast liep. Danny gaf mij een aantal oplossingen die ik kon gebruiken alleen moest ik zelf dan even kijken hoe ik dit kon gebruiken. je kan namelijk de elements weghalen met display none en ze weer activeren met display block. Alleen was dan het probleem dat ik ze dan niet kan laten animeren. 
+
+Ik heb er vervolgens toch voor gekozen om de dropdown menu dan op display none te zetten en een extra class in CSS te zetten met een display block, zodat ik de items weer tevoorschijn kan halen. Via ChatGPT heb ik JS code gekregen om dit werkend te krijgen. 
+
+  /* Dropdown phone */
+```
+    dropdowns.forEach(dropdown => {
+      const link = dropdown.querySelector('a');
+      const svg = link.querySelector('svg');
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const megaMenu = dropdown.querySelector('.mega-menu');
+        megaMenu.classList.toggle('open');
+        svg.classList.toggle('rotate');
+      });
+    });
+```
+
+Dit werkte prima en ik was tevreden met het resultaat. 
+
+Het probleem waar ik nu mee vast liep was het close icoon en het logo. Ik heb tijdens dit proces om het te fixen gekeken naar andere websites die ook dezelfde uitklapbare menu hebben. Ik zag vaker dat er gebruik werd gemaakt van een overlay die dan de rest van de content minder laat opvallen wanneer deze menu is uitgeklapt op kleiner formaat. Ook hadden ze gebruik gemaakt van een extra mobile overlay stukje om daar nog andere elementen in te plaatsen zoals een logo. Voor meer duidelijkheid heb ik Chat GPT gevraagd om tips hiervoor te geven. Die gaf mij dus als tip om een mobile header class toe te voegen waar je een extra logo in zet en een close icoon. Dit is erg handig want hierdoor kon ik deze twee elementen beter postioneren. 
+
+```
+<div class="page-overlay"></div>
+<header>
+  <a href="index.ejs">
+    <img class="logo-cr8" src="/images/logo_cr8.svg" alt="cr8">
+  </a>
+  <nav>
+    <div class="mobile-header">
+      <a href="index.ejs" class="mobile-logo">
+        <img src="/images/logo_cr8.svg" alt="cr8">
+      </a>
+      <div class="close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 5L5 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M19 19L5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+    </div>
+    <ul>
+      <li class="dropdown"><a href="#">Events & workshops
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+        <ul class="mega-menu hidden">
+          <li><a href="#">Populair events</a></li>
+          <li><a href="#">bla</a></li>
+          <li><a href="#">bla</a></li>
+          <li><a href="#">bla</a></li>
+        </ul>
+      </li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">My events</a></li>
+
+```
+
+Ook kreeg ik hulp bij het inklappen en uitklappen van de responsive menu aan de hand van JS code.
+
+```
+document.addEventListener('DOMContentLoaded', function() {
+    const nav = document.querySelector("nav");
+    const hamburger = document.querySelector(".hamburger");
+    const closeBtn = document.querySelector(".close");
+    const dropdowns = document.querySelectorAll('.dropdown');
+    const overlay = document.querySelector('.page-overlay');
+
+    function openMenu() {
+      nav.classList.add('show');
+      overlay.classList.add('is-visible');
+      hamburger.style.display = 'none'; // Hide the hamburger when menu is open
+    }
+
+    function closeMenu() {
+      nav.classList.remove('show');
+      overlay.classList.remove('is-visible');
+      hamburger.style.display = 'block'; // Show the hamburger when menu is closed
+    }
+
+    hamburger.addEventListener('click', openMenu);
+    closeBtn.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+```
 
 
 
