@@ -1,4 +1,4 @@
-Inleiding:
+# Inleiding:
 
 # WEEK 4
 
@@ -545,9 +545,34 @@ transition-delay: 300ms;
 ## Hulpvragen
 *Hoe kan ik het beste de responsive nav menu laten openklappen vanuit de linkerkant.
 
+***
 
 
 # WEEK 7
+Deze week ben ik verder gegaan met de navigatie responsive maken en hebben we andere onderdelen besproken en taken verdeeld. 
+Ik heb zelf aangegeven dat ik de titel, de zoekbalk en de filters ga maken voor de events & workshops page. Daarna ga ik een opzet maken voor de detail description van een event en de program. Abby en Tessa deden de andere onderdelen. We hebben onze namen bij elk onderdeel gezet, zodat we weten wie wat moest doen. 
+
+<img width="523" alt="Screenshot 2024-06-14 at 00 02 02" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/8f3d9908-2d0d-40d5-a926-6b7a39dc8d80">
+
+
+# A. Oriënteren en begrijpen
+
+
+
+# B. Verbeelden en conceptualiseren
+
+Ik heb voor mijzelf onderzoek gedaan naar verschillende responsive menu's, zodat ik weet wat vaak gebruik wordt en wat fijn werkt. 
+
+
+# C. Prototypen en uitwerken
+
+
+
+
+# D. Evalueren
+
+
+
 
 
 
