@@ -1,3 +1,5 @@
+Inleiding:
+
 # WEEK 4
 
 Deze week heb ik samen met mijn teamleden gebrainstormd over het concept dat we willen uitwerken. In de voorgaande lessen hebben we besloten om ons te richten op kunst, een richting die ons allemaal aanspreekt. We hebben echter nog niet precies bepaald hoe we gebruikers willen matchen en welke functionaliteiten onze website moet bevatten.
@@ -8,7 +10,7 @@ Tijdens de lessen en buiten schooltijd heb ik me verdiept in Javascript (kennisb
 
 ## B. Verbeelden en conceptualiseren
 
-Samen hebben we een mindmap/woordweb gemaakt waarin we verschillende ideeën rondom het thema kunst hebben vastgelegd. Iedereen droeg veel ideeën aan en we hebben uiteindelijk gezamenlijk besloten hoe we ons concept verder zouden uitwerken.
+Tijdens de conceptfase hebben we aan de hand van een mindmap veel ideeën gegenereerd. We kozen kunst als thema, maar het idee bleek te breed te zijn. Daarom hebben we onderzocht wat haalbaar is en hoe we gebruikers kunnen matchen met specifieke kunstactiviteiten.
 
 ### Ons concept
 In het kort: gebruikers laten matchen met passende workshops & evenementen aan de hand van persoonlijke kunst voorkeuren.
@@ -39,7 +41,7 @@ We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens h
 **Sfeer en emotie vragen**
 * Welke emotie wil je graag voelen of uitdrukken door kunst? (Vreugde, nostalgie, rust, opwinding)
 
-Daarnaast hebben Abby en ik ons verdiept in de doelgroep. We hebben onderzoek gedaan naar verschillende websites die dezelfde soort functies hebben en content leveren. We hebben de basis informatie van de doelgroep op de home wiki geschreven.
+Abby en ik hebben ons vervolgens gericht op de doelgroep. We hebben onderzocht wat hun interesses en voorkeuren zijn, waardoor we een beter beeld kregen van hun behoeften. Daarnaast hebben we de requirement list bekeken en deze wensen toegepast in onze me-fi wireframes.
 
 
 ## C. Prototypen en uitwerken
@@ -184,6 +186,8 @@ Als eerste hebben wij een taakverdeling gemaakt met wie wat doet voor de website
 
 # C. Prototypen en uitwerken
 
+## HOMEPAGE BANNER
+
 Ik ben als eerst begonnen met het maken van de homepage banner. Dit is het eerste onderdeel wat je krijgt te zien als je als gebruiker op onze website terecht komt. Ik heb eerst gekeken naar de hi-fi homepage in Figma om een beter beeld te krijgen over hoe het eruit komt te zien. Het is een titel met twee images, een call to action button en wat extra informatie. Mijn plan was om dit onderdeel in een grid te zetten, omdat je dan elk onderdeel op de juiste plek kan postioneren en het werkt vaak reponsive. 
 
 Hi-fi Figma banner 
@@ -287,11 +291,148 @@ Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lop
     margin: 14rem 0rem 0rem 2rem;
 }
 
+## Resultaat:
 <img width="1435" alt="Screenshot 2024-06-06 at 19 46 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2dffd2d3-2422-44af-8d98-7441fb67f415">
+
+# A. Oriënteren en begrijpen
+
+## NAVIGATION MENU
+
+Wij hadden als idee om een simpel navigatie menu te gebruiken met daarin een logo, een link naar events & workshops met daarin sub items (popular events etc...), een link naar FAQ, een link naar about us, een inlog button voor als je als gebruiker nog moet inloggen of een profiel icoon als je al bent ingelogd en een link naar my events wanneer je als gebruiker door het vragen proces bent heen gegaan om gepersonaliseerde events te krijgen. Ik heb onderzoek gedaan naar navigatie menu's die ook dropdown items hebben en ook nog eens responsive zijn. Ik had namelijk een voorbeeld nodig met wat ik precies nodig had en waar ik moet beginnen. Ik had een tutorial gevonden voor een responsive navigatie menu. 
+Bron: https://www.freecodecamp.org/news/how-to-build-a-responsive-navigation-bar-with-dropdown-menu-using-javascript/
+
+Deze zag er simpel en clean uit. 
+
+# C. Prototypen en uitwerken
+
+Vervolgens ben ik begonnen met het schrijven van de code en ben elke stap langs gegaan. Ik merkte dat er heel code werd gebruikt. Bij elke stap kwam er weer telkens een nieuw onderdeel bij. Hierdoor raakte ik in de war en kon ik niet de gehele code in 1 keer zien. Ik moest dan helemaal naar beneden scrollen op de pagina om de volledige html code te kunnen zien. Ik heb geprobeerd om alles goed uit te werken en daarna de css toe te passen. Nadat ik dat had gedaan zag het er niet compleet uit en zaten de onderdelen niet op de goede plek zoals in het voorbeeld. Ik heb gekeken naar de code of ik zelf wat op kon lossen, maar dit maakte het alleen maar erger.
+
+<!-- markup truncated for brevity-->
+<li>
+    <button
+      class="nav-link dropdown-btn"
+      data-dropdown="dropdown1"
+      aria-expanded="false"
+    >
+      Browse
+      <i class="bx bx-chevron-down" aria-hidden="true"></i>
+    </button>
+    <div id="dropdown1" class="dropdown">
+      <ul>
+        <li>
+          <a class="dropdown-link" href="#best-of-the-day">
+            <img src="./assets/icons/botd.svg" class="icon" alt=""/>
+            <div>
+              <span class="dropdown-link-title"
+                >Best of the day</span
+              >
+              <p>Shorts featured today by curators</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-link" href="#featured-streams">
+            <img src="./assets/icons/fs.svg" class="icon" alt=""/>
+            <div>
+              <span class="dropdown-link-title"
+                >Featured Streams</span
+              >
+              <p>Leading creatives livestreams</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-link" href="#subscriptions">
+            <img src="./assets/icons/sp.svg" class="icon" alt=""/>
+            <div>
+              <span class="dropdown-link-title">Subscriptions</span>
+              <p>Gain exclusive access</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-link" href="#creative-feed">
+            <img src="./assets/icons/cf.svg" class="icon" alt=""/>
+            <div>
+              <span class="dropdown-link-title">Creative Feed</span>
+              <p>See trending creations</p>
+            </div>
+          </a>
+        </li>
+      </ul>
+  
+      <ul>
+        <span id="apps- class="dropdown-link-title">Browse by apps</span>
+        <li>
+          <a class="dropdown-link" href="#adobe-xd">
+            <img src="./assets/icons/xd.svg" alt=""/>
+            Adobe XD
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-link" href="#after-effect">
+            <img src="./assets/icons/ae.svg" alt=""/>
+            After Effect
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-link" href="#sketch">
+            <img src="./assets/icons/sketch.svg" alt=""/>
+            Sketch
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-link" href="#indesign">
+            <img src="./assets/icons/indesign.svg" alt=""/>
+            Indesign
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-link" href="#figma">
+            <img src="./assets/icons/figma.svg" alt="" />
+            Figma
+          </a>
+        </li>
+      </ul>
+    </div>
+  </li>
+
+Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met het opzetten van een simpele navigatie in ejs. Hij had mij bij elk onderdeel dat ik had toegepast uitleg gegeven waarom het zo moet. Wij zijn begonnen met het maken van een header met daarin een navigatie. Daarin komen de ul en li items. De eerste ul zitten een aantal list items in en in de li zit ook nog een andere ul voor de dropdown menu. Daarbuiten zitten weer andere menu items. De svg iconen heb ik later zelf toegepast. 
+
+<header>
+  <a href="index.ejs">
+    <img class="logo-cr8" src="/images/logo_cr8.svg" alt="cr8">
+  </a>
+  <nav>
+      <div class="close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 5L5 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M19 19L5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+    </div>
+    <ul>
+      <li class="dropdown"><a href="#">Events & workshops
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+        <ul class="mega-menu hidden">
+          <li><a href="#">Populair events</a></li>
+          <li><a href="#">bla</a></li>
+          <li><a href="#">bla</a></li>
+          <li><a href="#">bla</a></li>
+        </ul>
+      </li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">My events</a></li>
 
 
 # D. Evalueren
 *
+
+
 
 
 # A. Oriënteren en begrijpen
