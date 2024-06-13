@@ -400,7 +400,6 @@ Vervolgens ben ik begonnen met het schrijven van de code en ben elke stap langs 
 
 Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met het opzetten van een simpele navigatie in ejs. Hij had mij bij elk onderdeel dat ik had toegepast uitleg gegeven waarom het zo moet. Wij zijn begonnen met het maken van een header met daarin een navigatie. Daarin komen de ul en li items. De eerste ul zitten een aantal list items in en in de li zit ook nog een andere ul voor de dropdown menu. Daarbuiten zitten weer andere menu items. De svg iconen heb ik later zelf toegepast. 
 
-<html>
 <header>
   <a href="index.ejs">
     <img class="logo-cr8" src="/images/logo_cr8.svg" alt="cr8">
@@ -429,7 +428,8 @@ Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met
       <li><a href="#">About us</a></li>
       <li><a href="#">FAQ</a></li>
       <li><a href="#">My events</a></li>
-<html>
+   </nav>
+</header>
 
 
 # D. Evalueren
