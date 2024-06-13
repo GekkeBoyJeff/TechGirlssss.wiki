@@ -672,6 +672,14 @@ document.addEventListener('DOMContentLoaded', function() {
     overlay.addEventListener('click', closeMenu);
 ```
 
+Tot slot wou ik nog dat het menu niet alleen smooth open gaat maar ook met een smooth transition dicht kan gaan. Dit heb ik kunnen fixen met deze CSS code:
+
+``
+ }
+transition: transform 0.3s ease-in-out;
+}
+
+``
 
 
 # D. Evalueren
