@@ -675,14 +675,159 @@ document.addEventListener('DOMContentLoaded', function() {
 Tot slot wou ik nog dat het menu niet alleen smooth open gaat maar ook met een smooth transition dicht kan gaan. Dit heb ik kunnen fixen met deze CSS code:
 
 ``
- }
+}
 transition: transform 0.3s ease-in-out;
 }
-
 ``
 
+<img width="377" alt="Screenshot 2024-06-10 at 18 37 36" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/cda27093-9352-4e7c-ad60-d4f3972f52da">
+
+
+***
+
+# A. Oriënteren en begrijpen
+
+Als volgende onderdeel ben ik bezig geweest met de zoekbalk en de filters. Voor de zoekbalk heb ik meerdere websites bezocht voor inspiratie maar ook voor voorbeeld code. Het is een simpel maar grote zoekbalk met een search icon in de zoekbalk. Het creëren en het stylen van de zoekbalk was niet lastig en ging best soepel. Het enige wat vervelend was, was het plaatsen van een icoon in de zoekbalk. De ene keer zat het er wel goed in maar werkte de zoekbalk niet meer en wanneer die buiten de input stond was de icoon raar gepositioneerd. Ik heb het kunnen fixen door het icoon in de form te plaatsen. Ik moest het natuurlijk wel een position absolute geven zodat het op de zoekbalk kwam te staan. Verder heb ik nog naar wat tips gekeken online om de search bar nog beter te maken. Zo heb ik het search suggestions gegeven zodat er een aantal resultaten te zien (heb voorbeelden gebruikt omdat we nog niet bezig waren met de data) zijn wanneer de gebruiker op de zoekbalk klikt. Ook heb ik deze zoekbalk een aria label gegeven om het gebruiksvriendelijker te maken. 
+
+* https://pagedart.com/blog/how-to-add-a-search-bar-in-html/
+* https://webdesign.tutsplus.com/how-to-build-a-search-bar-with-javascript--cms-107227t
+* https://stackoverflow.com/questions/69224446/how-to-align-a-search-icon-inside-a-search-box
+* https://nikitahl.com/search-icon-inside-input 
+
+
+<!--Search bar-->
+
+```
+<div class="search-container">
+  <form role="search" name="search">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M10.7828 18.8276C12.3741 18.8298 13.9302 18.3601 15.2544 17.4781C16.5785 16.596 17.6112 15.3413 18.2216 13.8726C18.832 12.4039 18.9929 10.7872 18.6837 9.2271C18.3746 7.66702 17.6093 6.23364 16.4849 5.10831C15.3604 3.98299 13.9272 3.2163 12.3666 2.90525C10.8061 2.5942 9.18823 2.75277 7.71786 3.3609C6.24748 3.96902 4.99062 4.99937 4.10632 6.32158C3.22202 7.64379 2.75 9.19844 2.75 10.7888C2.75 12.919 3.59596 14.9621 5.10209 16.4693C6.60821 17.9766 8.65135 18.8248 10.7828 18.8276Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M16.4883 16.491L21.25 21.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    <input class="filter-search" aria-label="Click and type this search bar to search for workshops & events" type="search" name="search" placeholder="What are you looking for?" autocomplete="off" list="search-suggestions">
+    <datalist id="search-suggestions">
+      <option value="JavaScript">
+      <option value="CSS">
+      <option value="Accessibility">
+      <option value="Web Design">
+    </datalist>
+  </form>
+</div>
+
+```
+
+Het uitwerken filters was een ingewikkeld proces. Ik wou namelijk allemaal dropdown buttons maken waarin allemaal filter keuzes in zitten.
+Als eerste wou ik ervoor zorgen dat ze allemaal konden uitklappen en dat er ook ruimte kwam tussen deze filters zodat ze elkaar niet gaan overlappen. Ik heb hulp gevraagd aan chat GPT. De eerste keren ging dat niet helemaal zoals ik gad gehoopt. De eerste keren gingen de items elkaar nog steeds overlappen. Vervolgens heeft ChatGPT zijn code aangepast en toen heb ik het werkend gekregen. Als laatste heb ik zelf nog wat styling aan deze filters toegepast. 
+
+### **Chat GPT antwoord:**
+
+Om te zorgen dat er extra ruimte ontstaat tussen de filterknoppen wanneer een dropdown wordt uitgeklapt, kun je de margin van de bovenliggende .filter-dropdown aanpassen. Wanneer de dropdown wordt uitgeklapt, voeg je een extra marge toe aan de onderkant van de bovenliggende .filter-dropdown. Deze marge verdwijnt weer wanneer de dropdown wordt ingeklapt.
+
+HTML
+De HTML blijft hetzelfde zoals eerder gegeven.
+
+CSS (styles.css)
+Hier is de aangepaste CSS om dit te realiseren:
+
+
+css
+Copy code
+```
+body {
+    font-family: Arial, sans-serif;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-dropdown {
+    position: relative;
+    transition: margin-bottom 0.3s ease; /* Smooth transition for margin */
+}
+
+.filter-btn {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 100px; /* Minimale breedte om consistentie te behouden */
+    padding-right: 20px; /* Extra ruimte voor de icon */
+}
+
+.filter-btn svg {
+    margin-left: 10px;
+}
+
+.filter-dropdown-items {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    width: 100%;
+    z-index: 1000;
+    transition: margin-top 0.3s ease; /* Animatie voor het tonen/verbergen */
+}
+
+.filter-dropdown-items a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.filter-dropdown-items a:hover {
+    background-color: #f0f0f0;
+}
+
+.show-dropdown {
+    display: block;
+}
+
+.filter-dropdown.expanded {
+    margin-bottom: 150px; /* Pas dit aan naar wens om genoeg ruimte te maken */
+}
+```
+
+JavaScript (script.js)
+Pas de JavaScript aan om de extra marge toe te voegen of te verwijderen wanneer de dropdown wordt uitgeklapt of ingeklapt:
+
+```
+javascript
+Copy code
+document.addEventListener('DOMContentLoaded', function () {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function () {
+            const expanded = button.getAttribute('aria-expanded') === 'true';
+            button.setAttribute('aria-expanded', !expanded);
+            const dropdown = button.nextElementSibling;
+            const parent = button.closest('.filter-dropdown');
+            dropdown.classList.toggle('show-dropdown');
+            dropdown.classList.toggle('hide-dropdown');
+            parent.classList.toggle('expanded');
+        });
+    });
+});
+```
+
+***
+
+Hiervoor was er nog geen duidelijk beeld met hoe we de filters precies wouden hebben. Zo heb ik eigenlijk zelf wat toegepast. Zo wou ik gebruik maken van verschillende input velden. Zoals price ranges en het toevoegen van getallen door een plus en min knop te maken binnen een dropdown. Ik heb hiervoor verschillende video's gekeken en ChatGPT om hulp voor gevraagd. Zo had ik deze video gebruikt (https://www.youtube.com/watch?v=FShnKqPXknI) om een price range opzet te maken voor de filter price. Alles werkte mee tot we bij het JS gedeelte kwamen. Ik heb vaker de code bekeken om te zien of ik fouten had gemaakt en de video opnieuw bekeken. Niks werkte en hierdoor raakte ik erg gefrustreerd.   
+
+<img width="257" alt="Screenshot 2024-06-10 at 14 59 03" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/426cc9c3-83d3-4c83-af69-79d830895011">
 
 # D. Evalueren
+
+
 
 
 
