@@ -687,6 +687,8 @@ transition: transform 0.3s ease-in-out;
 
 # A. Oriënteren en begrijpen
 
+## **ZOEKBALK EN FILTERS**
+
 Als volgende onderdeel ben ik bezig geweest met de zoekbalk en de filters. Voor de zoekbalk heb ik meerdere websites bezocht voor inspiratie maar ook voor voorbeeld code. Het is een simpel maar grote zoekbalk met een search icon in de zoekbalk. Het creëren en het stylen van de zoekbalk was niet lastig en ging best soepel. Het enige wat vervelend was, was het plaatsen van een icoon in de zoekbalk. De ene keer zat het er wel goed in maar werkte de zoekbalk niet meer en wanneer die buiten de input stond was de icoon raar gepositioneerd. Ik heb het kunnen fixen door het icoon in de form te plaatsen. Ik moest het natuurlijk wel een position absolute geven zodat het op de zoekbalk kwam te staan. Verder heb ik nog naar wat tips gekeken online om de search bar nog beter te maken. Zo heb ik het search suggestions gegeven zodat er een aantal resultaten te zien (heb voorbeelden gebruikt omdat we nog niet bezig waren met de data) zijn wanneer de gebruiker op de zoekbalk klikt. Ook heb ik deze zoekbalk een aria label gegeven om het gebruiksvriendelijker te maken. 
 
 * https://pagedart.com/blog/how-to-add-a-search-bar-in-html/
@@ -715,6 +717,7 @@ Als volgende onderdeel ben ik bezig geweest met de zoekbalk en de filters. Voor 
 </div>
 
 ```
+# C. Prototypen en uitwerken
 
 Het uitwerken filters was een ingewikkeld proces. Ik wou namelijk allemaal dropdown buttons maken waarin allemaal filter keuzes in zitten.
 Als eerste wou ik ervoor zorgen dat ze allemaal konden uitklappen en dat er ook ruimte kwam tussen deze filters zodat ze elkaar niet gaan overlappen. Ik heb hulp gevraagd aan chat GPT. De eerste keren ging dat niet helemaal zoals ik gad gehoopt. De eerste keren gingen de items elkaar nog steeds overlappen. Vervolgens heeft ChatGPT zijn code aangepast en toen heb ik het werkend gekregen. Als laatste heb ik zelf nog wat styling aan deze filters toegepast. 
@@ -827,12 +830,16 @@ Hiervoor was er nog geen duidelijk beeld met hoe we de filters precies wouden he
 
 # D. Evalueren
 
+Wij hebben meerdere keren samen afgesproken om aan de code te werken of om feedback te vragen. Zo had ik dus gevraagd over de filters en dat ik gefrustreerd raakte door dat sommige input velden niet goed werkte en teveel tijd koste. Zo hebben Abby en Tessa gezegd dat het prima is als er alleen tekst opties komen te staan waar op je kan filteren, zoals bij amount of people dat er dan 3 opties komen met hoe groot een groep kan zijn. Hierdoor was ik opgelucht en kon ik weer verder. 
+
+<img width="1205" alt="Screenshot 2024-06-09 at 13 33 17" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5e1bebce-4f7d-4746-991b-9fd44947c807">
 
 
+***
 
+# A. Oriënteren en begrijpen
 
-
-
+## **DETAIL BESCHRIJVING**
 
 
 
@@ -852,8 +859,6 @@ Hiervoor was er nog geen duidelijk beeld met hoe we de filters precies wouden he
 
 
 # C. Prototypen en uitwerken
-
-
 
 
 # D. Evalueren
