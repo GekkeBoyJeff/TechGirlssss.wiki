@@ -282,7 +282,6 @@ Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lop
     margin: 14rem 0rem 0rem 2rem;
     padding: 0;
   }
-
   .container_primarybtn {
     grid-column: 1 / 3;
     grid-row-start: 1;
@@ -309,11 +308,10 @@ Vervolgens ben ik begonnen met het schrijven van de code en ben elke stap langs 
 
 <!-- markup truncated for brevity-->
 <li>
-    <button
-      class="nav-link dropdown-btn"
+<button
+class="nav-link dropdown-btn"
       data-dropdown="dropdown1"
-      aria-expanded="false"
-    >
+      aria-expanded="false">
       Browse
       <i class="bx bx-chevron-down" aria-hidden="true"></i>
     </button>
@@ -430,6 +428,10 @@ Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met
       <li><a href="#">My events</a></li>
    </nav>
 </header>
+
+Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. 
+
+
 
 
 # D. Evalueren
