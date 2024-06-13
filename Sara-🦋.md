@@ -182,7 +182,7 @@ Als eerste hebben wij een taakverdeling gemaakt met wie wat doet voor de website
 
 
 # B. Verbeelden en conceptualiseren
-
+*
 
 # C. Prototypen en uitwerken
 
@@ -190,7 +190,7 @@ Als eerste hebben wij een taakverdeling gemaakt met wie wat doet voor de website
 
 Ik ben als eerst begonnen met het maken van de homepage banner. Dit is het eerste onderdeel wat je krijgt te zien als je als gebruiker op onze website terecht komt. Ik heb eerst gekeken naar de hi-fi homepage in Figma om een beter beeld te krijgen over hoe het eruit komt te zien. Het is een titel met twee images, een call to action button en wat extra informatie. Mijn plan was om dit onderdeel in een grid te zetten, omdat je dan elk onderdeel op de juiste plek kan postioneren en het werkt vaak reponsive. 
 
-Hi-fi Figma banner 
+>Hi-fi Figma banner 
 <img width="785" alt="Screenshot 2024-06-06 at 19 30 56" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5331d6ae-eedb-4ef7-9ef6-6d0948a174dc">
 
 Ik heb een eigen branch homepageBanner aangemaakt. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Het eerste stuk schrijven van mijn code ging erg soepel. Ook had ik al wat ervaring met het gebruiken van grid, hierdoor verliep het proces sneller.
@@ -201,6 +201,7 @@ Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback
 
 <img width="1400" alt="Screenshot 2024-06-06 at 19 43 06" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/eb88dfc2-fdbc-46fb-9e87-0cbadc9f82a0">
 
+```
   .home_banner h1 {
     color: white;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.25);
@@ -222,13 +223,16 @@ Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback
     margin-top: 17rem;
     padding-left: 2rem;
   }
+```
 
 Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lopen, maar dit werkte niet. Ik heb geëxperimenteerd met de kolommen en rijen, maar niets hielp. Daarom heb ik hulp gevraagd aan ChatGPT. ChatGPT stelde voor om twee kolommen van 0.5fr te gebruiken en een rij van 0.2fr en één automatisch. Daarnaast heb ik dit toegepast op de h1- en p-elementen (grid-columns: 1 / 3;), zodat beide elementen zich over beide kolommen uitstrekken. Het probleem was wel dat ik dan vaker margin moest gebruiken om de items beter te postioneren. Ik heb er toch voor gekozen om eerst verder te gaan met de navigatie menu. 
+
 
 /*///////////////*/
 /*💻💻BANNER HOMEPAGE💻💻*/
 /*//////////////*/
 
+```
 .home_banner {
     margin: 0;
     padding: 0;
@@ -289,7 +293,7 @@ Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lop
     align-self: center;
     margin: 14rem 0rem 0rem 2rem;
 }
-
+```
 
 ## Resultaat:
 <img width="1435" alt="Screenshot 2024-06-06 at 19 46 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2dffd2d3-2422-44af-8d98-7441fb67f415">
@@ -299,7 +303,8 @@ Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lop
 ## NAVIGATION MENU
 
 Wij hadden als idee om een simpel navigatie menu te gebruiken met daarin een logo, een link naar events & workshops met daarin sub items (popular events etc...), een link naar FAQ, een link naar about us, een inlog button voor als je als gebruiker nog moet inloggen of een profiel icoon als je al bent ingelogd en een link naar my events wanneer je als gebruiker door het vragen proces bent heen gegaan om gepersonaliseerde events te krijgen. Ik heb onderzoek gedaan naar navigatie menu's die ook dropdown items hebben en ook nog eens responsive zijn. Ik had namelijk een voorbeeld nodig met wat ik precies nodig had en waar ik moet beginnen. Ik had een tutorial gevonden voor een responsive navigatie menu. 
-Bron: https://www.freecodecamp.org/news/how-to-build-a-responsive-navigation-bar-with-dropdown-menu-using-javascript/
+
+**Bron:** https://www.freecodecamp.org/news/how-to-build-a-responsive-navigation-bar-with-dropdown-menu-using-javascript/
 
 Deze zag er simpel en clean uit. 
 
@@ -307,9 +312,10 @@ Deze zag er simpel en clean uit.
 
 Vervolgens ben ik begonnen met het schrijven van de code en ben elke stap langs gegaan. Ik merkte dat er heel code werd gebruikt. Bij elke stap kwam er weer telkens een nieuw onderdeel bij. Hierdoor raakte ik in de war en kon ik niet de gehele code in 1 keer zien. Ik moest dan helemaal naar beneden scrollen op de pagina om de volledige html code te kunnen zien. Ik heb geprobeerd om alles goed uit te werken en daarna de css toe te passen. Nadat ik dat had gedaan zag het er niet compleet uit en zaten de onderdelen niet op de goede plek zoals in het voorbeeld. Ik heb gekeken naar de code of ik zelf wat op kon lossen, maar dit maakte het alleen maar erger.
 
-
+>code die werd gebruikt voor dropdown
 
 <!-- markup truncated for brevity-->
+```
 <li>
 <button
 class="nav-link dropdown-btn"
@@ -397,13 +403,13 @@ class="nav-link dropdown-btn"
       </ul>
     </div>
   </li>
-
+```
 
 
 Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met het opzetten van een simpele navigatie in ejs. Hij had mij bij elk onderdeel dat ik had toegepast uitleg gegeven waarom het zo moet. Wij zijn begonnen met het maken van een header met daarin een navigatie. Daarin komen de ul en li items. De eerste ul zitten een aantal list items in en in de li zit ook nog een andere ul voor de dropdown menu. Daarbuiten zitten weer andere menu items. De svg iconen heb ik later zelf toegepast. 
 
 
-
+```
 <header>
   <a href="index.ejs">
     <img class="logo-cr8" src="/images/logo_cr8.svg" alt="cr8">
@@ -434,14 +440,14 @@ Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met
       <li><a href="#">My events</a></li>
    </nav>
 </header>
-
+```
 
 Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. Zo stond elke item netjes naast elkaar. Het enige probleem was dat de dropdown items nog onder de li item stonden buiten de navigatie. Ik wil er namelijk voor zorgen dat wanneer je over de li item (events & workshops) hovert dat de dropdown menu uitklapt en dat het ook weer verdwijnt wanneer je ervan af hovert. Ik heb de ul een class gegeven waarin de dropdown items zitten. Zo kon ik deze dropdown menu beter stylen. 
 
 
-
 /* Dropdown menu */
 
+```
 .mega-menu{
     display: flex;
     flex-direction: column;
@@ -458,7 +464,7 @@ Ik heb vervolgens de header een display flex gegeven en de items zo in de contai
     border-radius: 0.8em;
     box-shadow: 0px 3px 10px 0px rgba(169, 169, 169, 0.20);
 }
-
+```
 
 
 Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zichtbaar is met visibility op 0 en dat het weer visible wordt wanneer de gebruiker erover heen hovert. 
@@ -466,16 +472,18 @@ Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zicht
 
 
 /* Hidden state */
+``
 .hidden {
     visibility: hidden;
     opacity: 0;
 }
-
+``
 
 
 
 
 /* Dropdown hover */
+``
 .dropdown:hover > .mega-menu,
 .dropdown:focus-within > .mega-menu,
 .mega-menu:hover,
@@ -485,6 +493,7 @@ Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zicht
     transition: opacity 0.10s ease, visibility 0.10s ease;
     transition-delay: 0ms;
 }
+``
 
 Het probleem waar ik nu tegen aan liep was dat er ruimte zat tussen de dropdown en de navigatie menu (voor styling redenen). Maar hierdoor verdween de dropdown heel snel en kan de gebruiker niet vanaf de dropdown items ook weer de li element selecteren. Ik heb om hulp gevraagd aan Chat GPT en die had mij geholpen met dit proces. 
 
@@ -517,22 +526,39 @@ De overgang wordt toegepast op zowel opacity als visibility om een vloeiende ove
 
 Verder had ChatGPT ook een oplossing aangeboden zoals het creeën van een onzichtbare bufferzone, maar dit werkte allemaal niet. Vervolgens kreeg ik als tip om een transition delay te geven. In combinatie met de andere transitions, bleef de dropdown menu wat langer open staan waardoor je makkelijker over de gap heen kon hoveren. 
 
+``
 }
 transition: opacity 0.10s ease, visibility 0.10s ease;
 transition-delay: 300ms; 
 }
-
-
-
-
-
-
-
-
-
+``
 
 # D. Evalueren
 *
+
+***
+
+## Feedback vragen
+*Zijn er nog aanpassingen nodig voor de homebanner?
+
+
+## Hulpvragen
+*Hoe kan ik het beste de responsive nav menu laten openklappen vanuit de linkerkant.
+
+
+
+# WEEK 7
+
+
+
+
+
+
+
+
+
+
+
 
 
 
