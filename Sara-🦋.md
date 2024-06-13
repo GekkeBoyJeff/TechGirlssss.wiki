@@ -308,94 +308,95 @@ Deze zag er simpel en clean uit.
 Vervolgens ben ik begonnen met het schrijven van de code en ben elke stap langs gegaan. Ik merkte dat er heel code werd gebruikt. Bij elke stap kwam er weer telkens een nieuw onderdeel bij. Hierdoor raakte ik in de war en kon ik niet de gehele code in 1 keer zien. Ik moest dan helemaal naar beneden scrollen op de pagina om de volledige html code te kunnen zien. Ik heb geprobeerd om alles goed uit te werken en daarna de css toe te passen. Nadat ik dat had gedaan zag het er niet compleet uit en zaten de onderdelen niet op de goede plek zoals in het voorbeeld. Ik heb gekeken naar de code of ik zelf wat op kon lossen, maar dit maakte het alleen maar erger.
 
 <!-- markup truncated for brevity-->
-<li>
-    <button
-      class="nav-link dropdown-btn"
-      data-dropdown="dropdown1"
-      aria-expanded="false"
-    >
-      Browse
-      <i class="bx bx-chevron-down" aria-hidden="true"></i>
-    </button>
-    <div id="dropdown1" class="dropdown">
-      <ul>
-        <li>
-          <a class="dropdown-link" href="#best-of-the-day">
-            <img src="./assets/icons/botd.svg" class="icon" alt=""/>
-            <div>
-              <span class="dropdown-link-title"
-                >Best of the day</span
-              >
-              <p>Shorts featured today by curators</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="dropdown-link" href="#featured-streams">
-            <img src="./assets/icons/fs.svg" class="icon" alt=""/>
-            <div>
-              <span class="dropdown-link-title"
-                >Featured Streams</span
-              >
-              <p>Leading creatives livestreams</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="dropdown-link" href="#subscriptions">
-            <img src="./assets/icons/sp.svg" class="icon" alt=""/>
-            <div>
-              <span class="dropdown-link-title">Subscriptions</span>
-              <p>Gain exclusive access</p>
-            </div>
-          </a>
-        </li>
-        <li>
-          <a class="dropdown-link" href="#creative-feed">
-            <img src="./assets/icons/cf.svg" class="icon" alt=""/>
-            <div>
-              <span class="dropdown-link-title">Creative Feed</span>
-              <p>See trending creations</p>
-            </div>
-          </a>
-        </li>
-      </ul>
+`<li>`
+    `<button`
+      `class="nav-link dropdown-btn"`
+      `data-dropdown="dropdown1"`
+      `aria-expanded="false"`
+    `>`
+      `Browse`
+      `<i class="bx bx-chevron-down" aria-hidden="true"></i>`
+    `</button>`
+    `<div id="dropdown1" class="dropdown">`
+      `<ul>`
+        `<li>`
+          `<a class="dropdown-link" href="#best-of-the-day">`
+            `<img src="./assets/icons/botd.svg" class="icon" alt=""/>`
+            `<div>`
+              `<span class="dropdown-link-title"`
+                `>Best of the day</span`
+              `>`
+              `<p>Shorts featured today by curators</p>`
+            `</div>`
+          `</a>`
+        `</li>`
+        `<li>`
+          `<a class="dropdown-link" href="#featured-streams">`
+            `<img src="./assets/icons/fs.svg" class="icon" alt=""/>`
+            `<div>`
+              `<span class="dropdown-link-title"`
+                `>Featured Streams</span`
+              `>`
+              `<p>Leading creatives livestreams</p>`
+            `</div>`
+          `</a>`
+        `</li>`
+        `<li>`
+          `<a class="dropdown-link" href="#subscriptions">`
+            `<img src="./assets/icons/sp.svg" class="icon" alt=""/>`
+            `<div>`
+              `<span class="dropdown-link-title">Subscriptions</span>`
+              `<p>Gain exclusive access</p>`
+            `</div>`
+          `</a>`
+        `</li>`
+        `<li>`
+          `<a class="dropdown-link" href="#creative-feed">`
+            `<img src="./assets/icons/cf.svg" class="icon" alt=""/>`
+            `<div>`
+              `<span class="dropdown-link-title">Creative Feed</span>`
+              `<p>See trending creations</p>`
+            `</div>`
+          `</a>`
+        `</li>`
+      `</ul>`
   
-      <ul>
-        <span id="apps- class="dropdown-link-title">Browse by apps</span>
-        <li>
-          <a class="dropdown-link" href="#adobe-xd">
-            <img src="./assets/icons/xd.svg" alt=""/>
-            Adobe XD
-          </a>
-        </li>
-        <li>
-          <a class="dropdown-link" href="#after-effect">
-            <img src="./assets/icons/ae.svg" alt=""/>
-            After Effect
-          </a>
-        </li>
-        <li>
-          <a class="dropdown-link" href="#sketch">
-            <img src="./assets/icons/sketch.svg" alt=""/>
-            Sketch
-          </a>
-        </li>
-        <li>
-          <a class="dropdown-link" href="#indesign">
-            <img src="./assets/icons/indesign.svg" alt=""/>
-            Indesign
-          </a>
-        </li>
-        <li>
-          <a class="dropdown-link" href="#figma">
-            <img src="./assets/icons/figma.svg" alt="" />
-            Figma
-          </a>
-        </li>
-      </ul>
-    </div>
-  </li>
+      `<ul>`
+        `<span id="apps- class="dropdown-link-title">Browse by apps</span>`
+        `<li>`
+          `<a class="dropdown-link" href="#adobe-xd">`
+            `<img src="./assets/icons/xd.svg" alt=""/>`
+            `Adobe XD`
+          `</a>`
+        `</li>`
+        `<li>`
+          `<a class="dropdown-link" href="#after-effect">`
+            `<img src="./assets/icons/ae.svg" alt=""/>`
+            `After Effect`
+          `</a>`
+        `</li>`
+        `<li>`
+          `<a class="dropdown-link" href="#sketch">`
+            `<img src="./assets/icons/sketch.svg" alt=""/>`
+            `Sketch`
+          `</a>`
+        `</li>`
+        `<li>`
+          `<a class="dropdown-link" href="#indesign">`
+            `<img src="./assets/icons/indesign.svg" alt=""/>`
+            `Indesign`
+          `</a>`
+        `</li>`
+        `<li>`
+          `<a class="dropdown-link" href="#figma">`
+            `<img src="./assets/icons/figma.svg" alt="" />`
+            `Figma`
+          `</a>`
+        `</li>`
+      `</ul>`
+    `</div>`
+  `</li>`
+
 
 Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met het opzetten van een simpele navigatie in ejs. Hij had mij bij elk onderdeel dat ik had toegepast uitleg gegeven waarom het zo moet. Wij zijn begonnen met het maken van een header met daarin een navigatie. Daarin komen de ul en li items. De eerste ul zitten een aantal list items in en in de li zit ook nog een andere ul voor de dropdown menu. Daarbuiten zitten weer andere menu items. De svg iconen heb ik later zelf toegepast. 
 
