@@ -220,6 +220,86 @@ Bij het maken van de **image slider** ben ik stap voor stap te werk gegaan. Eers
 
 In de eerste stap was het belangrijk om de <ul> met de lijstitems horizontaal uit te lijnen, 8rem vanaf de linker rand (zoals afgesproken marges). Bij het scrollen moesten de afbeeldingen niet meteen verdwijnen bij die 8rem, maar eerst door scrollen tot het einde van het scherm voordat ze uit het zicht verdwenen. Ik heb me hierbij laten inspireren door de slider op de Nike website, die we ook in Figma hadden uitgewerkt. Hoewel er genoeg voorbeelden op internet waren, werkte geen enkel voorbeeld precies zoals ik wilde. Daarom heb ik besloten om de code zoveel mogelijk zelf te schrijven om zo dicht mogelijk bij mijn visie te komen. Pas in de laatste week heb ik gekeken naar de Swiper.js library en nu heb ik spijt dat ik deze niet eerder heb gebruikt, omdat het er erg gaaf uitziet en waarschijnlijk veel moeite had bespaard.
 
+![Scherm­afbeelding 2024-06-14 om 11 49 01](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/e9a1a7d9-b43c-4bce-986b-9bdc491d79f8)
+
+```
+
+.popularEvents {
+display: grid;
+grid-template-columns: 1fr auto;
+grid-template-rows: 0.1fr 0.1fr 1fr;
+gap: 1.5rem;
+}
+
+.popularEvents h2 {
+    flex: 50%;
+    grid-column-start: 1;
+}
+
+/* p naar volgende regel */
+.popularEvents p {
+    flex: 50%;
+    grid-column-start: 1;
+}
+
+/* ul 3x Multiple Cards*/
+.slider {
+    margin-bottom: 5rem;
+    padding-right: 8rem;
+    display: flex;
+    gap: 2.8rem ;
+    overflow-x: scroll;
+    list-style: none;
+    scroll-snap-type: x mandatory;  
+    scroll-padding: 8rem;
+    scroll-behavior: smooth;
+    grid-column: 1 / 3;
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+/* snapt de img */
+.slider li {
+scroll-snap-align: start;
+}
+
+/* Card + HeartButton + text everything*/
+.detailCard {
+    width: 28rem; 
+    position: relative;
+}
+
+/* Card image + text*/
+.detailCard a {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-decoration: none; 
+    color: initial;
+}
+
+/* Margin left first card */
+.slider li:first-of-type article {
+    margin-left: 8rem;
+}
+
+/* Image event */
+.detailCard img {
+    height: 15rem;
+    width: 100%;
+    border-radius: var(--border-radius);
+    margin-bottom: 0.5rem;
+    object-fit: cover; 
+    border: 0.15rem solid var(--black);
+}
+```
+
+<br>
+
 Deze week heb ik ook onderzocht hoe ik de **Instagram/Facebook API** van Meta kon gebruiken. Voorafgaand aan dit onderzoek heb ik de Embed functie van Instagram gebruikt, maar deze gaf de hele post weer zonder mogelijkheid tot aanpassing van de CSS, wat niet ideaal was. Ik heb ook gekeken naar gratis Instagram-widgets voor websites, maar die hadden beperkte aanpassingsmogelijkheden en abonnementen die maar een paar dagen duurden. Voorbeelden hiervan zijn:
 
 * [ElfSight](https://elfsight.com/blog/how-to-embed-instagram-feed-on-website/)
