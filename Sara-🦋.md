@@ -304,17 +304,17 @@ Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lop
 
 ## NAVIGATION MENU
 
-Wij hadden als idee om een simpel navigatie menu te gebruiken met daarin een logo, een link naar events & workshops met daarin sub items (popular events etc...), een link naar FAQ, een link naar about us, een inlog button voor als je als gebruiker nog moet inloggen of een profiel icoon als je al bent ingelogd en een link naar my events wanneer je als gebruiker door het vragen proces bent heen gegaan om gepersonaliseerde events te krijgen. Ik heb onderzoek gedaan naar navigatie menu's die ook dropdown items hebben en ook nog eens responsive zijn. Ik had namelijk een voorbeeld nodig met wat ik precies nodig had en waar ik moet beginnen. Ik had een tutorial gevonden voor een responsive navigatie menu. 
+We wilden een eenvoudig navigatiemenu maken met een logo, een link naar events & workshops met subitems (zoals populaire evenementen), een link naar de FAQ, een link naar "About Us", een login-knop voor niet-ingelogde gebruikers of een profielicoon voor ingelogde gebruikers, en een link naar "My Events" voor gepersonaliseerde evenementen. Ik onderzocht navigatiemenu's met dropdowns die ook responsief zijn. Een nuttige tutorial vond ik op FreeCodeCamp.
 
 **Bron:** https://www.freecodecamp.org/news/how-to-build-a-responsive-navigation-bar-with-dropdown-menu-using-javascript/
 
-Deze zag er simpel en clean uit. 
+Deze tutorial zag er duidelijk uit. 
 
 # C. Prototypen en uitwerken
 
-Vervolgens ben ik begonnen met het schrijven van de code en ben elke stap langs gegaan. Ik merkte dat er heel code werd gebruikt. Bij elke stap kwam er weer telkens een nieuw onderdeel bij. Hierdoor raakte ik in de war en kon ik niet de gehele code in 1 keer zien. Ik moest dan helemaal naar beneden scrollen op de pagina om de volledige html code te kunnen zien. Ik heb geprobeerd om alles goed uit te werken en daarna de css toe te passen. Nadat ik dat had gedaan zag het er niet compleet uit en zaten de onderdelen niet op de goede plek zoals in het voorbeeld. Ik heb gekeken naar de code of ik zelf wat op kon lossen, maar dit maakte het alleen maar erger.
+Ik begon met het schrijven van de code en volgde elke stap van de tutorial. Ik merkte dat er veel code bij kwam kijken en dat het moeilijk was om het geheel te overzien, omdat ik telkens naar beneden moest scrollen om de volledige HTML-code te zien. Ik probeerde alles correct uit te werken en vervolgens de CSS toe te passen, maar de layout klopte niet en de elementen stonden niet op de juiste plek. Pogingen om dit zelf op te lossen, verergerden het probleem alleen maar.
 
->code die werd gebruikt voor dropdown
+>Een deel code die werd gebruikt voor dropdown
 
 <!-- markup truncated for brevity-->
 ```
@@ -406,10 +406,7 @@ class="nav-link dropdown-btn"
     </div>
   </li>
 ```
-
-
-Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met het opzetten van een simpele navigatie in ejs. Hij had mij bij elk onderdeel dat ik had toegepast uitleg gegeven waarom het zo moet. Wij zijn begonnen met het maken van een header met daarin een navigatie. Daarin komen de ul en li items. De eerste ul zitten een aantal list items in en in de li zit ook nog een andere ul voor de dropdown menu. Daarbuiten zitten weer andere menu items. De svg iconen heb ik later zelf toegepast. 
-
+Ik besprak deze problemen met mijn teamleden, en Jeffrey bood aan om me te helpen met het opzetten van een eenvoudig navigatiemenu in ejs. Hij legde elk onderdeel uit terwijl we werkten aan een header met een navigatie, inclusief de ul- en li-items. De eerste ul bevatte verschillende list-items, en in de li-items zat een andere ul voor het dropdownmenu. Daarbuiten waren andere menu-items. De SVG-iconen voegde ik later zelf toe.
 
 ```
 <header>
@@ -443,9 +440,7 @@ Ik heb deze problemen besproken met mijn teamleden en Jeffrey wou mij helpen met
    </nav>
 </header>
 ```
-
-Ik heb vervolgens de header een display flex gegeven en de items zo in de container in het midden uitgelijnd met align-items: center. Ik heb ook een flex-wrap: wrap gegeven en een space between. ook de ul krijgt een display flex en een flex-wrap: wrap en een gap om ruimte te geven tussen de list items. Zo stond elke item netjes naast elkaar. Het enige probleem was dat de dropdown items nog onder de li item stonden buiten de navigatie. Ik wil er namelijk voor zorgen dat wanneer je over de li item (events & workshops) hovert dat de dropdown menu uitklapt en dat het ook weer verdwijnt wanneer je ervan af hovert. Ik heb de ul een class gegeven waarin de dropdown items zitten. Zo kon ik deze dropdown menu beter stylen. 
-
+Ik gaf de header een display flex en centreerde de items met align-items: center. Ik voegde flex-wrap: wrap en justify-content: space-between toe. Ook de ul kreeg display flex, flex-wrap: wrap en een gap om ruimte te creëren tussen de list-items. Hierdoor stonden de items netjes naast elkaar. Het enige probleem was dat de dropdown-items nog onder de li-item stonden, buiten de navigatie. Ik wilde dat de dropdown-menu uitklapt wanneer je over de li-item (Events & Workshops) hovert en weer verdwijnt wanneer je er vanaf hovert. Ik gaf de ul met dropdown-items een class om deze beter te kunnen stylen.
 
 /* Dropdown menu */
 
@@ -469,7 +464,7 @@ Ik heb vervolgens de header een display flex gegeven en de items zo in de contai
 ```
 
 
-Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zichtbaar is met visibility op 0 en dat het weer visible wordt wanneer de gebruiker erover heen hovert. 
+Ik had een class "hidden" toegevoegd aan de dropdown, zodat deze standaard niet zichtbaar is met visibility: hidden en opacity: 0. De dropdown wordt weer zichtbaar wanneer de gebruiker eroverheen hovert.
 
 
 
@@ -480,8 +475,6 @@ Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zicht
     opacity: 0;
 }
 ``
-
-
 
 
 /* Dropdown hover */
@@ -497,7 +490,10 @@ Ik heb een class hidden toegevoegd aan de dropdown, zodat het normaal niet zicht
 }
 ``
 
-Het probleem waar ik nu tegen aan liep was dat er ruimte zat tussen de dropdown en de navigatie menu (voor styling redenen). Maar hierdoor verdween de dropdown heel snel en kan de gebruiker niet vanaf de dropdown items ook weer de li element selecteren. Ik heb om hulp gevraagd aan Chat GPT en die had mij geholpen met dit proces. 
+Het probleem dat ik tegenkwam, was dat er een ruimte zat tussen de dropdown en het navigatiemenu (voor styling redenen). Hierdoor verdween de dropdown snel en kon de gebruiker niet van de dropdown-items terug naar de li-elementen navigeren. Ik vroeg om hulp bij ChatGPT, die mij hielp dit probleem op te lossen.
+
+### Oplossing
+Om te voorkomen dat de dropdown-menu snel verdwijnt wanneer de gebruiker van de li-elementen naar de dropdown-items beweegt, stelde ChatGPT voor om ruimte tussen de dropdown en de navigatie op te vullen, zodat de hover-effecten ook blijft werken wanneer de gebruiker over de gap heen hovert.
 
 ### Zo heeft ChatGPT eerst dit soort oplossingen aangeboden: 
 
