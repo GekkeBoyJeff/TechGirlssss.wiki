@@ -1394,15 +1394,17 @@ Om nog een extra functie werkend te krijgen voordat we het zouden inleveren, heb
 
 # D. Evalueren
 
-Als laatste onderdeel zijn we nog 1 keer door onze hele site gaan lopen en hebben we nog kleine correcties gemaakt. Naast dat bepaalde dingen niet helemaal zijn gegaan zoals ik had willen hopen ben ik wel trots op onze team met wat we hebben bereikt. We zijn hard gaan werken en hebben vaak elkaar geholpen als we er niet uit kwamen. Naast dat hebben we vaak feedback op elkaar geleverd en begrepen we ook waarom dit zo was. Ik had liever gehoopt dat we de belangrijkste functies nog beter hadden kunnen uitwerken om een mooier resultaat te krijgen, maar wij hebben wel veel tijd erin gestoken en zo heeft ieder teamlid zijn eigen aandeel geleverd. Naast dat hebben we ook met een API gewerkt die heel lastig was en eigenlijk niet zo werkte zoals we hadden gehoopt. Tot slot merk ik zelf dat ik ook meer vooruit ben gegaan en dat ik tijdens dit project nieuwe dingen heb geleerd. 
+Als laatste onderdeel zijn we nog eenmaal door onze hele site gegaan om kleine correcties aan te brengen. Hoewel sommige zaken niet helemaal zijn verlopen zoals ik had gehoopt, ben ik trots op ons team en wat we hebben bereikt. We hebben hard gewerkt en elkaar vaak geholpen wanneer we vastliepen. Bovendien hebben we regelmatig feedback gegeven en begrepen waarom bepaalde keuzes zijn gemaakt. Hoewel ik graag had gezien dat we de belangrijkste functies nog verder hadden kunnen verbeteren voor een nog beter resultaat, hebben we veel tijd en moeite gestoken in dit project, waarbij elk teamlid zijn eigen bijdrage heeft geleverd.
 
-Als we nog tijd over hadden, wou ik dat deze functies werkend krijgen: 
+We hebben ook gewerkt met een API die uitdagend was en niet altijd zoals gehoopt functioneerde. Desondanks merk ik persoonlijk dat ik veel heb geleerd en ben gegroeid tijdens dit project.
 
-* Filter en sorteren
-* Add events to saved events
-* My events page werkend krijgen en daar events op aan bieden die passend zijn bij de voorkeuren van de gebruiker
-* Create my own events
-* Gebruikers die tickets kunnen kopen voor hunzelf en voor anderen.
+Als we meer tijd hadden gehad, wouden we graag de volgende functies werkend krijgen:
+
+Filteren en sorteren van evenementen
+Toevoegen van evenementen aan de "saved events"
+Werkend maken van de "My events" pagina en daar evenementen aanbieden die passen bij de voorkeuren van de gebruiker
+Mogelijkheid om eigen evenementen te creëren
+Gebruikers de mogelijkheid geven om tickets te kopen voor henzelf en anderen.
 
 
 
