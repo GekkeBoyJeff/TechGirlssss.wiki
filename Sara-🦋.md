@@ -492,9 +492,6 @@ Ik had een class "hidden" toegevoegd aan de dropdown, zodat deze standaard niet 
 
 Het probleem dat ik tegenkwam, was dat er een ruimte zat tussen de dropdown en het navigatiemenu (voor styling redenen). Hierdoor verdween de dropdown snel en kon de gebruiker niet van de dropdown-items terug naar de li-elementen navigeren. Ik vroeg om hulp bij ChatGPT, die mij hielp dit probleem op te lossen.
 
-### Oplossing
-Om te voorkomen dat de dropdown-menu snel verdwijnt wanneer de gebruiker van de li-elementen naar de dropdown-items beweegt, stelde ChatGPT voor om ruimte tussen de dropdown en de navigatie op te vullen, zodat de hover-effecten ook blijft werken wanneer de gebruiker over de gap heen hovert.
-
 ### Zo heeft ChatGPT eerst dit soort oplossingen aangeboden: 
 
 **1. Uitleg:**
@@ -522,7 +519,7 @@ De overgang wordt toegepast op zowel opacity als visibility om een vloeiende ove
 
 ***
 
-Verder had ChatGPT ook een oplossing aangeboden zoals het creeën van een onzichtbare bufferzone, maar dit werkte allemaal niet. Vervolgens kreeg ik als tip om een transition delay te geven. In combinatie met de andere transitions, bleef de dropdown menu wat langer open staan waardoor je makkelijker over de gap heen kon hoveren. 
+Verder had ChatGPT ook een oplossing aangeboden zoals het creëren van een onzichtbare bufferzone, maar dit werkte allemaal niet. Vervolgens kreeg ik als tip om een transition delay toe te passen. In combinatie met de andere transitions bleef de dropdown-menu iets langer openstaan, waardoor je makkelijker over de gap kon hoveren.
 
 ``
 }
@@ -549,27 +546,30 @@ transition-delay: 300ms;
 *Hoe kan ik het beste de responsive nav menu laten openklappen vanuit de linkerkant.
 
 ## Opbrengst feedback:
-hulp ontvangen van Jeffrey bij het maken van een responsive navigatie menu
+* hulp ontvangen van Jeffrey bij het maken van een responsive navigatie menu
+* Bezig geweest met home banner responsive maken
+
 
 ***
 
 
 # WEEK 7
-Deze week ben ik verder gegaan met de navigatie responsive maken en hebben we andere onderdelen besproken en taken verdeeld. 
-Ik heb zelf aangegeven dat ik de titel, de zoekbalk en de filters ga maken voor de events & workshops page. Daarna ga ik een opzet maken voor de detail description van een event en de program. Abby en Tessa deden de andere onderdelen. We hebben onze namen bij elk onderdeel gezet, zodat we weten wie wat moest doen. 
+
+Deze week ben ik verder gegaan met het responsive maken van de navigatie en hebben we andere onderdelen besproken en taken verdeeld. Ik heb aangegeven dat ik de titel, de zoekbalk en de filters zal maken voor de events & workshops page. Daarna zal ik een opzet maken voor de detail description van een event en het programma. Abby en Tessa namen de andere onderdelen voor hun rekening. We hebben onze namen bij elk onderdeel gezet, zodat we wisten wie wat moest doen.
+
 
 <img width="523" alt="Screenshot 2024-06-14 at 00 02 02" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/8f3d9908-2d0d-40d5-a926-6b7a39dc8d80">
 
 
 # A. Oriënteren en begrijpen
 
-Ik heb voor mijzelf onderzoek gedaan naar verschillende responsive menu's, zodat ik weet wat vaak gebruik wordt en wat fijn werkt. Ik zag vaker voorbeelden langs komen met responsive navigaties die vanuit de linkerkant of rechterkant uitklappen wanneer je op een hamburger menu klikt. 
+Ik heb onderzoek gedaan naar verschillende responsive menu's, zodat ik weet wat vaak gebruikt wordt en wat prettig werkt. Vaak zag ik voorbeelden van responsive navigaties die vanuit de linkerkant of rechterkant uitklappen wanneer je op een hamburger menu klikt. 
 
 >voorbeeld website Jutka & Riska https://jutkaenriska.com/collections/new-arrivals-jutka-riska/?sort_by=title-ascending
 
 <img width="510" alt="Screenshot 2024-06-14 at 00 14 38" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/6bceeb7c-c85d-48ec-850f-ffc5ba696dc0">
 
-Zoiets wou ik zelf ook toepassen. Maar hoe ik dat moest doen was nog de vraag. 
+Zoiets wilde ik zelf ook toepassen, maar ik wist nog niet precies hoe.
 
 
 # B. Verbeelden en conceptualiseren
