@@ -544,12 +544,36 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 ### C. Prototypen en uitwerken
 
-en heb uiteindelijk een drag en drop field kunnen maken van de profile image, zodat gebruikers een eigen profiel foto kunnen toevoegen. 
+* De week ben ik begonnen met het afmaken van de event detail pagina door de titel en eerste tekst toe te voegen. Dit ging allemaal vrij soepel, alleen het responsive maken kosten best wel wat geëxperimenteer en tijd.
+
+<img width="1840" alt="Event detail title 1" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/c1c5b68e-a8c8-4a74-a650-14f686bf7397">
+<img width="1604" alt="Screenshot Event title" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/daf3dcf0-cb6e-489f-9bc4-0c912834f39c">
+
+* Voor het maken van de laatste aanpassingen en het fixen van de laatste bugs, wilden we alle code die nog niet gemerged was naar development daarin mergen. Omdat we ontzettend veel CSS hadden, zorgde dit voor te veel merge conflicts en raakt de code overhoop. We hebben daarom met z'n drieeën(Abby, Sara en Tessa) de code handmatig gemerged en gecheckt. Het koste wat tijd, maar hierna hebben we bij geen van de aanpassingen meer conflicts gehad. 
+
+* Dit ook omdat we met z'n drieën gestart waren het CSS file helemaal te ordenen en netjes te maken, waarna ik dat heb afgemaakt. Door basis properties in variabelen te zetten en deze op bij behorende attributen te zetten. Hierdoor worden buttons bijvoorbeeld automatisch kleiner doordat ze een class bevatten met een @media query en var() waarden.
+
+* Als een van de laatste toevoegingen heb ik nog een animatie op de like button gezet. Ik had eerst de :hover met animatie aangeroepen, op de <svg> in de button toegepast, maar besefte me dat ik geen :click, :focus, of :active kon gebruiken om het resultaat te krijgen wat ik wilde. Waarna ik de hover op de button heb gezet en de animatie heb aangepast op de <svg>. De 'click' actie heb ik toegepast met JS door een class te laten toggelen op 'click'.
+
+<img width="1840" alt="Screenshot Heart animation 1" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/64b3d9ea-6092-4820-9483-3f97425e07a4">
+<img width="768" alt="Screenshot Heart animation 2" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/a20773e0-5d6c-4ab6-9d00-1c73ef2a76b5">
+<img width="770" alt="Screenshot Heart button CSS DEF" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/f99804e1-87a4-48e3-ad74-10970c778d42">
+<img width="767" alt="Screenshot Heart button DEF" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/2920e457-2503-492f-8fa8-a8e985330fe5">
+
+* Ik heb uiteindelijk een drag en drop field kunnen maken van de profile image, zodat gebruikers een eigen profiel foto kunnen toevoegen. Omdat de back-end uiteindelijk niet werkt zoals we wilde was er geen URL voor me om de foto op te slaan en te laten zien, maar de functie en concept zijn werkend.
+
+<img width="1840" alt="Screenshot Dropzone img styling" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/d3011284-de3b-4e21-b63a-b81413c5cda0">
 
 ### D. Evalueren
 
 ## Feedbackvragen
 
+* Events per ID fetchen en zo toch nog concept duidelijk maken
+
 ## Hulpvragen
 
 ## Opbrengst van de feedback
+
+# Reflectie
+
+Uiteindelijk vind ik dat we een sterk concept hebben bedacht met een prototype als uitgangspunt, waarbij iedereen een uitdaging heeft gehad op zijn of haar front of back end gebied. Voor mij persoonlijk vond ik het erg interessant om 'echt' een website te bouwen en dit te leren met het fetchen, includen, EJS en de deep dive in GitHub. Overal erg waardevol voor UX/UI designers die graag ook iets met tech willen doen, maar weer niet per se helemaal front-ender willen worden. ☺️
