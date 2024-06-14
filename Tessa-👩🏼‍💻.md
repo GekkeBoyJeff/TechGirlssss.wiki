@@ -208,11 +208,16 @@ const response = await fetch(`https://www.eventbriteapi.com/v3/events/search/?ca
 ### Hulpvragen
 * Kunnen we ook zo fetchen? Dus binnenhalen en in lokale database stoppen en dan met js script filteren? 
 * Of moet je echt zeg maar die filter die je wilt doen in die URL zetten?
+*Anwtoord: Ivo: "Ja, op deze manier mag het ook" Jeffrey: "alleen via de URL is wel beter want dan heb je je data altijd up to date"
+Uiteindelijk heeft Jeffrey zich verdiept in de API en onderzocht of er parameters zijn die we alsnog kunnen gebruiken. 
 
 ### Feedbackvragen
 n.v.t.
 
 ## Week 7
+
+
+## Week 8
 
 
 
