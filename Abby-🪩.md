@@ -2,7 +2,7 @@
 
 Wiki met verslag van mijn persoonlijke voortgang m.b.t. de CMD competenties per week tijdens het blok TECH(Jaar 2, Blok 4).
 
-# Week 4
+# 💗 WEEK 4
 
 ## Verslag 
 
@@ -112,7 +112,17 @@ Eigen evenementen organiseren
 
 * Engels en Nederlands ondersteunen met alleen een module en knop is niet complex genoeg, kan wel via browser instellingen
 
-# Week 5
+*** Taak verdeling**
+
+Abby: front-end
+
+Tessa: front-end/misschien beetje back-end
+
+Sara: front-end/misschien beetje back-end
+
+Jeffrey: back-end
+
+# 🎱 WEEK 5
 
 ## Verslag
 
@@ -122,16 +132,47 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 ### B. Verbeelden en conceptualiseren
 
-* We zijn week 5 begonnen met het samenkomen buiten de les om en het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die hierin moeten en die we willen toevoegen. Hierna hebben we de schermen Me/Fi uitgewerkt en deze punten verwerkt.
+* We zijn week 5 begonnen met het samenkomen buiten de les om en het verder uitdenken van de Lo/Me-Fi schermen door per scherm content en functionaliteiten op te schrijven die hierin moeten en die we willen toevoegen
 
-* 
+Per scherm content en functionaliteiten bedacht en opgeschreven:
+![Group 29](https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/263b9776-1f98-46c4-8aaa-b833d869fa8d)
 
-### C. Prototypen en uitwerken
+### C. Prototypen en uitwerken (Sara, Tessa en Abby)
 
-* Na het bespreken van de Me-Fi schermen met ons team hebben we een stijlblad gemaakt om duidelijk beeld te krijgen van onze stijl en de opmaak van de elementen.
+* Hierna hebben we de schermen Me/Fi uitgewerkt en deze punten verwerkt:
+<img width="800" alt="Screenshot 2024-05-21 at 15 55 13" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/90e5a3e6-3716-48ef-98eb-7de78e19f372">
+
+* Na het bespreken van de Me-Fi schermen met ons team hebben we een stijlblad gemaakt om duidelijk beeld te krijgen van onze stijl en de opmaak van de elementen
 
 * Met drie vooral designers in het team wilde we de schermen eerst volledig Hi/Fi uitwerken om een goed beeld te krijgen van hoe het resultaat eruit komt te zien en dit zo voor ons als designers makkelijker te kunnen coderen. Dit omdat we vaak gaan de weg ontwerpen en dingen dus vaak nog achteraf aangepast worden. Door eerst dit visueel uit te werken in plaats van tijdens het coderen dit op te bouwen en te bedenken, waardoor je continu aanpassingen moet doen en moet experimenteren met de code, scheelt dit een heleboel tijd, onduidelijkheid en latere aanpassingen.
 
+![Intro scherm](https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/eb8540ef-e959-44eb-aeae-bd4e0f313fa0)
+
+* Na feedback van Berry, hebben we de al in wireframes uitgedachte content en functionaliteiten in HTML toegevoegd in de code, en tegelijkertijd de opmaak en lay-out van de schermen Hi-Fi uitgewerkt in Figma. In plaats van in een keer in de CSS dus. (zie **Feedbackvragen**)
+
+* Hiervoor hebben we ook onze VScode omgeving opgezet met een development branch, en voor alvast wat eerste onderdelen een branch
+
+* Iedereen is hierna aan de slag gegaan met een eerste view/component voor de website:
+
+**Eerste taakverdeling front-end onderdelen**
+
+**Sara:** home banner met afbeeldingen en titel
+
+**Tessa:** detail cards in een slider
+
+**Abby:** geanimeerde sponsorbanner/ticker
+
+### SPONSORBANNER/TICKER PROCES Begin
+<img width="800" alt="Screenshot ticker begin 1" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/c4f5a132-ee28-423c-a6a0-bdfe1ec7dbb7">
+<img width="800" alt="Screenshot ticker begin 2" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/2e7eec2c-9a91-4348-9ee6-90c23d932fe4">
+
+Voor het animeren van de ticker wilde ik drie horizontale banners laten bewegen, daarom begon ik met het maken van drie banners in HTML, binnenin de ticker. Eenmaal gevuld met de afbeeldingen en tekst paste ik lay-out toe met flexbox en zette ik een hoogte op de afbeeldingen van 100% en op de a's waarin ze staan een set height, waardoor deze allemaal dezelfde hoogte kregen. Voor de animatie maakte ik een verplaatsing(translate3d) op de X-as van 0 naar -100%(naar links bewegen) op het article in de section, zodat de animatie niet beïnvloed werd door lay-out en opmaak. 
+
+<img width="800" alt="Screenshot ticker begin 3" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/db8286db-5a30-4909-8638-ec6a1dad46ae">
+
+Ik heb daarna toch voor iedere ticker een eigen animatie gebruikt, zodat ze anders van elkaar bewegen, door de begin en eindpunten te veranderen.
+
+Bij het maken hiervan had ik eigenlijk geen problemen, alleen nam de <a> met hierin <h4> een hoogte over van een andere a met een hogere height uit de code. Dit heb ik opgelost met a:has(h4) { height: unset; }.(Tip van Jeffrey)
 
 ### D. Evalueren
 
@@ -162,11 +203,6 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 * Een personal recommendations pagina maken en homepagina laten aanpassen als je ingelogd bent met nieuwe aanbevelingen, om na het matching proces dit persoonlijker te maken
 
-Na het persoonlijke registratieproces komt de gebruiker op een persoonlijke aanbevelingspagina met de evenementen en workshops waaraan de gebruiker is gematcht. En nadat een gebruiker de website opnieuw bezoekt worden er nieuwe matches verzameld en getoond, op basis van het profiel van de gebruiker, uit de nieuwe evenementen en workshops op de homepagina.
-Eerst wilde we deze persoonlijke resultaten op de evenementen overzichtspagina in een carousel zetten of de resultaten alleen bij het profiel zetten. 
-Omdat ons hele concept om persoonlijke aanbevelingen en matches gaat, mag je ervan uit gaan dat gebruikers om deze reden de website bezoeken, daarom hebben we concept zo uitgewerkt dat er een ‘dedicated’ pagina is na het registratieproces met de matches en dat elke keer als de gebruiker opnieuw de website bezoekt er weer nieuwe persoonlijke matches klaar staan. Zo wordt het persoonlijker voor de gebruiker en krijgt deze meteen te zien waar hij/zij voor komt, zonder hiervoor te moeten navigeren of moeite te doen.
-**Screenshots toevoegen**
-
 * Light/dark mode knop, language en cookies in dunne banner bovenaan met light/dark mode en language weergeven op basis van browser instellingen
 
 
@@ -184,17 +220,130 @@ Omdat ons hele concept om persoonlijke aanbevelingen en matches gaat, mag je erv
 
 * Which artistic themes spark joy for you? -vraag weglaten, omdat we dit achteraf gezien niet echt kunnen combineren met de API en heeft waarschijnlijk geen meerwaarde voor het matchen van mensen 
 
-* Pinterest board functie weglaten, achteraf gezien willen we toch een API gebruiken voor de informatie en data voor de evenementen in plaats van het kunnen toevoegen van de gebruiker zijn/haar Pinterest in het matching proces. Dit omdat het linken van deze Pinterest afbeeldingen aan onze events erg moeilijk blijkt te zijn.
+* Pinterest board functie weglaten
 
+
+### API verandering
+
+* Achteraf gezien willen we toch een API gebruiken voor de informatie en data voor de evenementen in plaats van het kunnen toevoegen van de gebruiker zijn/haar Pinterest in het matching proces. Dit omdat het linken van deze Pinterest afbeeldingen aan onze events erg moeilijk blijkt te zijn. Na het bekijken van meerdere API opties, hebben we voor de Eventbright API gekozen, omdat deze duidelijke uitleg heeft en veel filter en categorie opties heeft doordat ze gebruik maken van attributes waaraan we keywords kunnen koppelen.
+
+### GitHub projects
+Vanaf deze week hebben we intensief gebruik gemaakt van GitHub projects, waarbij we de taken van week 4 hebben kunnen afvinken en het Hi-Fi uitwerken van de schermen hebben toegevoegd.
+<img width="800" alt="Screenshot Git Projects begin" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/dcc6859b-cc89-4f1e-aa05-a7d3f53453cd">
 
 
 ## Feedbackvragen
 
+* Feedback van Berry: begin alvast met het toevoegen van HTML code in VScode en werk tegelijktijd de Hi-Fi schermen uit, om de opmaak, lay-out en posities duidelijk te krijgen. Zo ga je in ieder geval alvast aan de slag met de code en kun je alvast alle elementen die uitgedacht zijn toevoegen. En de CSS en opmaak pas per scherm toevoegen, wanneer dit Hi-Fi uitgewerkt is.
+
+* Beginnen met het fetchen en laten zien van evenementen van deze maand, pas wanneer er op een andere optie gefilterd wordt dat fetchen - Danny
+
+* Moeten we de profielpagina uitwerken met edit en settings zodat de gebruiker zijn account kan aanpassen?
+
+* <style> en <script> gebruiken in EJS bestand component voor specifieke code afwijkend van algemene opmaak, advies Berry
+
+* Hoe krijg je de los gecodeerde onderdelen/components samen op een pagina?
 
 ## Hulpvragen
 
-* Moeten we de profielpagina uitwerken met edit en settings zodat de gebruiker zijn account kan aanpassen?
+* **IPA en fetchen aanpassingen:** Welke data gaan we voor welke functies gebruiken en wat is wel en niet mogelijk?
+
+## Opbrengst van de feedback
+
+* Tegelijkertijd views met Hi-Fi schermen gaan maken
+
+* <style> en <script> gebruiken voor specifieke code
+
+* De optie/het scherm om de gebruiker de optie te geven zijn/haar profiel aan te passen, hoeft niet uitgedacht of gemaakt te worden
+
+* Views included binnen pagina's en views laten zien door Berry
+
+* **IPA en fetchen aanpassingen:** Na het bekijken van de API hebben we gezien dat we geen gebruik kunnen maken van reviews of scores, omdat deze niet in de Eventbright API voorkomen. We gaan deze dus niet meer laten zien en er ook niet op kunnen filteren. Uiteindelijk filters aangepast op attributes uit API.
+
+# 🍋 WEEK 6
+
+## Verslag
+
+Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
+
+### A. Oriënteren en begrijpen
+
+* Deze week hebben we als front-enders wat extra uitleg gekregen over het fetchen van data, waardoor dit weer wat duidelijker werd
+
+**Mijn korte aantekeningen hierbij:**
+
+**Fetchen**
+Async function met naam
+Let url = ‘https’ **URL met API key** met parameters
+
+In stappen
+1. Js bestand met fetchen van info
+2. Data in route opnemen
+3. Data ophalen in view
+
+### B. Verbeelden en conceptualiseren
+
+### C. Prototypen en uitwerken
+* Verder zijn we de week begonnen door de rest van de website onderdelen/components onder te verdelen onder de front-enders met projects in GitHub en in Figma:
+
+#### Verdere taak verdeling
+
+#### Home page
+Navigatie menu - Sara 
+Banner - Sara
+Cards - Tessa
+Sponsor banner - Abby
+Instagram implementeren - Tessa
+Footer - Abby 
+
+#### Events & workshops page
+Titel - Sara
+Categories - Tessa
+Zoekbalk & filters - Sara
+Cards grid - Tessa
+
+#### Events & workshops detail page
+Titel - Abby
+Event details - Sara
+Impression - Tessa
+Programma - Sara
+
+#### Registration & log-in page
+Registratie formulier - Tessa
+
+#### Registration questions
+Questions 1 to 6 - Tessa
+
+#### Recommended events & workshops
+
+#### Account pagina
+- Abby
+
+#### Back-end
+Hele registratie back-end - Jeffrey 
+Filteren & sorteren - Tessa, Abby, Sara 
+
+#### D. Evalueren
+
+## Feedbackvragen
+
+## Hulpvragen
 
 ## Opbrengst van de feedback
 
 
+# 👀 WEEK 7
+
+### A. Oriënteren en begrijpen
+
+### B. Verbeelden en conceptualiseren
+
+### C. Prototypen en uitwerken
+
+### D. Evalueren
+
+## Feedbackvragen
+
+## Hulpvragen
+
+## Opbrengst van de feedback
