@@ -841,8 +841,17 @@ Wij hebben meerdere keren samen afgesproken om aan de code te werken of om feedb
 
 ## **DETAIL BESCHRIJVING**
 
+Bij het onderdeel detail beschrijving gaat het om een informatie van een event. Zo wou ik een opzet maken die heel simpel is maar waar wel makkelijk API data ingezet kan worden. Ik heb op de website van stedelijk museum gekeken en die hebben een eenvoudig opzetje gebruikt om alle informatie te laten zien. Ik heb in de inspector gekeken hoe ze dit hebben aangepakt. Ze hebben gebruik gemaakt van een data tabel.
 
+<img width="898" alt="Screenshot 2024-06-14 at 01 56 51" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/328da57c-dd85-40f5-a8ba-fa207ab3b219">
 
+# C. Prototypen en uitwerken
+
+Ik ben begonnen met een opzetje maken en heb daar dummy data ingezet om een idee te geven. Ik heb styling toegepast zodat ze naast elkaar gepositioneerd zijn en ik heb het tabel responsive gemaakt.
+
+<img width="821" alt="Screenshot 2024-06-09 at 22 50 44" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/e39d79e5-7169-4c51-b56a-96198e3e5fa6">
+
+Dit heb ik zo ook toegepast bij het program onderdeel.
 
 
 
