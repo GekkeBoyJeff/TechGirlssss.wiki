@@ -1,4 +1,4 @@
-# Inleiding:
+# Inleiding
 
 # WEEK 4
 
@@ -15,7 +15,8 @@ Tijdens de conceptfase hebben we aan de hand van een mindmap veel ideeën gegene
 ### Ons concept
 In het kort: gebruikers laten matchen met passende workshops & evenementen aan de hand van persoonlijke kunst voorkeuren.
 
-We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens het inlogproces van de gebruiker. Het is belangrijk dat we een goed profiel van de gebruiker opstellen, zodat we gepersonaliseerde workshops en evenementen kunnen aanbevelen. Daarnaast hebben we nagedacht over de manier waarop we deze data gaan verzamelen.
+We hebben onderzocht welke vragen handig zijn om te stellen tijdens het inlogproces van de gebruiker. Ons doel is om de gebruiker door een stappenproces met een aantal vragen te leiden, zodat we op basis van hun keuzes gepersonaliseerde workshops en evenementen kunnen aanbevelen. Daarnaast hebben we nagedacht over de methoden voor het verzamelen van deze data.
+
 ### Vragen:
 
 **Persoonlijke vragen**
@@ -42,7 +43,6 @@ We hebben onderzoek gedaan naar welke vragen handig zijn om te stellen tijdens h
 * Welke emotie wil je graag voelen of uitdrukken door kunst? (Vreugde, nostalgie, rust, opwinding)
 
 Abby en ik hebben ons vervolgens gericht op de doelgroep. We hebben onderzocht wat hun interesses en voorkeuren zijn, waardoor we een beter beeld kregen van hun behoeften. Daarnaast hebben we de requirement list bekeken en deze wensen toegepast in onze me-fi wireframes.
-
 
 ## C. Prototypen en uitwerken
 
@@ -82,6 +82,7 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 In week 5 hebben Abby, Tessa en ik samengewerkt om ons concept verder uit te werken. We hebben op school afgesproken om de me-fi schermen te ontwerpen en de functionaliteiten te bespreken. Vervolgens hebben we alle me-fi schermen online verder uitgewerkt en gezamenlijk besproken. 
 
 Ik zelf heb notities gemaakt over welke schermen wij willen uitwerken en wat voor informatie je krijgt te zien als gebruiker.
+
 <img width="646" alt="Screenshot 2024-05-23 at 13 43 08" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/c6f984fb-6432-4717-96d7-d106acb11a19">
 
 Daarnaast hebben we overwogen welke informatie de gebruiker te zien krijgt wanneer deze voor het eerst onze website bezoekt, en hoe we de gebruiker door onze website kunnen leiden. Om onze me-fi volledig te maken, hebben we inspiratie opgedaan op Pinterest en andere websites.
@@ -132,7 +133,8 @@ Eventbrite attributes
 
 * Google maps functie bij location
 
-* Like en deel button toevoegen
+* Like en deel button toevoegen - 
+Zodat de gebruiker evenementen en workshops kan opslaan en terug kan vinden op zijn/haar persoonlijke profiel.
 
 * Which artistic themes spark joy for you? Weglaten
 
@@ -163,7 +165,7 @@ Nadat de gebruiker zijn voorkeuren heeft opgegeven tijdens het registratieproces
 
 # WEEK 6
 
-Tijdens deze ben ik bezig geweest met de hi-fi homepage scherm en ben ik begonnen met het schrijven van code. 
+Tijdens deze week ben ik bezig geweest met de hi-fi homepage scherm en ben ik begonnen met het schrijven van mijn eerste stuk code. 
 
 # A. Oriënteren en begrijpen
 
@@ -188,16 +190,16 @@ Als eerste hebben wij een taakverdeling gemaakt met wie wat doet voor de website
 
 ## HOMEPAGE BANNER
 
-Ik ben als eerst begonnen met het maken van de homepage banner. Dit is het eerste onderdeel wat je krijgt te zien als je als gebruiker op onze website terecht komt. Ik heb eerst gekeken naar de hi-fi homepage in Figma om een beter beeld te krijgen over hoe het eruit komt te zien. Het is een titel met twee images, een call to action button en wat extra informatie. Mijn plan was om dit onderdeel in een grid te zetten, omdat je dan elk onderdeel op de juiste plek kan postioneren en het werkt vaak reponsive. 
+Ik ben begonnen met het maken van de homepage banner, het eerste element dat gebruikers zien wanneer ze onze website bezoeken. Eerst heb ik de hi-fi homepage in Figma geraadpleegd om een duidelijk beeld te krijgen van het gewenste ontwerp. De banner bestaat uit een titel, twee afbeeldingen, een call-to-action-knop en extra informatie. Mijn plan was om deze elementen in een grid te plaatsen, zodat elk onderdeel op de juiste plek wordt gepositioneerd en responsief blijft.
 
 >Hi-fi Figma banner 
 <img width="785" alt="Screenshot 2024-06-06 at 19 30 56" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5331d6ae-eedb-4ef7-9ef6-6d0948a174dc">
 
-Ik heb een eigen branch homepageBanner aangemaakt. Hierin heb ik een eigen ejs bestand aangemaakt en ben ik begonnen met het schrijven van de code. Het eerste stuk schrijven van mijn code ging erg soepel. Ook had ik al wat ervaring met het gebruiken van grid, hierdoor verliep het proces sneller.
+Ik heb een aparte branch genaamd homepageBanner aangemaakt en hierin een eigen ejs-bestand gemaakt om de code te schrijven. Het eerste deel van het coderen verliep soepel dankzij mijn ervaring met het gebruik van grids, waardoor het proces sneller ging
 
 <img width="695" alt="Screenshot 2024-06-06 at 19 35 41" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/93f4a142-a312-44cc-bdaf-bf631a1cd935">
 
-Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback van Abby om de titel (h1) en p nog langer door te laten lopen over de images, zoals je kan zien bij de hi-fi. Bij mij stond het nog in 1 vak, namelijk column 1. Ook liep de tekst niet helemaal lekker. 
+Na het presenteren van mijn code en wat ik had gemaakt, kreeg ik feedback van Abby. Ze suggereerde dat de titel (h1) en paragraaf (p) meer over de afbeeldingen zouden moeten doorlopen, zoals te zien is in de hi-fi. In mijn versie stonden deze elementen nog in één vak, namelijk kolom 1, en de tekst liep niet helemaal soepel.
 
 <img width="1400" alt="Screenshot 2024-06-06 at 19 43 06" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/eb88dfc2-fdbc-46fb-9e87-0cbadc9f82a0">
 
@@ -225,7 +227,7 @@ Na het laten zien van mijn code en wat ik heb gemaakt, kreeg ik nog als feedback
   }
 ```
 
-Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lopen, maar dit werkte niet. Ik heb geëxperimenteerd met de kolommen en rijen, maar niets hielp. Daarom heb ik hulp gevraagd aan ChatGPT. ChatGPT stelde voor om twee kolommen van 0.5fr te gebruiken en een rij van 0.2fr en één automatisch. Daarnaast heb ik dit toegepast op de h1- en p-elementen (grid-columns: 1 / 3;), zodat beide elementen zich over beide kolommen uitstrekken. Het probleem was wel dat ik dan vaker margin moest gebruiken om de items beter te postioneren. Ik heb er toch voor gekozen om eerst verder te gaan met de navigatie menu. 
+Ik probeerde de grid-column-end in te stellen op 2 om de tekst door te laten lopen, maar dit werkte niet. Na experimenteren met de kolommen en rijen, vroeg ik hulp aan ChatGPT. Hij stelde voor om twee kolommen van 0.5fr en een rij van 0.2fr plus één automatische rij te gebruiken. Bovendien raadde hij aan de h1- en p-elementen (grid-columns: 1 / 3;) over beide kolommen te laten uitstrekken. Dit vereiste echter meer gebruik van marges om de items correct te positioneren. Dit probleem had ik snel opgelost, maar de tekst liep niet soepel bij het schalen van de browser. Uiteindelijk besloot ik eerst verder te gaan met het navigatiemenu.
 
 
 /*///////////////*/
