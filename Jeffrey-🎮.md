@@ -954,7 +954,42 @@ export default [
 - [eslint](https://medium.com/geekculture/eslint-with-node-js-in-simple-words-cee0a0cf9167)
 
 
-# Week 3
+# 
+
+Op de competentie “vertaal het belang van eindgebruikers naar ideeën en concepten” heb ik de volgende dingen gedaan:
+1. Ideeën opgebracht bij mijn teamleden
+    1. Geolocation API voor als gebruiker onderweg is naar een evenement
+    2. Google maps api voor het genereren van een route voor de gebruiker als zij onderweg zijn
+    3. Openweather api voor het genereren van een weather forecast
+2. Het registreren en inloggen gemaakt en geoptimaliseerd.
+    1. De gebruiker moet kunnen registreren en duidelijke errors krijgen.
+    2. De input moet worden gevalideerd zodat dat niet fout kan gaan.
+3. Het opzetten van de user Requirement List heb ik samen met Tessa gedaan. Hiermee hebben we duidelijk in kaart gebracht wat de gebruiker moet kunnen op de website. Dit hebben we onderverdeeld in de volgende delen:
+    1. The user
+    2. Design
+    3. Context
+    4. Technical aspect
+4. Hieruit heb ik samen met Tessa een Moscow opgesteld en zelf vormgegeven voor een duidelijke lijst van verrijzen.
+    1. Samen met het team ben ik begonnen met het maken van de sitemap, hierbij heb ik mijn ideeën gedeeld over hoe die in elkaar had kunnen zitten. 
+
+Dit zijn 3 API’s die de front-enders zou kunnen kunnen toepassen op de client-side.
+
+Hierbij heb ik ze de volgende bronnen laten zien:
+1. https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
+2. https://developers.google.com/maps/documentation
+3. https://openweathermap.org/api
+
+Ookal was dit kort en vluchtig heb ik ze laten zien dat verschillende fetches mogelijk waren die zij ook op de front-end kunnen uitvoeren.
+
+3. De concepten:
+    1. Geolocation API: Zodra een gebruiker heeft aangegeven dat hij/zij naar een evenement toe wilt mag je ervanuit gaan dat de gebruiker ook heen gaat. Dus als de datum van het evenement hetzelfde is als de datum van de dag kan je een andere pagina laden met daarop data als: 
+        1. De route / knop naar google maps 
+        2. De start-tijd van het evenement
+        3. Informatie over het evenement
+        4. Veel plezier wensen
+        5. De weersvoorspelling
+    2. Over het algemeen kan op de detailpagina de openweather API worden aangeroepen om het weer van die dag te laten zien als de datum binnen een x aantal dagen is.
+    3. Ze kunnen de route genereren via de google maps API, dan heb ik begrepen dat dat best lastig kan zijn dus heb ik ze verteld dat je dit ook kan doen door middel van het dynamisch aanvullen van een google maps URL. 
 
 ## setup account
 
