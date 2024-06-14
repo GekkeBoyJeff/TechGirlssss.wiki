@@ -12,6 +12,9 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 * Ik heb mij thuis en buiten de lessen om weer meer verdiept in JavaScript, door de JavaScript cursus te volgen op YouTube, om dit weer op te halen. En ook ben ik over de eerdere lesstof en opdrachten gegaan
 
+![IMG_7645](https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/088b6b58-3e21-4cbe-9713-dd7cd5ecb226)
+![IMG_7646](https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/7107501d-8f15-4892-abaf-d41ad060b845)
+
 ### B. Verbeelden en conceptualiseren
 
 * Mijn het team hebben we onze eerste ideeën verder uitgewerkt tot een echt concept. We zijn hierbij verder gegaan op een van onze eerste ideeën om een matching website te maken omtrent kunst, omdat het een breed onderwerp is en daardoor voor iedereen iets leuks uit te halen valt en ook veel mogelijkheden biedt
