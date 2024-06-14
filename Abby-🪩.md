@@ -10,22 +10,40 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 ### A. Oriënteren en begrijpen
 
-* Ik heb mij thuis en buiten de lessen om weer meer verdiept in JavaScript om dit weer op te halen en ook ben ik over de eerdere lesstof en opdrachten gegaan.
+* Ik heb mij thuis en buiten de lessen om weer meer verdiept in JavaScript, door de JavaScript cursus te volgen op YouTube, om dit weer op te halen. En ook ben ik over de eerdere lesstof en opdrachten gegaan
 
 ### B. Verbeelden en conceptualiseren
 
-* Mijn het team hebben we onze eerste ideeën verder uitgewerkt tot een echt concept. We zijn hierbij verder gegaan op ons eerste idee om een matching website te maken omtrent kunst, omdat het een breed onderwerp is en daardoor voor iedereen iets leuks uit te halen valt en ook veel mogelijkheden biedt. 
+* Mijn het team hebben we onze eerste ideeën verder uitgewerkt tot een echt concept. We zijn hierbij verder gegaan op een van onze eerste ideeën om een matching website te maken omtrent kunst, omdat het een breed onderwerp is en daardoor voor iedereen iets leuks uit te halen valt en ook veel mogelijkheden biedt
 
-* Door gebruik te maken van een mindmap/bloom association als brainstorm methode hebben we ons match component uitgedacht tot het matchen van mensen aan evenementen/workshops. We kozen voor deze methode omdat we hierdoor snel op allerlei dingen en ideeën kwamen om mee ,of op te matchen. Ook dingen die niet zo zeer bij kunst horen. Hierbij konden we ook makkelijk op elkaars ideeën doorwerken, waardoor er nog meer ideeën kwamen. Uiteindelijk hebben we voor evenementen/workshops gekozen, omdat dit goed past bij ons eerste idee en we hierop verder kunnen met leuke functionaliteiten en vormgeving.
+* Door gebruik te maken van een mindmap/bloom association als brainstorm methode hebben we ons match component uitgedacht tot het matchen van mensen aan evenementen/workshops. We kozen voor deze methode omdat we hierdoor snel op allerlei dingen en ideeën kwamen om mee, of op te matchen. Ook dingen die niet zo zeer bij kunst horen. Hierbij konden we ook makkelijk op elkaars ideeën doorwerken, waardoor er nog meer ideeën kwamen. Uiteindelijk hebben we voor evenementen/workshops gekozen, omdat dit goed past bij ons eerste idee en we hierop verder kunnen met leuke functionaliteiten en vormgeving.
 
-* Verder heb ik al wat eerste vormgeving inspiratie verzameld op Pinterest om zo een indruk te krijgen van andere websites met een vergelijkbaar doel en hoe hun ontwerp eruit ziet
-<img width="800" alt="Screenshot 2024-05-17 at 00 44 22" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/465bc85c-3dec-4bec-9143-6fe485cdd153">
+* Dit hebben we samen gebracht met ons eerdere idee tot het volgende concept: mensen worden gematcht met een evenement/workshop aanbevolen op basis van hun art voorkeuren. Hen wordt eerst persoonlijke- en kunst gerelateerde vragen gesteld met een interactieve quiz. Hierna krijgt de gebruiker een reeks evenementen aangeboden die bij hem/haar passen.
+
+* Nadat het concept duidelijk was heb ik samen met Sara onze doelgroep gekozen en deze onderzocht, via online onderzoek: 
+
+Onze doelgroep zijn jong volwassenen (18-30) die creatief zijn en interesse hebben in verschillende soorten kunst design en technologie en inspiratie willen opdoen. Naast dit zijn ze graag actief bezig en ondernemen ze graag sociale activiteiten. Onze doelgroep wil graag nieuwe ervaring opdoen, nieuwe mensen ontmoeten die gelijk stemt zijn, workshops doen die aansluiten bij hun voorkeuren en een goed beeld hebben van de mogelijkheden en leuke ideeën hebben.
+
+Hun uitdaging hierbij is, dat ze uit hun comfortzone willen stappen en hierbij een duwtje in de rug kunnen gebruiken.
+
+Wij hebben onderzoek gedaan naar verschillende online community platforms met creatieve uitgangspunten. Zo heb je:
+
+<img width="800" alt="Screenshot 2024-06-14 at 11 45 53" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/637ea2ee-3074-4f9f-b4d9-e061bdce5a9c">
+<img width="800" alt="Screenshot 2024-06-14 at 11 46 10" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/0c846fd1-483b-47d5-ac80-273a261af2c9">
+
+[Ilovecreatives](https://ilovecreatives.com/) Een website die creatieve workshops aanbied en gebruikers kunnen hun profiel aanmaken en de resultaten van de workshops met elkaar delen.
+
+<img width="800" alt="Screenshot 2024-06-14 at 11 47 02" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/203e726a-321d-4373-aeca-f66ca2438060">
+
+[Behance](https://www.behance.net/)
+
+<img width=8004" alt="Screenshot 2024-06-14 at 11 49 19" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/2d0a00cd-e138-4d85-bf18-d6087be06032">
+
+[DeviantArt](https://www.deviantart.com/) Een online community platform voor artists om hun werk met elkaar te delen en te contact met elkaar hebben over verschillende art topics.
 
 * Ook hebben we overlegt over hoe we de data gaan aanpakken(dummydata en data van Pinterest API fetchen), dat we grenzen moeten bedenken en geven aan kunst, welke vragen we moeten stellen en welke functionaliteiten we willen toevoegen
 
 Een goede evenementen en workshop API vinden was vrij lastig, waardoor we bedacht hebben data van een API te fetchen en te gebruiken in het matching proces, waarbij de gebruiker zijn/haar voorkeuren aangeeft mbt kunst en sfeer. We willen hierbij de gebruiker de mogelijkheid geven zijn/haar Pinterest borden en pins toevoegen om zo een beter beeld van de gebruiker en zijn/haar voorkeuren te krijgen en beter te kunnen matchen aan een event. Specifiek willen we deze link leggen door keywords. Data voor evenementen schieten we zelf in mbv dummydata die we zelf verzamelen. Twee mensen maken bijvoorbeeld een lijst voor de database met de evenementen(zelf bedacht of van het internet gehaald) en de benodigde informatie en data hiervan voor de functionaliteiten, zoals filters.
-
-Dat we het kunstonderdeel en 'wat is kunst' klein moeten houden willen we doen door voor onszelf een aantal kunststromingen en onderwerpen uit te zoeken en het hierbij te houden.
 
 * Bij het bedenken van mogelijke vragen (en functionaliteiten) die we de gebruiker willen en moeten stellen hebben we vooral eerst geprobeerd na te denken over wat van belang is voor de gebruiker, hoofdzakelijk het vinden van een leuk evenement wat bij de gebruiker past. Door te kijken naar kenmerken van evenementen, zoals of ze groot/klein zijn(hoeveelheid mensen), de locatie en het tijdstrip(in ochtend of avond) weten we wat we van de gebruiker te weten moeten komen. Is hij/zij een avondmens of ochtendmens en een introvert of extravert? Mogelijke vragen die we hebben opgesteld:
 
@@ -49,11 +67,10 @@ Wat is je favoriete muziekgenre?
 
 #### Visuele keuzevraag
 
-Welk kunstwerk spreekt je het meeste aan? (Worden afbeeldingen getoond van verschillende kunststijlen/werken 3D, game-art, 			beeldende kunst, fashion, fotografie)
+Welk kunstwerk spreekt je het meeste aan? (Worden afbeeldingen getoond van verschillende kunststijlen/werken 3D, game-art, beeldende kunst, fashion, fotografie)
 
 This or that
 Voor welk werk/welke versie/welke stijl heb je een voorkeur?
-
 
 #### Sfeer en emotie vragen
 Welke emotie wil je graag voelen of uitdrukken door kunst? (Vreugde, nostalgie, rust, opwinding)
@@ -66,10 +83,16 @@ Chatten
 Eigen evenementen organiseren
 
 ### C. Prototypen en uitwerken
-* In Figma hebben we een project aangemaakt en de eerste pages voor moodboards die we willen maken en wireframes. Door ieder een loodboard te maken voor de vormgeving en functionaliteiten voor de website kunnen we eerst individueel inspiratie opdoen en dit later met elkaar delen, vergelijken en tot één stijl en vormgeving komen waar iedereen blij van wordt.
+
+* Verder heb ik al wat eerste vormgeving inspiratie verzameld op Pinterest om zo een indruk te krijgen van andere websites met een vergelijkbaar doel en hoe hun ontwerp eruit ziet
+<img width="800" alt="Screenshot 2024-05-17 at 00 44 22" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/465bc85c-3dec-4bec-9143-6fe485cdd153">
+
+* In Figma hebben we een project aangemaakt en de eerste pages voor moodboards die we willen maken en wireframes. Door ieder een moodboard te maken voor de vormgeving en functionaliteiten voor de website kunnen we eerst individueel inspiratie opdoen en dit later met elkaar delen, vergelijken en tot één stijl en vormgeving komen waar iedereen blij van wordt
+
+**Mijn moodboard:**
+![Abby](https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/ceb75d59-060b-4a55-a233-ed61b954e77c)
 
 ### D. Evalueren
-
 
 ## Feedbackvragen
 * Matching proces (visueel) uitdenken.
@@ -83,8 +106,11 @@ Eigen evenementen organiseren
 ## Hulpvragen
 
 ## Opbrengst van de feedback
-Bevestiging dat het idee en onderwerp heel groot, klein houden en goed onderscheiden wat must have is en wat extra is(wat we graag willen uitwerken als er tijd voor is).
-Engels en Nederlands ondersteunen met alleen een module en knop is niet complex genoeg, kan wel via browser instellingen.
+* Bevestiging dat het idee en onderwerp heel groot, klein houden en goed onderscheiden wat must have is en wat extra is(wat we graag willen uitwerken als er tijd voor is)
+
+* Dat we het kunstonderdeel en 'wat is kunst' klein moeten houden, door voor onszelf een aantal kunststromingen en onderwerpen uit te zoeken en het hierbij te houden
+
+* Engels en Nederlands ondersteunen met alleen een module en knop is niet complex genoeg, kan wel via browser instellingen
 
 # Week 5
 
