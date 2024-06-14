@@ -1338,13 +1338,26 @@ We waren hier erg blij mee, omdat dit onze eerste keer was dat we zoiets deden e
 
 ***
 
-# E. Samen ontwerpen & # D. Evalueren
+# E. Samen ontwerpen &  
+# D. Evalueren
 
 ## **LAATSTE FINISHING TOUCHES**
 
+Als laatste ronde hebben we onze website nog eens grondig doorgenomen en besproken wie welke problemen en verbeteringen zou oppakken. Abby heeft deze taken gedocumenteerd in het project op GitHub. We kwamen tot de conclusie dat sommige onderdelen mogelijk niet goed zouden kunnen werken, omdat we bijna geen tijd meer hadden en Jeffrey ons had uitgelegd dat het lastig zou zijn om specifieke evenementen uit de API op te roepen. Hierdoor konden we de functionaliteit voor het filteren en sorteren niet verder uitwerken, en werd het ook moeilijk om meerdere evenementen toe te voegen aan onze evenementen- en workshops-pagina. Jeffrey heeft nog wel tijd genomen om te onderzoeken of er een alternatieve oplossing mogelijk was, maar helaas bleek dit niet haalbaar te zijn.
 
+<img width="893" alt="Screenshot 2024-06-13 at 21 40 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/0d92ab43-0910-4f89-94ca-7e9169f29476">
 
+Ik kreeg de taak om de tekst op de home banner beter te laten schalen, omdat de H1-tekst over de P-tekst heen liep wanneer de browser werd geschaald. Daarnaast moest ik een bug oplossen in de navigatie (het onverwacht openen van het mobiele navigatiemenu bij het schalen van de browser) en moest ik een inlogknop en een profielafbeelding in de navigatie implementeren.
 
+Samen hebben we ook de CSS en de pagina's opgeruimd en hebben we extra variabelen toegevoegd in de root van het stylesheet, die we hebben toegepast op verschillende elementen.
+
+# C. Prototypen en uitwerken
+
+Vervolgens heb ik de banner op de homepage aangepast en heb ik de grid-styling aangepast. Ik heb meerdere rijen toegevoegd en gespeeld met de hoogte van de container om te voorkomen dat de rijen buiten de container zouden uitsteken. Ik heb geprobeerd om de items beter te positioneren door marges toe te passen. Ook heb ik verschillende media queries gebruikt om te voorkomen dat de tekst zou overlappen op kleinere schermen. Het enige wat ik jammer vond, is dat er nu meer ruimte zat tussen de H1 en de P op mobiele formaten. Ik heb ervoor gekozen om dit zo te laten en ben verder gegaan met het volgende onderdeel.
+
+>Ik merkte op dat de ruimte tussen de elementen er goed uitzag op mijn eigen scherm, maar op de laptops van Abby en Tessa was dit anders vanwege hun bredere beeldschermen.
+
+<img width="1440" alt="Screenshot 2024-06-14 at 10 50 05" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/35a5e955-b61e-4a27-87c9-2476bd3e2e78">
 
 
 
