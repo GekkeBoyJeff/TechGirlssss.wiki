@@ -1335,6 +1335,18 @@ Uiteindelijk konden we de resultaten ook zien verschijnen:
 Hier waren we erg blij mee, omdat dit de eerste keer was dat we zoiets deden en uiteindelijk begrepen we steeds meer hoe het werkte.
 
 
+***
+
+# E. Samen ontwerpen & # D. Evalueren
+
+## **LAATSTE FINISHING TOUCHES**
+
+
+
+
+
+
+
 
 
 
