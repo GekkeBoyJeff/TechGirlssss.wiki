@@ -1403,11 +1403,11 @@ We hebben ook gewerkt met een API die uitdagend was en niet altijd zoals gehoopt
 
 Als we meer tijd hadden gehad, wouden we graag de volgende functies werkend krijgen:
 
-Filteren en sorteren van evenementen
-Toevoegen van evenementen aan de "saved events"
-Werkend maken van de "My events" pagina en daar evenementen aanbieden die passen bij de voorkeuren van de gebruiker
-Mogelijkheid om eigen evenementen te creëren
-Gebruikers de mogelijkheid geven om tickets te kopen voor henzelf en anderen.
+* Filteren en sorteren van evenementen
+* Toevoegen van evenementen aan de "saved events"
+* Werkend maken van de "My events" pagina en daar evenementen aanbieden die passen bij de voorkeuren van de gebruiker
+* Mogelijkheid om eigen evenementen te creëren
+* Gebruikers de mogelijkheid geven om tickets te kopen voor henzelf en anderen.
 
 
 
