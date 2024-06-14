@@ -172,7 +172,7 @@ Voor het animeren van de ticker wilde ik drie horizontale banners laten bewegen,
 
 Ik heb daarna toch voor iedere ticker een eigen animatie gebruikt, zodat ze anders van elkaar bewegen, door de begin en eindpunten te veranderen.
 
-Bij het maken hiervan had ik eigenlijk geen problemen, alleen nam de <a> met hierin <h4> een hoogte over van een andere a met een hogere height uit de code. Dit heb ik opgelost met a:has(h4) { height: unset; }.(Tip van Jeffrey)
+Bij het maken hiervan had ik eigenlijk geen problemen, alleen nam de <a> met hierin <h4> een hoogte over van een andere a met een hogere height uit de code. Dit heb ik opgelost met `a:has(h4) { height: unset; }`.(Tip van Jeffrey)
 
 ### D. Evalueren
 
@@ -228,6 +228,7 @@ Bij het maken hiervan had ik eigenlijk geen problemen, alleen nam de <a> met hie
 * Achteraf gezien willen we toch een API gebruiken voor de informatie en data voor de evenementen in plaats van het kunnen toevoegen van de gebruiker zijn/haar Pinterest in het matching proces. Dit omdat het linken van deze Pinterest afbeeldingen aan onze events erg moeilijk blijkt te zijn. Na het bekijken van meerdere API opties, hebben we voor de Eventbright API gekozen, omdat deze duidelijke uitleg heeft en veel filter en categorie opties heeft doordat ze gebruik maken van attributes waaraan we keywords kunnen koppelen.
 
 ### GitHub projects
+
 Vanaf deze week hebben we intensief gebruik gemaakt van GitHub projects, waarbij we de taken van week 4 hebben kunnen afvinken en het Hi-Fi uitwerken van de schermen hebben toegevoegd.
 <img width="800" alt="Screenshot Git Projects begin" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/dcc6859b-cc89-4f1e-aa05-a7d3f53453cd">
 
@@ -284,34 +285,51 @@ In stappen
 ### B. Verbeelden en conceptualiseren
 
 ### C. Prototypen en uitwerken
+
 * Verder zijn we de week begonnen door de rest van de website onderdelen/components onder te verdelen onder de front-enders met projects in GitHub en in Figma:
 
 #### Verdere taak verdeling
 
 #### Home page
+
 Navigatie menu - Sara 
+
 Banner - Sara
+
 Cards - Tessa
+
 Sponsor banner - Abby
+
 Instagram implementeren - Tessa
+
 Footer - Abby 
 
 #### Events & workshops page
+
 Titel - Sara
+
 Categories - Tessa
+
 Zoekbalk & filters - Sara
+
 Cards grid - Tessa
 
 #### Events & workshops detail page
+
 Titel - Abby
+
 Event details - Sara
+
 Impression - Tessa
+
 Programma - Sara
 
 #### Registration & log-in page
+
 Registratie formulier - Tessa
 
 #### Registration questions
+
 Questions 1 to 6 - Tessa
 
 #### Recommended events & workshops
@@ -320,12 +338,57 @@ Questions 1 to 6 - Tessa
 - Abby
 
 #### Back-end
+
 Hele registratie back-end - Jeffrey 
+
 Filteren & sorteren - Tessa, Abby, Sara 
+
+### FOOTER PROCES
+
+<img width="800" alt="Screenshot Footer 1" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/a9144ceb-f33c-4d9f-a328-06cc8ff02937">
+<img width="800" alt="Screenshot Footer 2" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/03c7ecf6-e054-41bd-a7b5-ff91bc70d770">
+
+In week 6 ben ik begonnen aan de footer. Ik heb deze opgebouwd met twee articles om de e-mail subscription en de footer navigatie apart te kunnen stijlen. En deze beide gepositioneerde in hetzelfde grid. Voor de footer navigatie heb ik drie <ul> lists gebruikt en op hun container een flexbox gezet. Ik had hier eigenlijk geen problemen mee, alleen voor het opmaken van het input veld moest ik soms weer even de specifieke selectoren opzoeken om bepaalde --web-kit styling aan te passen. En bij de social media iconen wilde ik deze onder het kopje zonder deze weer in een container te moeten plaatsen. Dit heb ik opgelost door classes met .grow en .break toe te voegen waardoor het eerste item, het kopje, zo groot mogelijk werd, en de social media buttons naar de volgende rij sprongen.
+
+### SPONSOR BANNER/TICKER PROCES HALVERWEGE
+
+Nadat ik begonnen was aan mijn sponsor banner/ticker had Jeffrey mijn code veranderd. Iets waar ik niet erg blij mee was, waardoor mijn code hiervan kwijt was. Ik heb deze daarom later opnieuw moeten doen.
+
+* Voorafgaand aan het coderen wisten we nog niet wat we wel en niet vooraf moesten afspreken als het gaat om manier van coderen en afspraken. Inmiddels waren we tegen wat dingetjes aangelopen en hebben we de volgende afspraken gemaakt/dingen op een rijtje gezet:
+
+**Code guidelines**
+
+<div> en <span> mag gebruikt worden, maar niet te vaak of onnodig
+
+<section> moet een header hebben, dus zoveel mogelijk articles gebruiken
+
+Let op css indentatie, css tegen base line behalve in @media tag en netjes spatie tussen selector en haakjes en hoofdletters
+
+Tussen css code per onderdeel, voor ordening en leesbaarheid
+
+/* ///////////////////////////////// */
+/* 🌶️🌶️🌶️ RESPONSIVE DEVICE 🌶️🌶️🌶️ */
+/* ///////////////////////////////// */
+
+Branches en bestand namen schrijven in CamelCase
+
+Alleen gebruik van rem, em and %
+
+Zoveel mogelijk conflicten voorkomen, bijvoorbeeld door CSS code niet specifiek voor branch weghalen voordat er gemerged wordt naar development
 
 #### D. Evalueren
 
+### API verandering
+
+* Ook deze week liepen we weer tegen de API aan, waarbij Jeffrey ontdekte dat hij niet bruikbaar is doordat we niet specifiek door de data heen kunnen fileren. Hierdoor neigde we om de API van TripAdvisor te gebruiken.
+
 ## Feedbackvragen
+
+* Deze week hebben we niet zo zeer feedback gekregen, maar heb ik wel het volgende aan Jeffrey gegeven:
+
+Ik vind het eigenlijk niet chill dat je zomaar mijn werk hebt aangepast. Ik kan me ook niet herinneren dat ik je 'toestemming' heb gegeven om zomaar er doorheen te lopen en van alles aan te passen. Ik snap dat je eager bent, maar liever op en aanmerkingen bewaren voor de momenten waarop we laten zien wat we gedaan hebben aan elkaar en zeker niet naast je eigen taken nog dingen overnemen, is zonde van je tijd en niet helemaal wat we hadden afgesproken, aangezien wij vooral het front-end deel doen. Ik snap dat je het goed bedoeld, maar lekker met je eigen dingen bezig houden en dan komen we later bij op of aanmerkingen. Ik snap je perspectief en kan er daardoor oké mee om gaan, maar wees voorzichtig want het komt een beetje over alsof je meer aan het verbeteren bent op zo'n moment dan echt helpen, op anderen kan dat erger overkomen en vatten het miss niet goed op.
+
+* En feedback in het algemeen, dat we goed moeten opletten met mergen, omdat er vaker stukken code verdwenen doordat we zo veel CSS hebben dat de merge editor vaak de verkeerde dingen overschrijft. En het bijna niet meer te overzien is.
 
 ## Hulpvragen
 
@@ -334,11 +397,23 @@ Filteren & sorteren - Tessa, Abby, Sara
 
 # 👀 WEEK 7
 
+## Verslag
+
+Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
+
 ### A. Oriënteren en begrijpen
+
+* Over het weekend van week 6 naar week 7 had Tessa onderzoek gedaan naar de Eventbright API en toch een manier gevonden om het werkend te krijgen. Door eerst alle data naar onze eigen database te fetchen en daarna te filteren in onze eigen database. Dit had wat meer nadelen voor ons en de gebruiker als je voor de ideale situatie zou gaan, maar maakte wel dat we gewoon door konden gaan met ons concept. We zouden dan iedere dag de database kunnen laten 'refreshen' om de informatie van de events up to date te houden. Ook als nadeel zou de gebruiker zijn/haar toegepaste filters niet opgeslagen worden in de URL, omdat we niet direct uit de API fetchen.
+
+Jeffrey had een manier om de filters toch via de URL op te kunnen slaan en ging dit uitzoeken. En dit is onze definitieve API aanpak.
 
 ### B. Verbeelden en conceptualiseren
 
 ### C. Prototypen en uitwerken
+
+### PROFILE PAGE PROCES Begin
+
+Ik had de profiel pagina op me genomen en ging hiermee aan de slag, 
 
 ### D. Evalueren
 
