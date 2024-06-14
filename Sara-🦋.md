@@ -890,7 +890,7 @@ Verder heb ik ook meegekeken en Tessa geholpen om de vragenpagina's responsive t
 * Hulp nodig bij het filter proces (Hoe kan de gebruiker filters gebruiken en hoe kan de gebruiker ze weer weghalen?)
 
 ## Opbrengst feedback:
-*
+x
 
 
 ***
@@ -1394,6 +1394,21 @@ Om nog een extra functie werkend te krijgen voordat we het zouden inleveren, heb
 
 # D. Evalueren
 
+Als laatste onderdeel zijn we nog 1 keer door onze hele site gaan lopen en hebben we nog kleine correcties gemaakt. Naast dat bepaalde dingen niet helemaal zijn gegaan zoals ik had willen hopen ben ik wel trots op onze team met wat we hebben bereikt. We zijn hard gaan werken en hebben vaak elkaar geholpen als we er niet uit kwamen. Naast dat hebben we vaak feedback op elkaar geleverd en begrepen we ook waarom dit zo was. Ik had liever gehoopt dat we de belangrijkste functies nog beter hadden kunnen uitwerken om een mooier resultaat te krijgen, maar wij hebben wel veel tijd erin gestoken en zo heeft ieder teamlid zijn eigen aandeel geleverd. Naast dat hebben we ook met een API gewerkt die heel lastig was en eigenlijk niet zo werkte zoals we hadden gehoopt. Tot slot merk ik zelf dat ik ook meer vooruit ben gegaan en dat ik tijdens dit project nieuwe dingen heb geleerd. 
+
+Als we nog tijd over hadden, wou ik dat deze functies werkend krijgen: 
+
+* Filter en sorteren
+* Add events to saved events
+* My events page werkend krijgen en daar events op aan bieden die passend zijn bij de voorkeuren van de gebruiker
+* Create my own events
+* Gebruikers die tickets kunnen kopen voor hunzelf en voor anderen.
+
+
+
+
+
+
 
 
 
@@ -1408,14 +1423,9 @@ Welke feedbackvragen heb ik? Benoem concrete vragen over het werk wat je deze we
 
 # B. Verbeelden en conceptualiseren
 
-
 # C. Prototypen en uitwerken
 
-
-
-
 # D. Evalueren
-
 
 
 
