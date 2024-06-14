@@ -898,14 +898,445 @@ Verder heb ik ook meegekeken hoe Tessa deze vragen pages responsive kon maken.
 
 In deze week zijn wij als team hard gaan werken om ons website af te krijgen en de belangrijkste functies te laten werken. Wij vaak samen afgesproken om feedback te geven, om samen problemen op te lossen en onderdelen af te maken. 
 
+# A. Oriënteren en begrijpen
+
+## **FILTER PROCES**
+
+Ik wou mij graag verdiepen in het laten werken van de filters, maar er was nog vrij weinig tijd. Ik wou graag de filters laten werken zodat de gebruiker zoekresultaten kan sorteren. Ik heb wat hulp gekregen bij het opzetten van hoe je filters kan laten werken. Hij was zelf nog bezig met het ophalen van de data uit de API dus ik kon nog niks doen met echte data. Omdat de filters allemaal buttons waren en de filters geselecteerd moeten worden, moest ik daarbuiten een form maken waarin checkboxes zitten. Deze checkboxes moest ik dan classes en namen geven zodat ik ze uiteindelijk kan linken met de filter buttons. Jeffrey had het erg druk dus ik ben vervolgens hulp gaan vragen aan ChatGPT. ChatGPT gaf mij aan dat ik de buttons data attributen moest geven die dezelfde benaming hadden als de classes of ids van de checkboxes. Hierdoor kon ik ze makkelijk oproepen via de JS code. Ik moest er dus voor zorgen dat de filters te zien zijn in de URL en dat ze worden opgeslagen wanneer de gebruiker op een filter klikt. Maar dit moet je zien opslaan in de checkboxes. Ook wanneer de page refreshed moeten de filters nog steeds aan staan. 
+
+>Code: 
+```
+<!--Filters-->
+<div class="filters">
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Categories
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button>Theatre</button>
+        <button>Dance</button>
+        <button>Fine art</button>
+        <button>Painting</button>
+        <button>Craft</button>
+        <button>Design</button>
+      </div>
+    </div>
+  </div>
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Amount of people
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button data-checkbox="smallGroup">Small group (0-10)</button>
+        <button data-checkbox="middleGroup">Medium group (15-30)</button>
+        <button data-checkbox="bigGroup">Big group (50-100)</button>
+      </div>
+    </div>
+  </div>
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Location
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button data-checkbox="remote">Remote</button>
+        <button data-checkbox="online">Online</button>
+        <button data-checkbox="eventsNearby">Events nearby</button>
+      </div>
+    </div>
+  </div>
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Price
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button data-checkbox="freebieFinder">Freebie finder</button>
+        <button data-checkbox="youngSaver">Young saver</button>
+        <button data-checkbox="bigSpender">Big spender</button>
+      </div>
+    </div>
+  </div>
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Date
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button data-checkbox="upcomingEvents">Upcoming events</button>
+        <button data-checkbox="thisWeek">This week</button>
+        <button data-checkbox="thisWeekend">This weekend</button>
+        <button data-checkbox="calendar">Calendar</button>
+      </div>
+    </div>
+  </div>
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Time
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button data-checkbox="morning">Morning</button>
+        <button data-checkbox="afternoon">Afternoon</button>
+        <button data-checkbox="evening">Evening</button>
+        <button data-checkbox="night">Night</button>
+        <button data-checkbox="alldayEvents">All day events</button>
+      </div>
+    </div>
+  </div>
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Language
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button data-checkbox="dutch">Dutch</button>
+        <button data-checkbox="english">English</button>
+        <button data-checkbox="multilingualEvents">Multilingual Events</button>
+      </div>
+    </div>
+  </div>
+  <div class="filter-dropdown">
+    <div class="filter-menu">
+      <button class="filter-btn" aria-expanded="false">Sorting
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <div class="filter-dropdown-items hide-dropdown">
+        <button data-checkbox="popular">Popular</button>
+        <button data-checkbox="newEvents">New events</button>
+        <button data-checkbox="priceLowHigh">Price low - high</button>
+        <button data-checkbox="priceHighLow">Price high - low</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<form>
+  <input type="checkbox" name="AmountofPeople" class="smallGroup" value="smallGroup">
+  <input type="checkbox" name="AmountofPeople" class="middleGroup" value="middleGroup">
+  <input type="checkbox" name="AmountofPeople" class="bigGroup" value="bigGroup">
+
+  <input type="checkbox" name="Location" class="remote" value="remote">
+  <input type="checkbox" name="Location" class="online" value="online">
+  <input type="checkbox" name="Location" class="eventsNearby" value="eventsNearby">
+
+  <input type="checkbox" name="Price" class="freebieFinder" value="freebieFinder">
+  <input type="checkbox" name="Price" class="youngSaver" value="youngSaver">
+  <input type="checkbox" name="Price" class="bigSpender" value="bigSpender">
+
+  <input type="checkbox" name="Date" class="upcomingEvents" value="upcomingEvents">
+  <input type="checkbox" name="Date" class="thisWeek" value="thisWeek">
+  <input type="checkbox" name="Date" class="thisWeekend" value="thisWeekend">
+  <input type="checkbox" name="Date" class="calendar" value="calendar">
+
+  <input type="checkbox" name="Time" class="morning" value="morning">
+  <input type="checkbox" name="Time" class="afternoon" value="afternoon">
+  <input type="checkbox" name="Time" class="evening" value="evening">
+  <input type="checkbox" name="Time" class="night" value="night">
+  <input type="checkbox" name="Time" class="alldayEvents" value="alldayEvents">
+
+  <input type="checkbox" name="Language" class="dutch" value="dutch">
+  <input type="checkbox" name="Language" class="english" value="english">
+  <input type="checkbox" name="Language" class="multilingualEvents" value="multilingualEvents">
+
+  <input type="checkbox" name="Sorting" class="popular" value="popular">
+  <input type="checkbox" name="Sorting" class="newEvents" value="newEvents">
+  <input type="checkbox" name="Sorting" class="priceLowHigh" value="priceLowHigh">
+  <input type="checkbox" name="Sorting" class="priceHighLow" value="priceHighLow">
+  <button type="submit">submit</button>
+
+</form>
+
+```
+>JS code:
+
+```
+document.addEventListener('DOMContentLoaded', () => {
+    // Code hier wordt uitgevoerd wanneer de DOM volledig is geladen
+});
+
+function updateCheckboxesFromURL() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+
+    checkboxes.forEach(checkbox => {
+        const paramName = checkbox.getAttribute('name');
+        const paramValue = urlParams.get(paramName);
+
+        if (paramValue !== null) {
+            checkbox.checked = true;
+        } else {
+            checkbox.checked = false;
+        }
+    });
+}
+
+function updateURLFromCheckboxes() {
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    const urlParams = new URLSearchParams();
+
+    checkboxes.forEach(checkbox => {
+        if (checkbox.checked) {
+            const paramName = checkbox.getAttribute('name');
+            const paramValue = checkbox.value;
+            urlParams.set(paramName, paramValue);
+        }
+    });
+
+    window.history.replaceState({}, '', `${location.pathname}?${urlParams.toString()}`);
+}
+
+document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+    checkbox.addEventListener('change', updateURLFromCheckboxes);
+});
+
+updateCheckboxesFromURL();
 
 
+/* local storage*/
+
+// // Functie om checkbox status op te slaan in localStorage
+// function saveCheckboxStatus(className, status) {
+//     localStorage.setItem(`checkbox_${className}`, status);
+// }
+
+// // Functie om checkbox status te laden uit localStorage
+// function loadCheckboxStatus(className) {
+//     return localStorage.getItem(`checkbox_${className}`) === 'true';
+// }
+
+// /// functie om de URL parameters te lezen 
+// function getURLParams() {
+//     const params = new URLSearchParams(window.location.search);
+//     const data = {};
+//     params.forEach((value, key) => {
+//         if (!data[key]) {
+//             data[key] = []
+
+//         }
+//         data[key].push(value);
+//     });
+//     return data;
+// }
+
+//  Functie om de status van knoppen en checkboxes te initialiseren bij het laden van de pagina
+function initializeCheckboxes() {
+    document.querySelectorAll('.filter-dropdown button[data-checkbox]').forEach(button => {
+        const checkboxClass = button.getAttribute('data-checkbox');
+        const checkbox = document.querySelector(`input.${checkboxClass}`);
+
+        if (checkbox) {
+            const status = loadCheckboxStatus(checkboxClass);
+            checkbox.checked = status;
+            button.classList.toggle('active', status);
+        }
+    });
+}
+
+// Event listener voor filter knoppen
+document.querySelectorAll('.filter-dropdown button[data-checkbox]').forEach(button => {
+    button.addEventListener('click', () => {
+        const checkboxClass = button.getAttribute('data-checkbox');
+        const checkbox = document.querySelector(`input.${checkboxClass}`);
+
+        if (checkbox) {
+            checkbox.checked = !checkbox.checked;
+            button.classList.toggle('active', checkbox.checked);
+            saveCheckboxStatus(checkboxClass, checkbox.checked);
+        }
+    });
+});
+
+// Event listener voor dropdown knoppen
+document.querySelectorAll('.filter-btn').forEach(button => {
+    button.addEventListener('click', () => {
+        const expanded = button.getAttribute('aria-expanded') === 'true' || false;
+        document.querySelectorAll('.filter-btn').forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+        button.setAttribute('aria-expanded', !expanded);
+    });
+});
 
 
+// Initialiseer de checkboxes bij het laden van de pagina
+document.addEventListener('DOMContentLoaded', initializeCheckboxes);
+
+```
+# C. Prototypen en uitwerken
+
+Zoals je kan zien had ik de local storage code uitgezet, want Jeffrey gaf aan dat we dat niet willen hebben. Uiteindelijk werkte het en werden de filters die ik geselecteerd had toegepast aan de checkboxes. Er ontstond wel een probleem, namelijk dat de dropdown buttons niet meer gingen uitklappen, maar wanneer je de page af en toe refreshed dan wel soms. Ik heb er samen met Jeffrey naar gekeken en ook alleen en het had waarschijnlijk te maken met dat ik elke button aria expanded=false had gegeven. Ik zag ook deze geactiveerd worden wanneer ik de filters probeerde uit te klappen. Ik raakte hier geïrriteerd van en wist niet meer hoe ik dit moest oplossen. Ik heb dit losgelaten en ben verder gegaan met andere aanpassingen. 
 
 
+***
 
 # A. Oriënteren en begrijpen
+
+## **DATA LATEN ZIEN OP DETAIL PAGE**
+
+Ik en Tessa zijn samen bezig geweest om de data die Jeffrey heeft opgehaald en beschikbaar heeft gemaakt door het middel van fetchen toonbaar te maken op de detail event page. Ik had al eerder aangegeven dat ik een tabel had gemaakt met dummy data erin. De bedoeling was dat wij gingen zoeken naar data die passend waren bij de categorieën. Dit deden we door specificEvent te gebruiken in de console log zodat we konden zien welke data er allemaal was. Jeffrey had mij eerst geholpen met de prijzen en de locatie met de map, want dat bleek toch een lastiger onderdeel te zijn en daar was Jeffrey ook een tijdje mee bezig. 
+
+# C. Prototypen en uitwerken
+
+Ik en Tessa zijn toen elk categorie af gegaan en daar data voor zoeken en dat op de juiste manier in de data tabel te plaatsen. Ik deed dan date & time en Tessa zocht dan naar duration. Aan de hand van ChatGPT zijn we met JS code bepaalde data gaan aanpassen die niet duidelijk werden laten zien via de client side. 
+
+>Ons code samen: 
+
+```
+<% const start = new Date(specificEvent.start.local); %>
+<% const end = new Date(specificEvent.end.local); %>
+
+
+<%= console.log(specificEvent.locale) %>
+<div class="event-description-container">
+  <dl>
+    <dt>Name event</dt>
+    <dd> <%= specificEvent.name.text %> </dd>
+    <dt>Organizer</dt>
+    <dd>180 Global</dd>
+    <dt>Location</dt>
+    <dd class="location">
+      <span>
+        <% if (specificEvent.address) { %>
+        <%= specificEvent.address.address.address_1 %>
+        <% } else { %>
+        <%= 'online' %>
+        <% } %>
+      </span>
+
+      <button class="toggle-map">
+        <span>Show map</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.41693L10.5866 15.0037C10.9633 15.375 11.471 15.5831 12 15.5831C12.529 15.5831 13.0367 15.375 13.4134 15.0037L20 8.41693" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </dd>
+    <dd class="extra-dd">
+      <% if (specificEvent.address) { %>
+      <div class="map hideMap">
+        <iframe src="https://maps.google.com/maps?q=<%= specificEvent.address.latitude %>,<%= specificEvent.address.longitude %>&hl=nl&z=14&amp;output=embed" frameborder="0" width="100%" height="auto"></iframe>
+        <!-- Hier kun je je kaart implementeren, bijvoorbeeld een iframe van Google Maps -->
+        <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.6512337857345!2d4.895167315815028!3d52.37021607978647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609bc06d92c23%3A0xf4e12a152da6e5e!2sAmsterdam%2C%20Netherlands!5e0!3m2!1sen!2sus!4v1625668682684!5m2!1sen!2sus" width="520" height="320" style="border:0;" allowfullscreen="" loading="lazy"></iframe> -->
+      </div>
+      <% } %>
+    </dd>
+    <dt>Price</dt>
+    <dd>
+      <ul>
+        <% 
+      let allFree = true;
+      for (let value of Object.values(specificEvent.price)) {
+        if (value.cost && value.cost.display) {
+          allFree = false;
+          break;
+        }
+      } 
+      if (allFree) { %>
+        <li>
+          <p>Free</p>
+        </li>
+        <% } else { %>
+        <% for (let value of Object.values(specificEvent.price)) { %>
+        <li>
+          <% if (value.cost && value.cost.display) { %>
+          <p><%= value.cost.display %></p>
+          <% } else { %>
+          <p>Free</p>
+          <% } %>
+        </li>
+        <% }} %>
+      </ul>
+    </dd>
+
+    <dt>Date & time</dt>
+    <dd>
+      <% if (specificEvent.start.local && specificEvent.end.local) { %>
+      <%= formatDate(specificEvent.start.local) %> <%= formatTime(specificEvent.start.local) %> -
+      <%= formatTime(specificEvent.end.local) %>
+      <% } else { %>
+      no date & time
+      <% } %>
+    </dd>
+    <% function formatDate(dateTimeStr) { %>
+    <% if (dateTimeStr) { %>
+    <% const dateTime = new Date(dateTimeStr); %>
+    <% return dateTime.toLocaleDateString(); %>
+    <% } %>
+    <% } %>
+
+    <% function formatTime(dateTimeStr) { %>
+    <% if (dateTimeStr) { %>
+    <% const dateTime = new Date(dateTimeStr); %>
+    <% return dateTime.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); %>;
+    <% } %>
+    <% } %>
+    <dt>Duration</dt>
+    <dd id="event-duration">Timeless Tunes: No Duration</dd>
+    <dt>Amount of people</dt>
+    <dd><%= specificEvent.capacity || 'No limit' %></dd>
+    <dt>Main language</dt>
+    <dd><%= extractLanguageCode(specificEvent.locale) %> </dd>
+    <% function extractLanguageCode(locale) { %>
+    <% if (locale) { %>
+    <% return locale.split('_')[1]; %>
+    <% } else { %>
+    return 'no language specified';
+    <% } %>
+    <% } %>
+  </dl>
+</div>
+<script>
+  
+  document.querySelector('.toggle-map').addEventListener('click', function() {
+    const map = document.querySelector('.map');
+    if (map.classList.contains('hideMap')) {
+      map.classList.remove('hideMap');
+      map.classList.add('expanded');
+    } else {
+      map.classList.add('hideMap');
+      map.classList.remove('expanded');
+    }
+  });
+
+
+  const startTime = new Date('<%= specificEvent.start.local %>');
+  const endTime = new Date('<%= specificEvent.end.local %>');
+  const durationInMs = endTime - startTime;
+  const durationInMinutes = Math.floor(durationInMs / 60000);
+  const hours = Math.floor(durationInMinutes / 60);
+  const minutes = durationInMinutes % 60;
+  const durationText = `${hours} hour(s) and ${minutes} minute(s)`;
+
+  // Insert duration into the HTML
+  document.getElementById('event-duration').textContent = durationText;
+</script>
+```
+
+Uiteindelijk konden we de resultaten ook zien verschijnen: 
+
+<img width="742" alt="Screenshot 2024-06-13 at 15 47 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2255d8ea-304e-455f-9913-c22871ec6d4f">
+
+Hier waren we erg blij mee, omdat dit de eerste keer was dat we zoiets deden en uiteindelijk begrepen we steeds meer hoe het werkte.
+
+
+
+
 
 # B. Verbeelden en conceptualiseren
 
