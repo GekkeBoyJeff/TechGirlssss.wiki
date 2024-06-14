@@ -287,6 +287,7 @@ In stappen
 ### C. Prototypen en uitwerken
 
 * Verder zijn we de week begonnen door de rest van de website onderdelen/components onder te verdelen onder de front-enders met projects in GitHub en in Figma:
+<img width="800" alt="Screenshot GitHub projects later" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/d1cca0fd-392b-48ff-83ec-a4e0fada0bd0">
 
 #### Verdere taak verdeling
 
@@ -356,6 +357,7 @@ Nadat ik begonnen was aan mijn sponsor banner/ticker had Jeffrey mijn code veran
 
 * Voorafgaand aan het coderen wisten we nog niet wat we wel en niet vooraf moesten afspreken als het gaat om manier van coderen en afspraken. Inmiddels waren we tegen wat dingetjes aangelopen en hebben we de volgende afspraken gemaakt/dingen op een rijtje gezet:
 
+
 **Code guidelines**
 
 <div> en <span> mag gebruikt worden, maar niet te vaak of onnodig
@@ -367,7 +369,9 @@ Let op css indentatie, css tegen base line behalve in @media tag en netjes spati
 Tussen css code per onderdeel, voor ordening en leesbaarheid
 
 /* ///////////////////////////////// */
+
 /* 🌶️🌶️🌶️ RESPONSIVE DEVICE 🌶️🌶️🌶️ */
+
 /* ///////////////////////////////// */
 
 Branches en bestand namen schrijven in CamelCase
@@ -405,6 +409,7 @@ Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
 
 * Over het weekend van week 6 naar week 7 had Tessa onderzoek gedaan naar de Eventbright API en toch een manier gevonden om het werkend te krijgen. Door eerst alle data naar onze eigen database te fetchen en daarna te filteren in onze eigen database. Dit had wat meer nadelen voor ons en de gebruiker als je voor de ideale situatie zou gaan, maar maakte wel dat we gewoon door konden gaan met ons concept. We zouden dan iedere dag de database kunnen laten 'refreshen' om de informatie van de events up to date te houden. Ook als nadeel zou de gebruiker zijn/haar toegepaste filters niet opgeslagen worden in de URL, omdat we niet direct uit de API fetchen.
 
+
 Jeffrey had een manier om de filters toch via de URL op te kunnen slaan en ging dit uitzoeken. En dit is onze definitieve API aanpak.
 
 ### B. Verbeelden en conceptualiseren
@@ -413,7 +418,32 @@ Jeffrey had een manier om de filters toch via de URL op te kunnen slaan en ging 
 
 ### PROFILE PAGE PROCES Begin
 
-Ik had de profiel pagina op me genomen en ging hiermee aan de slag, 
+#### Verdwijnen en verschijnen met switch buttons en microinteractie JS
+Ik had de profiel pagina op me genomen en ging hiermee aan de slag. Het toevoegen van de banner, titel/naam en bio tekst ging soepel. Ik heb voor het positioneren hiervan grid gebruikt. Daarna had ik bedacht de functies 'wishlist' en 'upcoming events' op dezelfde pagina te laten zien bij het profiel, maar deze te laten verdwijnen en verschijnen met buttons/kopjes. Voor de buttons zelf heb ik een article als container gebruikt hierop flexbox gebruikt. De buttons zelf bestaan uit een <button>, <svg> en <p>. Ook wilde ik een micro interactie maken op deze 'switch' buttons, waarbij de tekst en de <svg> dikker worden en een lijn krijgen. 
+
+Mijn code om de 'wishlist' en 'upcoming events' te laten verdwijnen en verschijnen met microinteractie:
+<img width="800" alt="Screenshot Profile bio classes path maar geen for each" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/ada81b9a-6d3c-4025-90fb-9cfd6c5ea8a3">
+Het verdwijnen en verschijnen heb ik gedaan door een class .hidden toe te voegen en af laten halen op 'click' met JavaScript en paste hetzelfde toe voor de microinteractie met een class op de <svg>'s. Toen de microinteractie niet werkte besefte ik mij dat ik de class op de path van de <svg> moet zetten en in JavaScript wel ForEach moet gebruiken. Beetje voor de hand liggend, maar zag mijn fout niet meer door het lange kijken naar code. Chat GPT hielp me de JS fout toch te herkennen. 
+<img width="1840" alt="Screenshot Switchbuttons before path" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/85036a68-7db5-4c24-8cd8-dc80a3ebe172">
+
+
+Bron ChatGPT: https://chatgpt.com/share/f122abc6-d735-4f1e-af98-76150d42548e
+
+**De code met ForEach**
+<img width="800" alt="Screenshot Microinteraction fixed ForEach" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/3bb66cb5-c460-4681-8f04-618cbdd838fe">
+
+Nadat dit werkte heb ik nog de lijn onder de button toegevoegd, wederom met verdwijnen en verschijnen op dezelfde manier.
+
+Switch buttons niet werkend(voordat ik ForEach gebruikte)
+<img width="400" alt="Screenshot Switchbuttons before" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/26eed46a-34ab-4689-bcd1-de6110826517">
+
+Switch buttons werkend(met ForEach)
+<img width="400" alt="Screenshot Switchbuttons after" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/8d480165-458c-4d1f-b840-5d695228a59d">
+
+#### Lay-out van detailCards in 'upcoming events'
+
+Voor de 'upcoming events' weergave had ik een andere lay-out van de included detailCards bedacht. Hier mijn code hiervoor:
+
 
 ### D. Evalueren
 
