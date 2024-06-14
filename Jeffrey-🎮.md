@@ -475,3 +475,1425 @@ Waarom heb ik deze keuzes gemaakt.
 * we hebben gebruikersbelangen opgesteld, namelijk: afstand, aantal mensen etc (kijk naar afbeelding)
 ```
 
+# Voortgang week 2
+
+## password hashing
+
+Deze week ben ik bezig geweest met B-crypt. Ik heb een guide gevolgd om mijn data te encrypten. 
+
+*userController.js*
+```js
+import User from '../models/userModel.js'
+import bcrypt from 'bcrypt'
+
+export async function registerUser(req, res) {
+    console.log('start registerUser', req.body)
+    try {
+        const user = await User.findOne({ email: req.body.email });
+        if (user) {
+            console.log('User already exists')
+            return
+        } else {
+            const newUser = new User({
+                email: req.body.email,
+                username: req.body.username,
+                password: req.body.password
+            })
+            await newUser.save()
+            console.log('User saved', newUser)
+        }
+    }
+    catch (err) {
+        console.error(err);
+    }
+
+    res.redirect('/')
+}
+
+export async function encryptPassword(req, res) {
+    try {
+        const salt = await bcrypt.genSalt(10);
+        const hashedPassword = await bcrypt.hash(req.body.password, salt);
+        console.log('hashedPassword', hashedPassword);
+        return hashedPassword;
+    } catch (err) {
+        console.error(err);
+    }
+}
+```
+
+Dit heb ik echter direct omgegooid door het op te splitsen in 2 bestanden. Dit vooral omdat ik de code zo veel mogelijk wou scheiden.
+
+*userController.js*
+```js
+import User from '../models/userModel.js'
+import { encryptPassword } from '../utils/encryptPassword.js'
+
+export async function registerUser(req, res) {
+    try {
+        const user = await User.findOne({ email: req.body.email });
+        if (user) {
+            console.log('User already exists')
+            return
+        }
+        const hash = encryptPassword(req.body.password)
+        const newUser = new User({
+            email: req.body.email,
+            username: req.body.username,
+            password: hash,
+        })
+        await newUser.save()
+        console.log('User saved', newUser)
+    }
+    catch (err) {
+        console.error(err);
+    }
+    res.redirect('/')
+}
+```
+
+*utils/encryptPassword.js*
+```js
+import bcrypt from 'bcrypt'
+
+export function encryptPassword(password) {
+    const saltRounds = 10;
+
+    if (!password) {
+        console.log('No password provided')
+        return
+    }
+
+    const hash = bcrypt.hashSync(password, saltRounds);
+    console.log('hash', hash)
+    return hash;
+}
+```
+
+## login functionaliteit
+Tijdens de les werd er uitgelegd hoe je kon inloggen, hier heb ik aandachtig opgelet en heb de logica erachter gebruikt om zelf zoiets te bouwen.
+
+*userController.js*
+
+```js
+export async function loginUser(req, res) {
+    try {
+        const user = await User.findOne({ email: req.body.email });
+        if (!user) {
+            console.log('User not found')
+            return
+        }
+        const isMatch = decryptPassword(req.body.password, user.password )
+        if (!isMatch) {
+            console.log('Incorrect password')
+            return
+        }
+
+        console.log('User logged in', user)
+    }
+    catch (err) {
+        console.error(err);
+    }
+    res.redirect('/')
+}
+```
+
+Zoals je hier ziet kijk ik eerst of er iemand met het email bestaat, zoniet, dan return ik de functie alvast omdat de functie niet verder hoeft te gaan.
+
+Om te kijken of het wachtwoord klopt heb ik een nieuwe functie geschreven voor in mijn utils folder.
+
+*decryptPassword.js*
+
+```js
+import bcrypt from 'bcrypt'
+
+export function decryptPassword(password, encryptPassword) {
+    return bcrypt.compareSync(password, encryptPassword);
+}
+```
+
+## server-side validatie
+Om te zorgen dat de gebruikers een bericht terug krijgen waarin staat wat er fout is gegaan bij het aanmelden heb ik server-side validatie extra nauwkeurig toegepast
+
+Hiervoor heb ik 3 dingen gedaan:
+1. views/partials/components/errors.ejs aangemaakt die ik inlaadt op de pagina's waar een fout op komt.
+```ejs
+<% if (errors) {%>
+    <ul>
+        <% errors.forEach(function(error) { %>
+        <li><%= error.msg %></li>
+        <% }) %>
+    </ul>
+<% } %>
+```
+2. inputValidatie functie gemaakt (validatorJS).
+```js
+import { validate } from '../utils/inputValidation.js'
+
+function renderError(res, route, errors) {
+    res.render(`pages${route}`, { 
+        errors,
+        title: route.title,
+        scripts: route.scripts,
+        functions: route.functions  
+    })
+}
+
+export async function registerUser(req, res) {
+    const validationErrors = validate(req.body, req.route)
+    if (validationErrors) {
+        renderError(res, req.path, validationErrors)
+        return
+    }
+    try {
+        const user = await User.findOne({ email: req.body.email })
+        if (user) {
+            renderError(res, req.url, [{ msg: 'User already exists' }])
+            return
+        } // ...
+```
+
+3. in mijn router heb ik een lege error array mee gegeven zodat als deze gevuld is, het word geladen in een pagina.
+```js
+    '/login': { view: 'pages/login', title: 'Login', scripts: [], functions: [loginUser], errors: [] },
+    '/register': { view: 'pages/register', title: 'Register', scripts: [], functions: [registerUser], errors: []},
+```
+```ejs
+<section>
+    <h1>Register</h1>
+    <%- include('../partials/components/errors') %> 
+    .......
+```
+Echter heb ik bij error.ejs de if statement moeten veranderen naar `<% if (errors.length > 0) {%>` omdat deze anders alsnog probeert in te laden. Dit komt omdat de array errors wel bestaat maar die leeg is. Dus heb ik de if statement zo aangepast dat deze alleen wat inlaadt als errors hoger is dan 0.
+
+______
+Ik heb een form error handler toegevoegd om mijn code verder op te kunnen splitsen. Dus in plaats van deze vaak te herhalen in mijn code include ik deze nu. Ik heb hier verder ook een middleware van gemaakt zodat deze bij elke pagina kan worden gebruikt.
+
+*middlewares/formErrorHandler.js*
+
+```js
+import { validate } from '../utils/inputValidation.js';
+
+export function errorReporter(req, res) {
+    const errors = validate(req.body, req.route);
+    if (errors) {
+        return res.render(`pages${req.path}`, { 
+            errors: errors,
+            title: req.route.title,
+            scripts: req.route.scripts,
+            functions: req.route.functions  
+        })
+    }
+    else {
+        return
+    }
+}
+```
+Hiervoor moest ik ook weer de router aanpassen. De formErrorHandler werd geimporteerd en errorReporter heb ik toegevoegd aan de route un een function array die ik heb gemaakt.
+
+```js
+    '/login': { view: 'pages/login', title: 'Login', scripts: [], functions: [loginUser, errorReporter], errors: [] },
+    '/register': { view: 'pages/register', title: 'Register', scripts: [], functions: [registerUser, errorReporter], errors: []},
+    ......
+```
+Verder is mijn userController een stuk kleiner geworden door het opsplitsen van de code. 
+![alt text](image.png)
+
+______
+
+Ik heb oude code weg gehaald en heb de formErrorHandler verplaatst naar controllers omdat het niet thuis hoort in middleware. 
+
+*controllers/formErrorHandler.js*
+
+```js
+import { validate } from '../utils/inputValidation.js';
+
+export function errorReporter(req, res, errors, skipValidation = false) {
+    if(skipValidation) {
+        errors = validate(req.body, req.route);
+    }
+    if (errors) {
+        return res.render(`pages${req.path}`, { 
+            errors: errors,
+            title: req.route.title,
+            scripts: req.route.scripts,
+            functions: req.route.functions  
+        })
+    }
+}
+```
+
+____ 
+
+## sessies
+
+Ik ben begonnen met het maken van sessies om ingelogd te kunnen zijn en weer uit te loggen.
+
+Hiervoor heb ik een middleware gemaakt die bij iedere route kijkt of er een user object is met de juiste data.
+
+*middlewares/fetchUserData.js*
+
+```js
+import User from '../models/userModel.js'
+
+export default async function fetchUserData(req, res, next){
+    if(req.session.userId){
+        try{
+            const user = await User.findById(req.session.userId)
+            res.locals.user = {
+                id: user._id,
+                username: user.username,
+                email: user.email
+            }
+        }
+        catch (error){
+            console.log(error)
+            res.locals.user = null;
+        }
+    }
+    else{
+        res.locals.user = null;
+    }
+    next();
+}
+```
+
+*middlewares/session.js*
+
+```js
+import session from 'express-session'
+
+export default function sessionMiddleware(app) {
+    app.use(session({
+        secret: process.env.SESSION_SECRET,
+        resave: false,
+        saveUninitialized: false,
+        cookie: { secure: false,
+            maxAge: 1000 * 60 * 60 * 24 * 7,
+            httpOnly: true
+         }
+    }))
+}
+```
+
+Hiervoor heb ik mijn router moeten aanpassen en mijn getRoutes.js (wat al mijn get methods handled)
+![alt text](image-1.png)
+
+_____
+
+om aan de login state te kunnen werken heb ik een deel van de front-end code moeten maken (ejs)
+
+```ejs
+            <li>
+                <% if (user) { %>
+                    <form action="/logout" method="post">
+                        <button type="submit">Logout</button>
+                    </form>
+                <% } else { %>
+                    <a href="/login">Login</a>
+                <% } %>
+            </li>
+                </ul>
+    </nav>
+    <% if (user) { %>
+        <p>Welkom terug, <%= user.username %>!</p> 
+    <% } %>
+</header>
+```
+
+## login
+Ik heb de login functionaliteit helemaal afgemaakt. Ik kijk of het gedecrypte wachtwoord en email overeen komen, als dit klopt zet ik ik de user._id  in de request onder `req.session.userId`
+```js
+export const loginUser = async (req, res) => {
+    console.log('hey' + req)
+    if(!req.body.email || !req.body.password) {
+        try {
+            const errors = validate(req.body, req.route)
+            if (errors) {
+                errorReporter(req, res, errors)
+                return
+            }
+            const user = await User.findOne({ email: req.body.email })
+            if (!user) {
+                errorReporter(req, res, [{ msg: 'User does not exist' }, true])
+                return
+            }
+            const isMatch = decryptPassword(req.body.password, user.password )
+            if (!isMatch) {
+                errorReporter(req, res, [{ msg: 'Incorrect password' }, true])
+                return
+            }
+
+            console.log('User logged in', user)
+            console.log('User id', user._id)
+            req.session.userId = user._id
+            res.redirect('/')
+        }
+        catch (err) {
+            console.error(err)
+            errorReporter(req, res, [{ msg: 'An error occurred while logging in' }, true])
+        }
+```
+
+____
+
+## XSS
+
+We kregen les over veiligheid dus heb ik nog een extra laag toegevoegd aan zowel mijn get als post routes.
+
+*middlewares/xssMiddleware.js*
+
+```js
+import xss from 'xss'
+
+export default function xssMiddleware(req, res, next) {
+    console.log('xssMiddleware')
+    if (req.body) {
+        for (let key in req.body) {
+            req.body[key] = xss(req.body[key])
+        }
+    }
+    next()
+}
+```
+## welcomeForm na registratie
+
+Het concept was nog in volle maak maar er moest een welkomstformulier worden gemaakt en die data moest worden opgeslagen naar de database dus hier ben ik mee begonnen.
+
+*userModel.js*
+
+```js
+   completedWelcome:{
+        type: Boolean,
+        default: false
+    },
+```
+
+Hiermee wou ik gaan checken of de gebruiker de welkomsformulier al had doorlopen.
+
+## eslint
+
+Ik heb de linter toegevoegd.
+
+`eslint.config.js`
+
+```js
+import globals from "globals";
+import pluginJs from "@eslint/js";
+
+
+export default [
+  {languageOptions: { globals: globals.browser }},
+  pluginJs.configs.recommended,
+  {
+      "env": {
+        "node": true,
+        "commonjs": true,
+        "es2021": true,
+        "jest": true
+      },
+      "extends": "eslint:recommended",
+      "parserOptions": {
+        "ecmaVersion": 12
+      },
+      "rules": {
+        "no-console": "warn",
+        //* Avoid Bugs
+        "no-undef": "error",
+        "semi": "error",
+        "semi-spacing": "error",
+        //* Best Practices
+        "eqeqeq": "warn",
+        "no-invalid-this": "error",
+        "no-return-assign": "error",
+        "no-unused-expressions": ["error", { "allowTernary": true }],
+        "no-useless-concat": "error",
+        "no-useless-return": "error",
+        "no-constant-condition": "warn",
+        "no-unused-vars": ["warn", { "argsIgnorePattern": "req|res|next|__" }],
+        //* Enhance Readability
+        "indent": ["error", 2, { "SwitchCase": 1 }],
+        "no-mixed-spaces-and-tabs": "warn",
+        "space-before-blocks": "error",
+        "space-in-parens": "error",
+        "space-infix-ops": "error",
+        "space-unary-ops": "error",
+        "quotes": ["error", "single"],
+        //
+        "max-len": ["error", { "code": 200 }],
+        "max-lines": ["error", { "max": 500 }],
+        "keyword-spacing": "error",
+        "multiline-ternary": ["error", "never"],
+        "no-mixed-operators": "error",
+        //
+        "no-multiple-empty-lines": ["error", { "max": 2, "maxEOF": 1 }],
+        "no-whitespace-before-property": "error",
+        "nonblock-statement-body-position": "error",
+        "object-property-newline": [
+          "error",
+          { "allowAllPropertiesOnSameLine": true }
+        ],
+        //* ES6
+        "arrow-spacing": "error",
+        "no-confusing-arrow": "error",
+        "no-duplicate-imports": "error",
+        "no-var": "error",
+        "object-shorthand": "off",
+        "prefer-const": "error",
+        "prefer-template": "warn"
+      }
+  }
+]
+```
+
+## competenties
+
+## Bronnen:
+- [bCrypt](https://medium.com/@vuongtran/using-node-js-bcrypt-module-to-hash-password-5343a2aa2342)
+- [express-session](https://medium.com/@anandam00/understanding-session-based-authentication-in-nodejs-bc2a7b9e5a0b)
+- [eslint](https://medium.com/geekculture/eslint-with-node-js-in-simple-words-cee0a0cf9167)
+
+
+# Week 3
+
+## setup account
+
+Ik ben verder gegaan met de techniek achter het opzetten van een account. hiervoor heb ik `controllers/userController.js` aangevuld.
+
+```js
+const newUser = new User({
+            email: req.body.email,
+            name: req.body.name,
+            password: hash,
+            completedWelcome: false,
+            currentStep: 0
+        })
+```
+
+Het gaat hier om completedWelcome en currentStep.
+
+### bug
+
+Ik kwam erachter dat /favicon vaak een aparte request is en hierdoor kreeg ik errors en dubbele resultaten. dit heb ik opgelost door in mijn middleWare een if statement toe te voegen die kijkt naar het pad en die te excluden.
+
+```js
+import User from '../models/userModel.js'
+
+export default async function fetchUserData(req, res, next){
+    if(req.session.userId && req.originalUrl !== '/favicon.ico'){
+        console.log("fetchUserData middleware triggered for:", req.originalUrl); 
+        try{
+            const user = await User.findById(req.session.userId)
+            res.locals.user = {
+                id: user._id,
+                name: user.name,
+                email: user.email,
+                introduction: user.completedWelcome,
+                currentStep: user.currentStep
+            }
+
+            if(!user.introduction){
+                console.log('introduction not completed yet')
+                if(req.originalUrl !== '/Welcome'){
+                    return res.redirect('/Welcome')
+                }
+            }
+        }
+```
+
+Verder zoals je ziet kijk ik of de gebruiker de introductie al heeft afgerond, als dat niet zo is word de gebruiker naar /welcome gestuurd.
+
+Eerder had ik `models/welcomeModel.js` gemaakt. Deze heb ik aangevuld met extra data.
+
+```js
+import mongoose from 'mongoose'
+
+const welcomeSchema = new mongoose.Schema({
+    completedWelcome:{
+        type: Boolean,
+        default: false
+    },
+    currentStep:{
+        type: Number,
+        default: 0
+    },
+    date: {
+        type: Date,
+        default: Date.now
+    }
+}, {
+    timestamps: true
+})
+```
+
+Verder heb ik `views/pages/welcome.ejs` gemaakt die die alle vragen bevat.
+
+```js
+<section>
+  <% if (user.currentStep === 0) { %>
+    <h1>We want to get to know you!</h1>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam cumque quaerat similique voluptate vero totam sit rerum alias? Labore dolores natus quo, dolorum exercitationem dicta.</p>
+    <form action="/Welcome" method="post">
+        <button type="submit">Set up your account</button>
+    <% } %>
+  <% if (user.currentStep === 1) { %>
+    <h1>Welcome <%= user.name %></h1>
+    <form action="/Welcome" method="post">
+        <fieldset>
+            <label for="age">Hi, my name is <span><% user.name %></span>, I'm </label>
+            <input type="number" id="age" name="age">
+            <label for="age">years old.</label>
+        </fieldset>
+        <fieldset>
+            <label for="country">I live in</label>
+            <input type="text" id="country" name="country">
+            <label for="language">and I speak</label>
+            <input type="text" id="language" name="language">
+        </fieldset>
+        <button type="submit">Next</button>
+    </form>
+    <% } %>
+  <% if (user.currentStep === 2) { %>  //....
+```
+
+## sessie
+
+Ik ben verder gegaan met sessies.
+
+Ik heb de fetchUser functionaliteit uitgeschakeld voor de logout pagina.
+
+`middlewares/fetchUserData.js`
+
+```js
+export default async function fetchUserData(req, res, next){
+    if(req.session.userId && req.originalUrl !== '/favicon.ico' && req.originalUrl !== '/logout'){
+```
+
+Verder moesten er pagina's komen waar je niet naartoe kon als je niet was ingelogd dus ben ik daarmee aan de slag gegaan.
+
+`middlewares/isAuthenticated.js`
+
+```js
+export default async function isAuthenticated(req,res,next){
+    console.log('[isAuthenticated] userID ' + req.session.userId)
+    if(req.session.userId){
+        return next()
+    } else{
+        return res.redirect("/")
+    }
+  }
+```
+
+## bug 2
+
+Ookal had een gebruiker de introductie op true kreeg de gebruiker nog steeds het formulier te zien. Dat heb ik opgelost door in `middlewares/fetchUserData.js` de if statement aan te passen
+
+```js
+//van
+if(!user.introduction){
+//naar
+if(user.introduction == false){
+```
+
+## teamoverleg
+We hadden een teamoverleg en mijn team vond het wat verwarrend dat de statische pagina's niet in static stonden maar in public. Dit is iets waarvan ik vond dat we het gewoon zo moesten laten omdat het geen extra problemen kan veroorzaken maar hun wouden hoe dan ook niet dat het public werd omdat het in de lessen overal static is.
+
+## user object
+Om voor de front-end het user object te kunnen gebruiken heb ik deze gekoppeld aan res.locals.user
+
+## optimalisatie
+
+Ik heb `views/pages/welcome.ejs` kleiner gemaakt door alle stappen op te delen in kleinere bestandjes.
+
+```ejs
+<section>
+    <%- include(`../partials/welcomeForm/formStep${user.currentStep}`) %>
+  </section>
+```
+
+![alt text](image-2.png)
+
+
+## teamoverleg 2
+Ik kreeg commentaar op 2 dingen van wat ik tot nu toe heb gemaakt van mijn team. Ze waren het niet eens met de router waar ik al meerdere iteraties over heb gedaan en wouden het terug naar de basis dat we tijdens de les kregen. Verder wouden zij het welcomeform in één bestand hebben omdat zij dit te verwarrend vonden. Hier hebben we over gesproken en hieruit bleek dat er angst was op hoe ze dingen toe moesten passen. Ik heb ze gerust gesteld dat ik ze hierbij zou helpen mochten niet uit mijn code komen. Dit omdat het laten werken van het formulier aan mij was.
+
+# Week 4
+
+## welcomeHandler
+
+Ik heb een handler voor dit formulier geschreven waardoor gebruikers heen en weer kunnen naar de vorige en volgende stap binnenin het formulier.
+
+`controllers/welcomeHandler.js`
+
+```js
+import User from '../models/userModel.js';
+
+export const welcomeHandler = async (req, res) => {
+    console.log('welcomeHandler')
+    try{
+        const user = await User.findById(req.session.userId)
+
+        let currentStep = user.currentStep
+        switch(currentStep){
+            case 0:
+                console.log('step 0')
+                currentStep++
+                break
+            case 1:
+                currentStep++
+                user.age = req.body.age
+                user.country = req.body.country
+                user.language = req.body.language
+                break
+            case 2:
+                currentStep++
+                user.activeTime = req.body.activeTime
+                user.social = req.body.social
+                break
+            case 3:
+                currentStep++
+                user.wantToDiscover = req.body.wantToDiscover
+                user.spendingTimePreferences = req.body.spendingTimePreferences
+                break
+            case 4:
+                currentStep++
+                user.preferredArtForm = req.body.artStyle
+                break
+            case 5:
+                currentStep++
+                user.musicStyle = req.body.musicStyle
+                break
+            case 6:
+                currentStep++
+                user.completedWelcome = true
+                user.emotion = req.body.emotion
+                break
+        }
+        user.currentStep = currentStep
+        await user.save()
+        res.redirect('/')
+    }
+    catch(error){
+        console.log('error', error)
+    }
+}
+```
+
+Deze data moet natuurlijk ook in de database terecht komen.
+Hiervoor heb ik de data aangevuld in de middleware
+![alt text](image-3.png)
+
+Het usermodel heb ik daarvoor ook moeten aanvullen.
+
+![alt text](image-4.png)
+
+## small changes
+- Ik heb async en await toegevoegd aan de router
+- welcomeHandler toegevoegd aan router in de functions array
+
+## leermoment
+Abby kwam er niet uit met haar 'ticker' en ik merkte dat ze hier hulp mee nodig had. Alhoewel ze dit niet helemaal wou accepteren had ik aangegeven dat haar HTML structuur niet semantisch is. Zij zei dat dit te veel werk was om aan te passen en ze zat met nog wat meer...
+
+Samen met Ivo heb ik een gesprek over Semantiek gehad en daaruit bleek dat zij dingen anders aangeleerd heeft gekregen maar ik kreeg uiteindelijk wel gelijk. Ik heb de data aangepast zodat het op zn minst semantisch correct is.
+
+![alt text](image-5.png)
+
+Even later ben ik hier verder mee gegaan omdat ik de HTML structuur eigenlijk helemaal niet vond kloppen.
+![alt text](image-6.png) aangezien de 'dots' mij decoratie leken heb ik ze weg gehaald.
+
+```css
+* ////////////////////////////////// */
+/* //////  jeffrey's 'ticker' /////// */
+/* ////////////////////////////////// */
+
+.sponsors {
+    overflow: hidden;
+}
+
+.sponsors img {
+    height: 70%;
+}
+
+.sponsors a, .sponsors a svg, .sponsors a {
+    height: 3em;
+    display: flex;
+    align-items: center;
+}
+
+.sponsors h3 {
+    font-size: 2em;
+    padding: .4em;
+    border: 1px solid black;
+    border-radius: 1em;
+    width: max-content;
+}
+
+.sponsors .unset h3 {
+    border: none;
+    font-size: 2.5em;
+}
+
+.sponsors > li{
+    border-top:0.1rem var(--black) solid;
+}
+
+.sponsors li {
+    display: flex;
+}
+
+.sponsors > li:last-of-type {
+    border-bottom: 0.1rem var(--black) solid;
+}
+
+.sponsors li ul {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 1em;
+    height: 6em;
+    animation: scroll 20s linear infinite;
+}
+
+.sponsors li:hover ul {
+    animation-play-state: paused;
+}
+
+.sponsors ul li::before {
+    content: '';
+    height: .6em;
+    width: .6em;
+    border-radius: 50%;
+    background: var(--black);
+    place-self: center;
+    margin-right: 1.5em;
+    margin-left: .5em;
+}
+
+.sponsors li:nth-of-type(even) ul li::before {
+    content: url(../images/arrow.svg);
+    background: unset;
+    height: unset;
+    width: unset;
+}
+.sponsors li:nth-of-type(even) ul li:first-of-type::before {
+    content: '';
+    background: unset;
+    height: unset;
+    width: unset;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+```
+
+Aangezien de svg's in de HTML allemaal te lang zijn zal ik alleen de structuur van de HTML delen.
+
+```ejs
+<h2 class="hidden">our sponsors</h2>
+<ul class="sponsors">
+    <li>
+        <ul>
+            <li>
+                <a> <!-- item 1 --> </a>
+                <a> <!-- item 2 --> </a>
+                <a> <!-- item 3 --> </a>
+                <a> <!-- item 4 --> </a>
+            </li>
+        </ul>
+        <ul aria-label="hidden">
+            <li> // ....
+```
+
+![alt text](image-7.png)
+
+Echter werd dit niet in harte afgenomen. Sterker nog, Abby vond het niet leuk en heeft haar versie weer terug gezet.
+
+### Mijn gedachtengang
+Het was goed bedoeld om haar te helpen met iets waar zij al een hele lange tijd mee bezig was en wat duidelijk niet wou lukken. Daarom pakte ik het op voor haar zodat zij zich kon focussen op andere dingen. Echter zag zij dit als het weg gooien van haar harde werk. 
+
+Ik heb hieruit gehaald dat ik dit soort dingen voortaan pas ga doen nadat ik schriftelijk toestemming heb. ongeacht of ze me hier verbaal toestemming voor geven ja of nee. Tijdens de les had ik namelijk toestemming om het een en andere te veranderen maar het compleet omgooien mocht blijkbaar niet.
+
+## extra pagina
+
+Ik heb de profielpagina alvast aangemaakt in `views/pages/profile.ejs`
+
+Deze heb ik ook alvast toegevoegd aan mijn router.
+
+`routes/routes.js`
+
+```js
+'/profile': { view: 'pages/profile', title: 'Profile', scripts: [], functions: [], errors: [], requiresAuth: true },
+```
+
+## small overig
+- Ik kon op het welkomstformulier niet terug, de knop was wel gemaakt maar het werkte nog niet. Dat heb ik nu gefixt door in `controllers/welcomeHandler.js` 
+
+```js
+        if(req.body.action === 'back'){
+            console.log('back JAAA')
+            currentStep--
+            user.currentStep = currentStep
+            await user.save()
+            return res.redirect('/welcome')
+        }
+```
+
+toe te passen. Ik kijk of de waarde van de knop back is, zoja, dan doe ik een stap terug en zet ik de stap goed in de Database.
+
+## fetchen 
+
+Wij hadden gekozen voor de EventBrite API, deze was echter enorm lastig, wij gingen uit van oude documentatie waarin de /search endpoint nog werkte. Helaas is deze al heel lang uitgeschakeld en hier zijn we best laat achter gekomen.
+
+Alle fetches die wij deden gaven ons 404 errors en permission denied errors. 
+
+ik heb `api/fetchEventbride.js` aangemaakt.
+
+en toegevoegd aan mijn route 
+
+```js
+import fetchApi from '../api/fetchEventbride.js'  
+// ...
+'/': { view: 'pages/index', title: 'Home of techGirlsss', layouts: 'default.ejs', scripts: ['script', 'test'], functions: [fetchApi], errors: [] },
+```
+
+Om te beginnen met het fetchen.
+
+Echter lukte het een hele tijd niet omdat ik de import verkeerd aanriep.
+
+Dit heb ik veranderd naar
+
+```js 
+import { fetchApi } from '../api/fetchEventbride.js'
+```
+
+Waardoor ik wel de functie kon aanroepen.
+
+Hiermee ben ik aan de slag gegaan
+
+```js
+const organizers = [79704743823,74657367793,17298246000,18281033692,70651461373,76491990883,34136996893,42124400053,50530745423,52668656773,70367608213,77464058053,19198479168,19777351104,30259463840,30337016938,32296321733,50741540733,59156113293,59668394333]
+const places = { 'Amsterdam': '101751893', 'Zaandam': '101751901'}
+export async function fetchApi(req, res, next){
+    const organizersString = organizers.join('%2C')
+    const url = `https://www.eventbrite.com/api/v3/organizers/?ids=${organizersString}&expand.order=event&expand.event=organizer,venue&expand.organizer=follow_status&expand.venue=organizer`
+    try{
+        const response = await fetch(url, {
+            headers: {
+                'Authorization': `Bearer ${process.env.eventBriteKey}` 
+            },
+            search:{
+                place:{
+                    geo_point:{
+                        lat: 52.3555584,
+                        lon: 4.905768,
+                        radius: 100
+                    }
+                }
+            },
+        })
+        if (!response.ok) {
+                // Log de volledige URL en response voor debuggen
+                console.error("Fetch error:", url);
+                console.error(await response.text()); 
+
+                throw new Error(`HTTP error! status: ${response.status} ${response.statusText}`);
+              }
+            const data = await response.json()
+            // console.log('test' + data.organizers[0].description)
+            req.apiData = data; // store the data in the request object
+            console.log('apiData:', req.apiData.organizers[0])
+            next()
+    }catch(error){
+        console.error("Fetch error:", error);
+        throw error;
+    }
+}
+```
+
+Zoals je ziet heb ik de URL geprobeerd te expanden met extra data. Echter kregen we geen evenementen uit deze fetch. we dachten van wel maar dit was blijkbaar alleen informatie over de organizers (dat ook weer anders is dan een organization).
+
+Het fetchen van een specifieke event is mij gelukt door middel van het ID te gebruiken van een evenement.
+
+`api/fetchEventbride.js` 
+
+```js
+export async function fetchSpecificEvent (req, res, next){
+    const {id} = req.params
+    console.log(id)
+    const url = eventURL + id
+    try {
+        const response = await fetch(url, payload)
+        if (!response.ok) {
+            console.error("Fetch error:", url)
+            console.error(await response.text())
+            throw new Error(
+              `HTTP error! status: ${response.status} ${response.statusText}`
+            )
+          }
+        const data = await response.json()
+        req.specificEvent = data
+        console.log("eventData:", req.specificEvent)
+        next()
+    } catch (error) {
+        console.log(error)
+    }
+}
+```
+
+![alt text](image-9.png)
+
+Dit stelde mij in staat om op basis van mijn URL/ req.params (het id) te kunnen fetchen op de pagina die een ID heeft in de url.
+
+Het fetchen van een specifiek event heb ik even later weten uit te breiden door middel van een tweede fetch. De prijzen konden namelijk niet worden ge-expand dmv de URL dus moest ik een 2e fetch uitvoeren en deze data doorsturen.
+
+```js
+export async function fetchSpecificEvent(req, res, next) {
+  const { id } = req.params
+  console.log(id)
+  const url = eventURL + id
+  try {
+    const response = await fetch(url, payload)
+    if (!response.ok) {
+      console.error("Fetch error:", url)
+      console.error(await response.text())
+      throw new Error(
+        `HTTP error! status: ${response.status} ${response.statusText}`
+      );
+    }
+    const data = await response.json()
+    const ticketClasses = await fetchTicketClasses(req, id)
+    // const description = await fetchFullEventDescription(req, id)
+    data.ticket_classes = ticketClasses
+    req.specificEvent = data
+    req.specificEvent.price = ticketClasses
+    req.specificEvent.description = description
+    next()
+  } catch (error) {
+    console.log(error)
+    next()
+  }
+}
+```
+
+```js
+export async function fetchTicketClasses(req, eventId) {
+  // voor de prijs van de tickets
+  const url = `https://www.eventbriteapi.com/v3/events/${eventId}/ticket_classes/`
+  try {
+    payload.headers = {
+      Authorization: `Bearer ${process.env.privateToken}`,
+    };
+    const response = await fetch(url, payload)
+    if (!response.ok) {
+      console.error("Fetch error:", url)
+      console.error(await response.text())
+      throw new Error(
+        `HTTP error! status: ${response.status} ${response.statusText}`
+      );
+    }
+    const data = await response.json();
+    //   console.log(data.ticket_classes[0].cost)
+    req.price = data.ticket_classes
+    return data.ticket_classes
+  } catch (error) {
+    console.error("Fetch error:", error)
+    throw error
+  }
+}
+```
+
+Aan elke route voeg ik data toe. Als dit niet bestaat krijg je geen errors want leeg + leeg is leeg.
+
+```js
+res.render(route.view, {...route, 
+    specificEvent: JSON.stringify(req.specificEvent), 
+    popularEvents: JSON.stringify(req.popularEvents),
+    apiData: JSON.stringify(req.apiData),}
+                )               
+```
+
+al heb ik dit snel veranderd naar
+
+```js
+res.render(route.view, {...route, 
+    specificEvent: req.specificEvent, 
+    popularEvents: req.popularEvents,
+    apiData: req.apiData,}
+)       
+```
+
+omdat ik het als een object wil houden en niet omgezet.
+
+## toevoegen van de data aan de view
+Als test heb ik op één van de views de data van het event toegepast
+![alt text](image-10.png)
+
+Dit werkte direct.
+
+Dit heb ik met andere fetches ook op andere pagina's gedaan. Hiermee konden de front-enders zien dat ze de data konden gebruiken.
+
+![alt text](image-11.png)
+
+Om de locatie van het evenement op te kunnen halen moest ik nog een fetch doen die de 'venue' fetchde, dat is blijkbaar een event locatie.
+
+![alt text](image-12.png)
+
+Niet ieder evenement heeft echter een venue omdat ze soms offline zijn. Om errors te voorkomen heb ik een if statement toegevoegd.
+
+```js
+if(data.venue_id){
+    const vanue = await fetchVanueForLocation(req, data.venue_id)
+    req.vanue = vanue
+}
+```
+
+## Eureka zoekfunctionaliteit
+
+Alhoewel de search endpoint van eventBrite is uitgeschakeld kwam ik erachter dat hun naar een andere endpoint fetchen bij het automatisch aanvullen van data.
+
+![alt text](image-13.png)
+
+Hiervoor heb ik in mijn netwerktab moeten kijken om erachter te komen hoe dit werkte.
+
+Gelukkig geeft deze endpoint mij 5 directe resultaten bij elke search! dit is helaas zonder paginatie bleek uiteindelijk maar ik heb dit alsnog heel goed toe kunnen passen.
+
+Zeker omdat de andere zoek functionaliteit niet kan werken.
+
+```js
+export async function autoCompleteSearch(req, res) {
+  const q = req.body.query
+  const url = `https://www.eventbrite.com/api/v3/destination/search/autocomplete/?&q=${q}&completion_types=event,query&expand.destination_event=primary_venue,image&place_id=${places.Amsterdam}`
+
+  try {
+    const response = await fetch(url)
+    if (!response.ok) {
+      console.error("Fetch error:", url)
+      console.error(await response.text())
+      throw new Error(
+        `HTTP error! status: ${response.status} ${response.statusText}`
+      );
+    }
+    const data = await response.json()
+    req.autoComplete = data
+    // refresh page but with the data in the body
+  } catch (error) {
+    return console.log(error)
+  }
+  return res.render('pages/search', { title: 'Search', scripts: [], autoComplete: req.autoComplete, givenQuery: q})
+}
+```
+
+Aangezien de front-enders geen tijd hadden voor een extra pagina heb ik dat op mezelf genomen om te maken.
+
+```ejs
+<section class="basic">
+    <h1>Find an event that suits you!</h1>
+    <form action="/search" method="post">
+        <label for="query">Search for events</label>
+        <input type="text" id="query" name="query" value="">
+        <button type="submit">search</button>
+    </form>
+</section>
+<% if(givenQuery) {%>
+<section class="basic">
+    <h2>Results for <%= givenQuery %></h2>
+        <% if(autoComplete) { console.log(autoComplete) %>
+            <ul>
+                <% autoComplete.event.forEach(function(event) { %>
+                    <li>
+                        <a href="/events/<%= event.id %>">
+                            <img src="<%= event.image.url %>" alt="<%= event.name %>">
+                            <h3><%= event.name %></h3>
+                            <p><%= event.description %></p>
+                            <p><%= event.start_date %></p>
+                            <p><%= event.summary %></p>
+                            <ul class="tags">
+                                <% event.tags.forEach(function(tags) { %>
+                                    <li><%= tags.display_name %></li>
+                                <% }) %>
+                            </ul>
+                        </a>
+                    </li>
+                <% }) %>
+            </ul>
+        <% } %>
+</section>
+<% } %>
+```
+
+```css
+.basic {
+    padding: var(--margin-sides-small);
+    text-align: center;
+    text-align: -webkit-center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    max-width: 70em;
+    margin: 0 auto;
+}
+
+.basic img {
+    max-width: 100%;
+}
+
+.results {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+}
+
+.results a {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    height: 100%;
+    align-content: flex-start;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.summary {
+    height: 7em;
+    overflow: hidden;
+}
+
+.results a h3{
+    width: 100%;
+    height:4em;
+}
+
+.results > li {
+    border-radius: 1em;
+    overflow: hidden;
+    padding: 1em;
+    flex: 1 1 20em;
+    background: var(--peachLight);
+    transition: .5s;
+}
+
+.results > li img {
+    width: 100%;
+    height: 14em;
+    object-fit: cover;
+    border-radius: .5em;
+}
+
+.tags {
+    display: flex;
+    gap: .5em;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.tags li {
+    background: var(--peach);
+    padding: .5em;
+    flex: 1 1 26%;
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    border-radius: .3em;
+}
+
+.basic form {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    justify-content: center;
+}
+
+.basic form label{
+    display:none;
+}
+
+.basic form input {
+    padding: 1em;
+    border: none;
+    background: var(--peachLight);
+    border-radius: 12em;
+    flex: 1 1 15em;
+}
+
+.basic form button{
+    height: 3em;
+    flex: 0 1 9em;
+    transition: .5s;
+}
+
+.basic button, .basic a {
+    cursor: pointer;
+}
+
+.results > li:hover {
+    background: var(--peach);
+    transform: scale(1.02);
+}
+
+.results > li:hover .tags li{
+    background: #fae0d7;
+}
+```
+![alt text](image-14.png)
+![alt text](image-15.png)
+
+## aanbevolen evenement logica
+Abby kwam met een goed idee om ID's van evenementen te koppelen om ons concept alsnog weer te geven. Die logica heb ik in op de laatste dag moeten bedenken.
+
+Ik heb de welcomeHandler compleet moeten uitbreiden om zo ID's te kunnen schrijven die we later kunnen uitlezen.
+
+`welcomeHandler.js`
+
+```js
+import User from '../models/userModel.js'
+
+const choiceToIdMapping = {
+    'Night': ['906748518227', '901535917197'],
+    'Morning': ['920869985917'],
+    "Extravert": ['897275724847'],
+    'NewExperiences': ['906787765617', '852932272387'],
+    'ProfessionalGrowth': ['743010011947', '911969133227', '922738394377'],
+    'UnleashCreativity': ['918895269487', '913980017837'],
+    'Inspiration': ['910372377287'],
+    'GameArt': ['907428301477'],
+    'LikeMindedPeople': ['823564683137'],
+}
+
+export const welcomeHandler = async (req, res) => {
+    console.log('welcomeHandler')
+    try{
+        const user = await User.findById(req.session.userId)
+        let currentStep = user.currentStep
+        if(req.body.action === 'back'){
+            currentStep--
+            user.currentStep = currentStep
+            await user.save()
+            return res.redirect('/welcome')
+        }
+        switch(currentStep){
+            case 0:
+                console.log('step 0')
+                currentStep++
+                break
+            case 1:
+                currentStep++
+                console.log(user)
+                user.age = req.body.age
+                user.country = req.body.country
+                user.language = req.body.language
+                break
+            case 2:
+                currentStep++
+                console.log(user)
+                user.activeTime = req.body.activeTime
+                user.social = req.body.social
+                user.advertise = [...new Set([...user.advertise, ...(choiceToIdMapping[user.activeTime] || []), ...(choiceToIdMapping[user.social] || [])])] // remove duplicates from array and add new values to array by spreading them out and using Set to remove duplicates
+                break
+            case 3:
+                currentStep++
+                console.log(user)
+                user.wantToDiscover = req.body.wantToDiscover.split(',').map(choice => choice.charAt(0).toUpperCase() + choice.slice(1))
+                user.spendingTimePreferences = req.body.spendingTimePreferences.split(',')
+                user.advertise = [...new Set([...user.advertise, ...user.wantToDiscover.flatMap(choice => choiceToIdMapping[choice] || []), ...user.spendingTimePreferences.flatMap(choice => choiceToIdMapping[choice] || [])])]
+                break
+            case 4:
+                currentStep++
+                user.preferredArtForm = req.body.artStyle
+                user.advertise = [...new Set([...user.advertise, ...user.preferredArtForm.flatMap(choice => choiceToIdMapping[choice] || []), ...user.preferredArtForm.flatMap(choice => choiceToIdMapping[choice] || [])])]
+                break
+            case 5:
+                currentStep++
+                user.musicStyle = req.body.musicStyle
+                user.advertise = [...new Set([...user.advertise, ...user.musicStyle.flatMap(choice => choiceToIdMapping[choice] || []), ...user.musicStyle.flatMap(choice => choiceToIdMapping[choice] || [])])]
+                break
+            case 6:
+                currentStep++
+                user.completedWelcome = true
+                user.emotion = req.body.emotion
+                user.advertise = [...new Set([...user.advertise, ...user.emotion.flatMap(choice => choiceToIdMapping[choice] || []), ...user.emotion.flatMap(choice => choiceToIdMapping[choice] || [])])]
+                break
+        }
+        user.currentStep = currentStep
+        await user.save()
+        res.redirect('/')
+    }
+    catch(error){
+        console.log('error', error)
+    }
+}
+```
+
+Vervolgends gebruik ik de data die in de database word opgeslagen om voor elk van deze id's een fetch uit te voeren.
+
+```js
+export async function multipleFetchSpecificEvent(req, res, next) {
+  if (!res.locals.user) {
+    return next()
+  } else {
+    console.log(res.locals.user.advertise)
+    const userAdvertise = res.locals.user.advertise
+    try {
+      const fetches = userAdvertise.map(async(id) => {
+        const url = `https://www.eventbriteapi.com/v3/events/${id}?expand=organizer,venue`
+        return fetch(url, payload).then((response) => response.json())
+      })
+
+      const data = await Promise.all(fetches)
+      req.multipleSpecificEvent = data
+      console.log("multipleSpecificEvent:", req.multipleSpecificEvent)
+      next()
+    } catch (error) {
+      console.log(error)
+      next()
+    }
+  }
+}
+```
+
+Dit heb ik toegepast op `recommended.ejs`
+```ejs
+<section class="recommended">
+    <h2>Recommended for you</h2>
+    <ul class="detailCard">
+        <% if(user) { %>
+            <% multipleSpecificEvent.forEach(function(event) { %>
+                <li>
+                    <a href="/events/<%= event.id %>">
+                        <img src="<%= event.logo.url %>" alt="<%= event.name %>">
+                        <h3><%= event.name.text %></h3>
+                        <p><%= event.description.text %></p>
+                    </a>
+                </li>
+            <% }); %>
+        <% } %>
+    </ul>
+</section>
+```
+
+![alt text](image-16.png)
+
+## tussentijd
+- Tessa had voor het stylen van de welcome forms de routes aangepast. Dit heb ik terug gezet.
+
+![alt text](image-8.png)
+
+- Verder heb ik de regex in de validator zo aangepast dat de gebruiker een combinatie moet hebben van één hoofdletter, éen cijfer, één speciaal teken en minimaal een lengte van 6.
+```js
+rules.password += '|regex:^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[^a-zA-Z0-9]).+$'}
+```
+
+- Ik heb de login en registreer acties weer goed gezet op de juiste pagina's. iemand had deze omgedraaid.
+
