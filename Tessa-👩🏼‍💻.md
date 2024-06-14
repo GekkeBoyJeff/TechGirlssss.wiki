@@ -326,7 +326,8 @@ Verder heb ik ook **"cards"** gemaakt die op **verschillende plekken op de websi
 Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar grid. Met flexbox positioneerde ik de afbeelding als background-img over 50% van de section waarin hij stond, waardoor de tekst en het formulier in de overige 50% terechtkwamen. Maar, bij het schalen van het scherm overlapte de afbeelding soms de tekst en vulde de tekst niet het hele vlak. Door gebruik te maken van grid, werd de responsiviteit automatisch beter. Hier is een voorbeeld van de code met flexbox en grid. 
 
 **Flexbox code (oud)**
-`.loginForm{
+```
+.loginForm{
     background-image: url("../images/girlwithart.jpeg");
     background-color: var(--peach);
     background-size: 50%;
@@ -339,24 +340,26 @@ Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar
     flex-direction: column;
     gap: 0.8rem; 
     border-radius: 50px;
-    max-height: calc(100vh - 14.3rem);`
+    max-height: calc(100vh - 14.3rem);
     
-}`
+}
 
 /* form */
-`.loginForm form{
+.loginForm form{
     margin: 2rem 0;
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
     width: 50%;
     padding-right: 4.5rem;
-}`
+}
+
+```
 
 
-
+```
 **Login form met grid** <br>
-`
+
 .loginForm{
     position: relative;
     margin: 2.5rem;
@@ -368,9 +371,9 @@ Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar
     grid-template-rows: auto auto auto auto 1fr;
     grid-template-columns: auto 55%;
     gap: 1rem;
-}`
+}
 
-`
+
 .loginForm > img {
     grid-column-start: 2;
     grid-row-start: 1;
@@ -381,7 +384,8 @@ Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar
     object-fit: cover;
 
     border-radius: 0 3rem 3rem 0;
-}`
+} 
+```
 
 
 **Toggle Password Visibility**
@@ -568,6 +572,117 @@ Wat ik heb gedaan met de code om tot de "duration" te komen, is het berekenen va
   `// Insert duration into the HTML`
   `document.getElementById('event-duration').textContent = durationText;`
 `</script>`
+
+
+```
+/* ////////////////////////////// */
+/* 🎲🎲🎲 QUESTIONS ALGEMEEN 🎲🎲🎲 */
+/* ////////////////////////////// */
+
+
+.formStep h1 span {
+    font-family: "PPMondwest Regular";
+    /* font-size: 4.5rem; */
+}
+
+.formStep h2 {
+    font-family: "NeueMontreal Regular";
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 1.2rem;
+}
+
+.step0 p {
+    width: 70%;
+}
+
+/* section */
+.formStep {
+    padding:4em;
+    margin: 2.5rem;
+    height: 81vh;
+    border-radius: var(--border-radius);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 5rem;
+    background-color: var(--white);
+}
+
+/* groep vragen die bij elkaar horen */
+.formStep fieldset {
+    border: none;
+    display: flex;
+    flex-wrap: wrap;
+
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+
+/* formulier input+label */
+.formStep form {
+    height: 80%;
+    width: 100%;
+    display: flex;
+    gap: 2em;
+    flex-direction: column;
+    overflow-x: scroll;
+    justify-content: space-between;
+}
+
+/* buttons */
+.formStep div {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.formStep video {
+    border-radius: var(--border-radius);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.step1 video{
+    border-radius: 0;
+}
+
+/* knopjes hover+focus */
+.radio-toolbar label:hover,
+.radio-toolbar input[type="radio"]:focus + label{
+background-color: var(--peachLight);
+}
+
+/* knopjes clicked */
+.radio-toolbar input[type="radio"]:checked + label{
+    background-color: var(--peach);
+    border: 0.1rem var(--white) solid;
+}
+
+/* knopjes hover+focus */
+.radio-toolbar label:hover{
+background-color: var(--peachLight);
+}
+
+.radio-toolbar input[type="checkbox"]:focus + label{
+background-color: white;
+}
+
+/* knopjes clicked */
+.radio-toolbar input[type="checkbox"]:checked + label{
+    background-color: var(--peach);
+    border: 0.1rem var(--white) solid;
+}
+```
 
 
 
