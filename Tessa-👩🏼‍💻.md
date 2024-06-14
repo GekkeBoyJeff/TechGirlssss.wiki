@@ -257,12 +257,75 @@ Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar
 
 ## Week 8
 **Pagination toegevoegd:**
-Voor de implementatie van de pagination heb ik gebruik gemaakt van de List.js library. Ik koos ervoor om deze als script in te voegen omdat dit eenvoudiger was dan via npm installeren, en het snel integreren mogelijk maakte. We hadden al een ontwerp voor pagina's zoals de profielpagina, waar meerdere evenementen in een wishlist kunnen worden opgeslagen, of de overzichtspagina met meerdere suggesties. Hoewel we geen van beide pagina's volledig hebben kunnen uitwerken, heb ik toch de pagination toegepast. Ik paste de standaardcode aan met behulp van de documentatie van List.js, waarbij ik links toevoegde voor paginering en de `<ul> `waarin de detailcards stonden juist benoemde, inclusief een extra container. Daarnaast heb ik de standaard CSS van de library vervangen door mijn eigen stijl, voornamelijk voor de stijl van de paginatieknoppen.
+Voor de implementatie van de pagination heb ik gebruik gemaakt van de List.js library. Ik koos ervoor om deze als script in te voegen omdat dit eenvoudiger was dan via npm installeren, en het snel integreren mogelijk maakte. <br>
+`<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>` <br> 
+`<script src="//cdnjs.cloudflare.com/ajax/libs/list.js/1.5.0/list.min.js"></script>`
+
+We hadden al een ontwerp voor pagina's zoals de profielpagina, waar meerdere evenementen in een wishlist kunnen worden opgeslagen, of de overzichtspagina met meerdere suggesties. Hoewel we geen van beide pagina's volledig hebben kunnen uitwerken, heb ik toch de pagination toegepast. Ik paste de standaardcode aan met behulp van de documentatie van List.js, waarbij dus de `<ul>` een `class` kreeg, netzoals de `li's`, een extra container om de `ul` gezet en nog het toevoegen van enkele regels JavaScript. Daarnaast heb ik de standaard CSS van de library vervangen door mijn eigen stijl, voornamelijk voor de stijl van de paginatieknoppen.
+
+![Scherm­afbeelding 2024-06-14 om 10 21 03](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/138d0dd7-8d46-47ed-8771-744be96cd335) _html_
+
+![Scherm­afbeelding 2024-06-14 om 10 25 25](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/46c93a12-b4a3-4d21-887f-a75219204c0e) _Js_
+
+`/* //////////////////////// */`
+`/* 1️⃣2️⃣3️⃣ PAGINATION 4️⃣5️⃣6️⃣  */`
+`/* //////////////////////// */`
+
+`.pagination {`
+    `display: flex;`
+    `flex-direction: row;`
+    `justify-content: center;`
+    `gap: 2rem;`
+    `align-items: center;`
+    `font-size: 1.4rem;`
+    `background-color: var(--peachLight);`
+    `width: fit-content;`
+    `margin-left: auto;`
+    `margin-right: auto;`
+    `padding: 1rem 2rem;`
+    `border-radius: var(--border-radius);`
+`}`
+
+`.pagination .active a {`
+    `color: var(--peach);`
+    `border-bottom: solid 0.2rem var(--peach);`
+    `font-family:  "NeueMontreal Medium";`
+`}`
+
+
+![Scherm­afbeelding 2024-06-14 om 10 19 40](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/f707dd79-7a84-4c3b-82cc-8790102e2e52) _Resultaat pagination_
+
+
 
 **Dynamisch data detailpagina invoeren**
-Tot slot heeft Jeffrey data beschikbaar gemaakt door middel van het fetchen. Deze data heb ik gebruikt om specifieke eigenschappen van het evenement te checken, d.m.v de concole log. En eventueel wanneer nodig gekeken of er meerdere attributen nodig waren. Zoals bij het de datum was er naast het start attribuut ook nog ‘local’ nodig. En vervolg met specificEvent. Toevoegen aan de html om zodoende de inhoud dynamisch op elke detailpagina weer te geven. 
+Tot slot heeft Jeffrey data beschikbaar gemaakt door middel van het fetchen. Deze data heb ik gebruikt om specifieke eigenschappen van het evenement te checken, d.m.v de concole log. En eventueel wanneer nodig gekeken of er meerdere attributen nodig waren. Zoals bij de datum was er naast het start attribuut ook nog ‘local’ nodig. En vervolg met specificEvent, het toevoegen aan de html om zodoende de inhoud dynamisch op elke detailpagina weer te geven. Het toevoegen hiervan heb ik samen met Sara gedaan, waarbij ik bijv. de event datum erin zette, wat zo weergeven zou worden: "2023-06-14T15:30:00:00". En sara heeft hier met extra code ervoor gezorgd dat dit voor de gebruiker beter leesbaar is. 
+![Scherm­afbeelding 2024-06-14 om 10 13 18](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/fc881686-d14f-43d5-8f4a-1b083cc45af5)
+![Scherm­afbeelding 2024-06-14 om 10 18 15](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/639abed3-b0ec-4ec4-b4a0-07a98fa783d0)
+
+
 
 Wat ik heb gedaan met de code om tot de "duration" te komen, is het berekenen van de tijdsduur tussen het begin en eind van het evenement. Dit heb ik gedaan door eerst de start- en eindtijd van het evenement op te halen uit de ontvangen data. Vervolgens heb ik het verschil in milliseconden berekend tussen deze twee tijdstippen. Daarna heb ik dit verschil omgezet naar minuten en vervolgens naar uren en minuten zodat het weergegeven kon worden als "uren en minuten" in de HTML van de pagina.
+
+
+   <dt>Duration</dt>
+   <dd id="event-duration">Timeless Tunes: No Duration</dd>
+
+
+`<% const start = new Date(specificEvent.start.local); %>`
+`<% const end = new Date(specificEvent.end.local); %>`
+`<script>`
+
+  `const startTime = new Date('<%= specificEvent.start.local %>');`
+  `const endTime = new Date('<%= specificEvent.end.local %>');`
+  `const durationInMs = endTime - startTime;`
+  `const durationInMinutes = Math.floor(durationInMs / 60000);`
+  `const hours = Math.floor(durationInMinutes / 60);`
+  `const minutes = durationInMinutes % 60;`
+  `const durationText = `${hours} hour(s) and ${minutes} minute(s)`;`
+
+  `// Insert duration into the HTML`
+  `document.getElementById('event-duration').textContent = durationText;`
+`</script>`
 
 
 
