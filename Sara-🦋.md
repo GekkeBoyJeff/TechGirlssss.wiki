@@ -853,6 +853,22 @@ Ik ben begonnen met een opzetje maken en heb daar dummy data ingezet om een idee
 
 Dit heb ik zo ook toegepast bij het program onderdeel.
 
+Als volgende stap heb ik ook een 'show map' button met een icoon aangemaakt en toegevoegd. De bedoeling was om een map te laten zien wanneer de gebruiker op de knop drukt. Dit heb ik kunnen fixen met hulp van ChatGPT. Met hulp van de classes die ik had aangemaakt zoals hideMap, map en expanded kon ik ervoor zorgen dat wanneer er op de button geklikt werd dat de map tevoorschijn wordt gehaald en dat er extra ruimte wordt gecreëerd. Ook kan dit weer weggehaald worden met het weghalen van de classes. 
+
+```
+  document.querySelector('.toggle-map').addEventListener('click', function() {
+    const map = document.querySelector('.map');
+    if (map.classList.contains('hideMap')) {
+      map.classList.remove('hideMap');
+      map.classList.add('expanded');
+    } else {
+      map.classList.add('hideMap');
+      map.classList.remove('expanded');
+    }
+  });
+```
+
+
 
 
 
