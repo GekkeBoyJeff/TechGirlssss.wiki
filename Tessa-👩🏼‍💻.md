@@ -228,13 +228,81 @@ Deze week heb ik ook onderzocht hoe ik de **Instagram/Facebook API** van Meta ko
 * [Juicer](https://www.juicer.io/blog/embed-instagram-feed-on-website)
 
 Voor de Facebook en Instagram API heb ik de documentatie doorgenomen, maar ik vond het lastig om deze werkend te krijgen en heb daarom besloten er minder tijd aan te besteden, aangezien sociale media geen groot onderdeel uitmaakt van ons concept:
-
 [Facebook/Instagram oEmbed documentatie](https://developers.facebook.com/docs/instagram/oembed/)
-Verder heb ik ook "cards" gemaakt die op verschillende plekken op de website op verschillende manieren worden weergegeven. Om herhaling van code te minimaliseren, heb ik extra klassen toegevoegd aan de impressie slider, categorieën slider, "recommended for you" en de grid op de overzichtspagina. Hierdoor kon ik dezelfde stijl behouden voor de cards en hun elementen, maar als iets er anders uit moest zien, kon ik de standaard code voor die sectie overschrijven.
+
+Verder heb ik ook **"cards"** gemaakt die op **verschillende plekken op de website op verschillende manieren worden weergegeven.** Om herhaling van code te minimaliseren, heb ik extra klassen toegevoegd aan de impressie slider, categorieën slider, "recommended for you" en de grid op de overzichtspagina. Hierdoor kon ik dezelfde stijl behouden voor de cards en hun elementen, maar als iets er anders uit moest zien, kon ik de standaard code voor die sectie overschrijven.
+![Scherm­afbeelding 2024-06-14 om 10 33 33](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/922a1b11-f398-446e-91a6-a30cf007b597)
+![Scherm­afbeelding 2024-06-14 om 10 34 02](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/3d17265a-3dfb-45cb-aa9d-6c5a1a1f090e)
+![Scherm­afbeelding 2024-06-14 om 10 33 44](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/fdf6acbd-a99f-4adf-b00f-59f54da39ae2)
+
+
+
 
 **Feedback van Danny** over het inloggen/aanmelden scherm was dat hij vroeg: "Waarom heb je een afbeelding als achtergrond?" Ik wilde het mezelf gemakkelijk maken, maar dit bleek niet toegankelijk te zijn voor screenreaders, die de afbeelding moeten kunnen voorlezen. Ook maakte het gebruik van een achtergrondafbeelding het lastiger om het scherm responsief te maken.
 
-Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar grid. Met flexbox positioneerde ik de afbeelding over 50% van de section waarin hij stond, waardoor de tekst en het formulier in de overige 50% terechtkwamen. Maar, bij het schalen van het scherm overlapte de afbeelding soms de tekst en vulde de tekst niet het hele vlak. Door gebruik te maken van grid, werd de responsiviteit automatisch beter. Hier is een voorbeeld van de code...
+![Scherm­afbeelding 2024-06-14 om 10 39 32](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/15d492de-fe59-4766-b8fe-db82ead6c3e6)
+`Eindresultaat loginin scherm`
+
+Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar grid. Met flexbox positioneerde ik de afbeelding als background-img over 50% van de section waarin hij stond, waardoor de tekst en het formulier in de overige 50% terechtkwamen. Maar, bij het schalen van het scherm overlapte de afbeelding soms de tekst en vulde de tekst niet het hele vlak. Door gebruik te maken van grid, werd de responsiviteit automatisch beter. Hier is een voorbeeld van de code...
+
+**Flexbox code (oud)**
+`.loginForm{
+    background-image: url("../images/girlwithart.jpeg");
+    background-color: var(--peach);
+    background-size: 50%;
+    background-position: right center; 
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin: 4.5rem;
+    padding: 3rem 4.5rem 4.5rem 4.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem; 
+    border-radius: 50px;
+    max-height: calc(100vh - 14.3rem);`
+    
+}
+/* form */
+.loginForm form{
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 50%;
+    padding-right: 4.5rem;
+}``
+
+
+
+**Login form met grid** <br>
+`
+.loginForm{
+    position: relative;
+    margin: 2.5rem;
+    background-color: var(--peachLight);
+    height: 81vh;
+    border-radius: 3rem;
+
+    display: grid;
+    grid-template-rows: auto auto auto auto 1fr;
+    grid-template-columns: auto 55%;
+    gap: 1rem;
+}`
+
+`
+.loginForm > img {
+    grid-column-start: 2;
+    grid-row-start: 1;
+    grid-row-end: 6; 
+ 
+    height: inherit;
+    width: 100%;
+    object-fit: cover;
+
+    border-radius: 0 3rem 3rem 0;
+}`
+
+
 
 ## ~ Feedbacksessie 4 ~
 
