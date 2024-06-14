@@ -550,6 +550,9 @@ transition-delay: 300ms;
 ## Hulpvragen
 *Hoe kan ik het beste de responsive nav menu laten openklappen vanuit de linkerkant.
 
+## Opbrengst feedback:
+hulp ontvangen van Jeffrey bij het maken van een responsive navigatie menu
+
 ***
 
 
@@ -868,8 +871,32 @@ Als volgende stap heb ik ook een 'show map' button met een icoon aangemaakt en t
   });
 ```
 
+***
+
+# E. Samen ontwerpen
+
+Tijdens het werken in de lessen en op school heb ik ook hulp aangeboden aan Tessa met het helpen van het opzetten van een grid. Ik heb samen met haar problemen opgelost en haar geholpen het werkend te krijgen. Naast dat ben ik ook begonnen met het maken van de progress bars voor op de vragen pages die Tessa aan het opmaken was. 
+
+<img width="1080" alt="Screenshot 2024-06-14 at 02 22 31" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/38166ab4-b830-4674-a941-728d078455da">
+
+Verder heb ik ook meegekeken hoe Tessa deze vragen pages responsive kon maken. 
 
 
+## Feedback vragen
+* Zijn er nog aanpassingen die ik moet maken?
+
+## Hulpvragen
+* Hulp nodig bij het filter proces (Hoe kan de gebruiker filters gebruiken en hoe kan de gebruiker ze weer weghalen?)
+
+## Opbrengst feedback:
+*
+
+
+***
+
+# WEEK 8
+
+In deze week zijn wij als team hard gaan werken om ons website af te krijgen en de belangrijkste functies te laten werken. Wij vaak samen afgesproken om feedback te geven, om samen problemen op te lossen en onderdelen af te maken. 
 
 
 
@@ -888,7 +915,7 @@ Als volgende stap heb ik ook een 'show map' button met een icoon aangemaakt en t
 
 # D. Evalueren
 
-
+# E. Samen ontwerpen
 
 
 
