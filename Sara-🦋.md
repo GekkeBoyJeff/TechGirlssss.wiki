@@ -1359,20 +1359,41 @@ Vervolgens heb ik de banner op de homepage aangepast en heb ik de grid-styling a
 
 <img width="1440" alt="Screenshot 2024-06-14 at 10 50 05" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/35a5e955-b61e-4a27-87c9-2476bd3e2e78">
 
+Als volgende onderdeel heb ik ook een profiel img en login button toegevoegd aan de navigatie. Ik heb met hulp van ChatGPT het werkend gekregen dat wanneer je nog niet ben ingelogd alleen een log in button krijgt te zien en dat wanneer je bent ingelogd dat je een profiel img kan zien met daarnaast een logout button. 
 
+```
+<li>
+        <a href="/profile">
+          <img class="profile-icon" src="images/memoji.png" alt="Your profile picture">
+        </a>
+      </li>
+      <li>
+        <form action="/logout" method="post">
+          <button class="logout-button" type="submit">Logout</button>
+        </form>
+      </li>
+      <% } else { %>
+      <li class="button-login"><a href="/login">Login</a></li>
+      <% } %>
+    </ul> 
 
+```
 
+Dit zorgt ervoor  dat <% if (user) { %> ... <% } %> controleert of de gebruiker is ingelogd en als de gebruiker is ingelogd, wordt de profiel img en logout knop weergeven. En als dat niet zo is, staat de login button in de navigatie.
 
+<img width="1438" alt="Screenshot 2024-06-14 at 10 59 42" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/aa5bde8e-03bf-4743-93d3-fcb78c871052">
 
-# B. Verbeelden en conceptualiseren
+<img width="1440" alt="Screenshot 2024-06-14 at 10 59 58" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/ca6f4d0a-0b53-4451-8638-0da53e389384">
 
+Als ik nog tijd over had, had ik ervoor gezorgd dat de logout functie binnen de profiel staat, dat wanneer je erover heen hovert dat je deze functie krijgt te zien. 
 
-# C. Prototypen en uitwerken
+# E. Samen ontwerpen 
+
+Om nog een extra functie werkend te krijgen voordat we het zouden inleveren, hebben Tessa en ik onderzoek gedaan naar het implementeren van een "add to wishlist" functie op onze site. Het idee was dat gebruikers, wanneer ze op een hartjes knop drukken bij een event, dit event zouden kunnen toevoegen aan hun profielpagina. We hebben eerst gezocht naar bestaande libraries die deze functionaliteit konden bieden, maar konden geen geschikte vinden. Daarna hebben we samen met ChatGPT verschillende aanpassingen geprobeerd, maar dit leidde tot problemen zoals onjuiste posities van de image cards. Naast dat was er ook nog een backend gedeelte nodig om dit mogelijk te maken, maar Jeffrey had het al druk met het oproepen van de data en het tonen ervan op de events & workshops pagina. Hierdoor hadden we helaas niet genoeg tijd over om alles volledig werkend te krijgen voor de deadline.
 
 
 # D. Evalueren
 
-# E. Samen ontwerpen
 
 
 
