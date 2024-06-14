@@ -1,5 +1,9 @@
 # Inleiding
 
+In de beginfase van project Tech hebben we ons gericht op zowel het maken van de achterkant als de voorkant van onze website. We begonnen met het gezamenlijk maken en bespreken van opdrachten tijdens de eerste lessen. Daarna hebben we ons team verdeeld: de ene helft werkte aan de technische logica en functionaliteit van de website, terwijl de andere helft zich richtte op het ontwerp en de gebruikerservaring.
+
+Ik heb mijn bijdrage aan dit project gedocumenteerd in mijn wiki, waarin ik beschrijf hoe ik mijn vaardigheden heb ingezet. Daarnaast laat ik zien hoe we als team hebben samengewerkt om onze ideeën werkelijkheid te maken.
+
 # WEEK 4
 
 Deze week heb ik samen met mijn teamleden gebrainstormd over het concept dat we willen uitwerken. In de voorgaande lessen hebben we besloten om ons te richten op kunst, een richting die ons allemaal aanspreekt. We hebben echter nog niet precies bepaald hoe we gebruikers willen matchen en welke functionaliteiten onze website moet bevatten.
@@ -1338,8 +1342,7 @@ We waren hier erg blij mee, omdat dit onze eerste keer was dat we zoiets deden e
 
 ***
 
-# E. Samen ontwerpen &  
-# D. Evalueren
+# E. Samen ontwerpen &  D. Evalueren
 
 ## **LAATSTE FINISHING TOUCHES**
 
