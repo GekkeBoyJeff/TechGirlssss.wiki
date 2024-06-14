@@ -1,4 +1,4 @@
-# joe 
+# Documentatie project Tech - Groep 5 - Tessa Heijnen
 
 # WEEK 4
 
@@ -243,7 +243,7 @@ Verder heb ik ook **"cards"** gemaakt die op **verschillende plekken op de websi
 ![Scherm­afbeelding 2024-06-14 om 10 39 32](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/15d492de-fe59-4766-b8fe-db82ead6c3e6)
 `Eindresultaat loginin scherm`
 
-Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar grid. Met flexbox positioneerde ik de afbeelding als background-img over 50% van de section waarin hij stond, waardoor de tekst en het formulier in de overige 50% terechtkwamen. Maar, bij het schalen van het scherm overlapte de afbeelding soms de tekst en vulde de tekst niet het hele vlak. Door gebruik te maken van grid, werd de responsiviteit automatisch beter. Hier is een voorbeeld van de code...
+Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar grid. Met flexbox positioneerde ik de afbeelding als background-img over 50% van de section waarin hij stond, waardoor de tekst en het formulier in de overige 50% terechtkwamen. Maar, bij het schalen van het scherm overlapte de afbeelding soms de tekst en vulde de tekst niet het hele vlak. Door gebruik te maken van grid, werd de responsiviteit automatisch beter. Hier is een voorbeeld van de code met flexbox en grid. 
 
 **Flexbox code (oud)**
 `.loginForm{
@@ -261,16 +261,17 @@ Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar
     border-radius: 50px;
     max-height: calc(100vh - 14.3rem);`
     
-}
+}`
+
 /* form */
-.loginForm form{
+`.loginForm form{
     margin: 2rem 0;
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
     width: 50%;
     padding-right: 4.5rem;
-}``
+}`
 
 
 
@@ -303,6 +304,31 @@ Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar
 }`
 
 
+**Toggle Password Visibility**
+Ook heb ik nog een functie gemaakt waarmee de gebruiker zijn/haar wachtwoord kan zien of juist niet. 
+Daar voor heb ik deze tutorial gevolgd, https://www.codingnepalweb.com/password-show-hide-toggle-javascript/ <br>
+
+* ![Scherm­afbeelding 2024-06-14 om 11 09 10](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/7512ab00-5798-4a4f-a733-b6f7c97537cb)
+
+* Ik heb dus eerst de het oogje op de juiste plek gezet met css:
+![Scherm­afbeelding 2024-06-14 om 11 07 01](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/bf41c41d-0ef9-4c62-aab4-e5516cf7a1a0)
+
+* en vervolgens heb ik js toegevoegd waarbij ik dus eigenlijk...
+1. De knop, het wachtwoordveld, en het oogicoon worden opgezocht in de HTML. <br>
+2. Twee oogiconen worden klaargezet: een voor een gesloten oog en een voor een open oog. <br>
+3. Standaard staat het oog op gesloten. <br>
+4. Als je op de knop klikt, zorgt de code ervoor dat het wachtwoordveld wisselt tussen 'verborgen' en 'zichtbaar'. <br>
+5. Het oogicoon verandert ook, afhankelijk van of het wachtwoord zichtbaar is of niet. <br>
+Hierdoor kunnen gebruikers hun wachtwoord zien of verbergen door op het oogicoon te klikken. <br>
+ 
+![Scherm­afbeelding 2024-06-14 om 11 09 10](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/0852761e-738a-4e63-b1de-8b095736fcca)
+
+
+* Resultaat:
+![Scherm­afbeelding 2024-06-14 om 10 59 13](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/0274377a-f9f6-4c68-a24b-23381bfb181b)
+![Scherm­afbeelding 2024-06-14 om 10 59 19](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/da631d2a-153d-47ee-b602-835346b5e93b)
+
+We hebben alleen deze functionaliteit uit het formulier gehaald omdat anders de knop van het oogje ervoor zorgde dat het formulier niet verstuurd kon worden. 
 
 ## ~ Feedbacksessie 4 ~
 
@@ -324,6 +350,74 @@ Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar
 * Jeffrey: al een idee welke parameters gebruikt kunnen worden voor filteren via url of anders toch data zo binnenhalen? Want dan weet ik hoe dat ongeveer moet en dat is iets waar ik dan naar wil kijken ?
 
 ## Week 8
+**Questions screens**
+Samen met Abby heb ik het hi-fi ontwerp van de schermen gemaakt (in Figma) waarin de gebruiker door enkele vragen gaat nadat hij/zij zich heeft geregistreerd. Deze vragen zijn bedoeld om persoonlijke aanbevelingen te kunnen doen voor workshops en evenementen. We hebben het ontwerp van eerdere pagina's overgenomen en toegepast op deze nieuwe pagina's. We hebben ook een animatie/video toegevoegd om de pagina's dynamischer te maken en minder saai, zonder dat het te druk wordt.
+
+![Scherm­afbeelding 2024-06-10 om 20 49 01](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/3584c996-619e-4931-a228-98ad54a27173)
+![Account aanmaken vragen _ intro](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/680bb6c2-c3e3-4faf-811f-bd030cb332d9)
+
+Ook hier heb ik de code van deze pagina’s geschreven. Ik had ze alleen in eerste instantie met een grid-systeem gemaakt omdat dit voor mij logischer leek, gezien de verschillende elementen die op specifieke plekken moesten staan. Sara heeft hiermee geholpen door een voorbeeld te maken. Dit heb ik uitgevoerd door dus een grid te maken van 3x3. En per element ze in de juist column/row in te delen. Zie onderstaande code: 
+![Image](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/0fb440ef-dcba-42a3-9d82-00b7626bb2dc)
+
+
+```
+.formStep2 form{
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto auto;
+    gap: 3rem;
+    height: 100%;
+    align-content: stretch;
+    align-items: start;
+}
+
+.formStep2 fieldset:nth-of-type(1){
+    grid-row: 1;
+    grid-column: 2;
+}
+
+.formStep2 fieldset:nth-of-type(2){
+    grid-row: 2;
+    grid-column: 2;
+}
+
+/*////// deze zelfde knop staat bij step0 maar die heeft niet die margin en like deze knop lijkt zo klein op dit scherm (step2) ///////*/
+.formStep2 button{
+    margin: 3rem 4rem;
+    align-self: self-end;
+
+    padding: 0.8rem 1.4rem;
+    border: 0.1rem var(--black) solid;
+    color: var(--white);
+    border-radius: 2rem;
+    background-color: var(--black);
+}
+
+.formStep2 button:nth-of-type(1){
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.formStep2 button:nth-of-type(2){
+    grid-column: 3;
+    grid-row: 3;
+}
+
+
+```
+
+
+Dit werkte goed op een desktop, maar bleek niet responsief te zijn op iPads en telefoons.  Daarom heb ik de grid-code verwijderd en vervangen door Flexbox: 
+
+
+![Scherm­afbeelding 2024-06-14
+![Scherm­afbeelding 2024-06-14 om 11 38 33](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/505d38ff-75f8-4b57-8760-efb37fc5e929)
+ om 11 38 19](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/f769c4f6-7087-4860-971d-4030b87283fc)
+
+![Scherm­afbeelding 2024-06-14 om 11 38 38](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/ad4fea52-7e26-4d52-84a5-992905837ab4)
+
+
 **Pagination toegevoegd:**
 Voor de implementatie van de pagination heb ik gebruik gemaakt van de List.js library. Ik koos ervoor om deze als script in te voegen omdat dit eenvoudiger was dan via npm installeren, en het snel integreren mogelijk maakte. <br>
 `<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>` <br> 
