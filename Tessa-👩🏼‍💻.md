@@ -38,15 +38,35 @@ Ik heb specifieke job stories opgesteld, die de verschillende belangen van onze 
 
 inleiding tekstje? deze week wireframes gemaakt + concept aangescherpt
 
-### Competenties blablabla waar aan je hebt gewerkt
-* tekst uitleg
+### B. Verbeelden en conceptualiseren:
+* Samengekomen met sara en Abby, om me-fi verder uit te werken, dit hebben we gedaan door eerst de sitemap die we hebben gemaakt, waarin dus staat welke pagina’s we willen gaan maken. Per pagina bepaald wat er allemaal op z’n pagina moet komen. 
 
-### Competenties blablabla waar aan je hebt gewerkt
-* tekst uitleg
+### D. Evalueren: 
+Na het bespreken van de me-fi schermen met Jeffrey, tijdens de feedbacksessie, en nog wat onderdelen getweekt te hebben zoals, ….aantekeningen voor de verbetering van de hi-fi schermen
 
-### Competenties blablabla waar aan je hebt gewerkt
-* tekst uitleg
+Aantekeningen: 
 
+- We hebben ontzettend veel leuke ideeën die we kunnen toevoegen aan ons concept als we tijd over hebben. We zullen ze wel al qua tekst, kopje of visueel verwerken op de website: je eigen event aanmaken, help pagina en je kunstintresses die je bij registratie hebt opgegeven toevoegen aan het account voor het geval dat er nog een social functie word gemaakt
+- Socials toevoegen aan homepagina, om gelijk een sfeer over te brengen
+- Events deze week of populair events of events op locatie, toevoegen aan homepagina. 
+- Basisinformatie aan de event cards toevoegen, tijd, locatie en prijs zodat gelijk de belangrijkste info word gecommuniceerd! geïnteresseerd? Klik door naar detailpagina event
+- Toevoegingen aan detailpagina: duur event, organisator, locatie laten uitklappen naar google maps. 
+- Events krijgen een like button, klik je hier op, dan wordt t event opgeslagen in je account. 
+- Light/dark modus + taal etc. Als secundaire navigatie: dunnere balk boven de oorspronkelijke header
+- Een aparte aanbevelingen pagina maken en homepagina laten aanpassen als je ingelogd bent. Want waarom anders het matching proces? Zodat we dus persoonlijke aanbevelingen kunnen doen op basis van het geen wat de gebruiker doorgegeven heeft. 
+
+- De knop, boek je spot (voor het event) iets uitbreiden zodat je gelijk voor meerdere personen kan boeken. 
+- Which artistic themes spark joy for you? -vraag weglaten, omdat we dit achteraf gezien niet echt kunnen combineren met de API en heeft waarschijnlijk geen meerwaarde voor het matchen van mensen
+
+In eerste zaten we er aan te denken om een Pinterest board te kunnen koppelen aan je account zodat op basis daarvan betere aanbevelingen gedaan konden worden. Maar uiteindelijk hebben we ervoor gekozen om de info van de events met een API in te laden, van EventBride! Dit omdat het linken van deze Pinterest afbeeldingen aan onze events erg moeilijk blijkt te zijn, vertel waarom moeilijk chatgpt
+
+### C. Prototypen en uitwerken: 
+
+* Stijlblad gemaakt op basis van het doelgroep onderzoek van Abby en sara! Fris fruitig jong etc 
+
+* En daarna hebben ik samen met Abby en sara de homepagina hi-fi uitgewerkt. Hiervoor hebben we gekozen omdat we allemaal dan al een duidelijk beeld hebben van wat de vibe van de website word en kunnen we dat dan gezamenlijk gelijk aanpakken als er toch nog willen aanpassen. Op deze manier maken we het voor onszelf eigenlijk makkelijker omdat we betreft de code de website gelijk kunnen namaken van de hi-fi en niet opeens gaandeweg tijdens het coderen besluiten om toch wat aanpassingen te doen omdat het er toch niet helemaal mooi uitziet of werkt. Wat dan alleen maar meer tijd had gekost. 
+
+Door eerst dit visueel uit te werken in plaats van tijdens het coderen dit op te bouwen en te bedenken, waardoor je continu aanpassingen moet doen en moet experimenteren met de code, scheelt dit een heleboel tijd, onduidelijkheid en latere aanpassingen.
 
 ## ~ Feedbacksessie 2 ~
 
@@ -54,8 +74,6 @@ inleiding tekstje? deze week wireframes gemaakt + concept aangescherpt
 * Sommige hastags/Keywoorden zijn niet helemaal passend (bijv, event in Amsterdam) want wij zijn meer opzoek naar keywoorden zoals Nature, Zen, happy etc.) Is het mogelijk om zulke dan aan te passen/ weglaten? <br/> 
 _"Ja, dat kan!"_
 * Programma kunnen we dan ook inladen toch? Want elk programma/agenda wordt op een andere manier weergegeven (of helemaal niet). Dat is dan toch gewoon een CSS kwestie? en wat als een event geen agenda data heeft?
-![VB_Agenda01](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/61a61353-49f1-4994-a740-7929bed56355) 
-![VB_Agenda02](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/493a2bc3-bac3-4555-a0f1-e105870b1f09)
 
 * Taal: Sommige detailpagina's zijn Nederlands, frans of engels. Kunnen we ook alleen de Nederlandse events tonen? <br/> 
 _"Ja, je kan ervoor kiezen om alleen Nederlandse events te fetchen. Je kiest er zelf voor welke data je ophaalt"_
@@ -74,8 +92,134 @@ _"Dat klopt, maar staat wel in de API, onder 'capacity'. Hierbij kan je zelf de 
 n.v.t.
 ***
 
-Wat heb ik deze week gedaan per competentie? Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+# WEEK 6
 
-Welke hulpvragen heb ik? Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+Mijn taak was het maken van event cards die op verschillende plekken op de website zouden komen. Die kaarten halen data op van onze API. Ik heb me verdiept in de Eventbrite API en extra tijd genomen om de basisstappen door te nemen en te begrijpen hoe API's werken.
 
-Welke feedbackvragen heb ik? Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+Samen met Jeffrey kwamen we erachter dat de Eventbrite API beperkt is in wat voor data het kan ophalen. Je kunt alleen evenementen per locatie, organisatie en datum ophalen. Voor ons concept zijn we opzoek naar specifieke data gerelateerd aan creativiteit en daarom zijn alle deze 3 niet handig hiervoor. 
+
+Na wat onderzoek hebben Jeffrey en ik gekeken naar alternatieven voor Eventbrite. Ik stelde voor om te kijken naar Tripadvisor, omdat zij ook een API hebben die eennuitgebreide documentatie heeft en het meest lijkt op Eventbride. Uiteindelijk vond ik zelf dat de Eventbrite API toch het beste bij ons oorspronkelijke idee paste om creatieve workshops en evenementen aan te bevelen. Dus bleef ik toch verder zoeken naar manieren om de API te gebruiken zonder specifiek te hoeven zoeken op locatie, datum of organisator.
+
+Tijdens mijn eigen onderzoek naar de Eventbrite API, vond ik een video waarin wordt uitgelegd hoe je de API kunt gebruiken zonder te hoeven zoeken op organisator etc. : (https://www.youtube.com/watch?v=GsLuV_Oc9h0). Ook als je wel alleen gebruik maakt van één van van deze drie dan moet je alsnog een ID hebben van bijvoorbeeld de organisator hebben. De video legde uit hoe je deze id's kunt vinden door de netwerktools in de browserinspectiemodus te gebruiken.
+![Scherm­afbeelding 2024-06-13 om 22 29 32](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/d90a50fe-badc-47d7-8fec-7115a6837dc6)
+
+Met deze kennis heb ik wat tests uitgevoerd. Ik heb een API-key aangevraagd en een willekeurige event-id opgenomen in mijn code om te kijken of ik succesvol data kon ophalen bij mijn eerste poging.
+
+Daarbij heb ik het voorbeeld van Berry gebruikt als basis: 
+![WhatsApp Image 2024-05-27 at 15 55 20](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/0802ad61-b3ad-4018-94b0-97962a53fdce)
+
+// // Stap 1 kijken of ik uberhaupt data kan ophalen met alleen een id<br/>
+`const eventId = "851326098277"; `
+`const token = "EB3KSDJJ4YD632DXNRJZ"; `
+
+`const url = `https://www.eventbriteapi.com/v3/events/${eventId}/?token=${token}`;`
+
+`async function fetchApi() { // functie async`
+    `try {`
+        `console.log("Fetchen van de API");`
+        `const response = await fetch(url); // Gebruik fetch om de API op te halen`
+        `const eventData = await response.json(); `
+
+        `console.log("Response ontvangen:", eventData);`
+
+        `console.log("Details van het evenement:");`
+        `console.log("Naam:", eventData.name.text);`
+        `console.log("Datum:", eventData.start.local);`
+        `console.log("Beschrijving:", eventData.description.text);`
+    `} `
+    `catch (error) {`
+        `console.error("Er is een fout opgetreden bij het ophalen van evenementdetails:", error);`
+    `}`
+`}`
+
+`fetchApi(); // Roep de functie aan om deze uit te voeren`
+
+![Scherm­afbeelding 2024-06-14 om 02 45 22](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/71a4333c-575a-4e37-9398-ed66e1749af5) _data uit de id (terminal)_
+
+Na deze wilde ik kijken of filteren ook mogelijk was:
+Stap 1. Ik heb 5 event-id's opgehaald van de Eventbrite website. <br/> 
+Stap 2. Voor elk van deze 5 event-id's heb ik de bijbehorende data opgehaald.<br/> 
+Stap 3. Elke event-id had een ander categorie-id. Door alle category-id's uit de opgehaalde data te halen, kon ik achterhalen waar elk categorie-id voor stond. <br/> 
+Stap 4. Bijvoorbeeld, ik nam categorie-id: 104 en zette deze in de code, waarna in de terminal verscheen dat categorie-id: 104 de naam 'Film, Media & Entertainment' had. Op deze manier kon ik ontdekken waar elk id in de opgehaalde data voor stond. Zie code hieronder. <br/> 
+
+`const categoryId = 104; // ID van de categorie waarover je informatie wilt opvragen` <br/> 
+`const token = "EB3KSDJJ4YD632DXNRJZ"; ` <br/> 
+
+`const url = `https://www.eventbriteapi.com/v3/categories/${categoryId}/?token=${token}`;` <br/> 
+
+`async function fetchCategoryInfo() {`
+    `try {`
+        `const response = await fetch(url);`
+        `const categoryData = await response.json();`
+        `console.log("Categorie informatie:", categoryData);`
+    `} catch (error) {`
+        `console.error("Er is een fout opgetreden bij het ophalen van categorie informatie:", error);`
+    `}`
+`}`
+
+`fetchCategoryInfo();`
+![Scherm­afbeelding 2024-06-14 om 02 50 24](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/973e6e2d-4b03-452a-a9ec-b6a6c9523bf5)
+_Terminal na uitvoeren code: wat is categorie 104?_
+
+Stap 5. Vervolgens heb ik gekeken of ik dezelfde 5 opgehaalde event-id's kon filteren op categorie 114 (muziek). Ik wist van tevoren dat slechts 1 van de 5 evenementen dit categorie-id had, wat handig was voor de controle achteraf. Ik heb hiervoor de volgende code geschreven:
+
+`const eventIds = ["851326098277", "883168269067", "746937649617", "911217826047", "848167119687"]; // de eerder opgehaalde event-id's`
+`const token = "EB3KSDJJ4YD632DXNRJZ"; `
+`const targetCategoryId = 114; // De category_id die je wilt filteren (kunst events)`
+
+`async function fetchApi() { `
+    `try {`
+        `for (let eventId of eventIds) { // Loop door elke event ID`
+            `const url = `https://www.eventbriteapi.com/v3/events/${eventId}/?token=${token}`;`
+            `console.log(`Fetchen van de API voor event ID: ${eventId}`);`
+            `const response = await fetch(url); `
+            `const eventData = await response.json(); `
+
+            `console.log(`Response ontvangen voor event ID: ${eventId}`);`
+
+            `// Check of het event de gewenste category_id heeft`
+            `if (eventData.category_id == targetCategoryId) {`
+                `console.log("Dit evenement behoort tot de kunst categorie:");`
+                `console.log("Naam:", eventData.name.text);`
+                `console.log("Datum:", eventData.start.local);`
+                `console.log("Beschrijving:", eventData.description.text);`
+                `console.log("---------------------------------------");`
+            `} else {`
+                `console.log(`Event ID: ${eventId} behoort niet tot de kunst categorie.`);`
+                `console.log("---------------------------------------");`
+            `}`
+        `}`
+    `} `
+    `catch (error) {`
+        `console.error("Er is een fout opgetreden bij het ophalen van evenementdetails:", error);`
+    `}`
+`}`
+
+`fetchApi(); `
+![Scherm­afbeelding 2024-06-14 om 02 54 15](https://github.com/GekkeBoyJeff/TechGirlssss/assets/120381944/2ec45b3a-6721-4244-b2d0-8210b9a302e3)
+_Terminal na de 'filter' code_
+
+Stap6: uiteindelijk heb ik geprobeerd om te filteren via de URL zoals uitgelegd in de les dat dit geen statisch data dan zou zijn maar altijd up to date. Ik heb aan chatgpt gevraagd welke parameters ik moest gebruiken in de URL maar dit werkte uiteraard niet omdat je de parameters/keywoorden moet gebruiken uit de documentatie van Eventbride, deze kon ik niet vinden. Conclusie: Dat is dus het handmatig opzoeken van event-id’s. Deze in een array stoppen en door de basis code halen waarin dus alle data die er te vinden is getoond word in de console.log en na het binnenhalen van alle events, via javascript code de filteren ipv via de URL. <br>
+
+const response = await fetch(`https://www.eventbriteapi.com/v3/events/search/?categories=${categoryId}&token=${token}`);
+
+## ~ Feedbacksessie 3 ~
+
+### Hulpvragen
+* Kunnen we ook zo fetchen? Dus binnenhalen en in lokale database stoppen en dan met js script filteren? 
+* Of moet je echt zeg maar die filter die je wilt doen in die URL zetten?
+
+### Feedbackvragen
+n.v.t.
+
+## Week 7
+
+
+
+
+
+
+
+
+
+
