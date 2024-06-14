@@ -216,9 +216,35 @@ n.v.t.
 
 ## Week 7
 
+Bij het maken van de **image slider** ben ik stap voor stap te werk gegaan. Eerst heb ik de slider opgezet zodat je er doorheen kon scrollen met je trackpad. Vervolgens heb ik gekeken naar het toevoegen van navigatieknoppen zodat je zowel met het trackpad als met de knoppen door de slider kon navigeren.
+
+In de eerste stap was het belangrijk om de <ul> met de lijstitems horizontaal uit te lijnen, 8rem vanaf de linker rand (zoals afgesproken marges). Bij het scrollen moesten de afbeeldingen niet meteen verdwijnen bij die 8rem, maar eerst door scrollen tot het einde van het scherm voordat ze uit het zicht verdwenen. Ik heb me hierbij laten inspireren door de slider op de Nike website, die we ook in Figma hadden uitgewerkt. Hoewel er genoeg voorbeelden op internet waren, werkte geen enkel voorbeeld precies zoals ik wilde. Daarom heb ik besloten om de code zoveel mogelijk zelf te schrijven om zo dicht mogelijk bij mijn visie te komen. Pas in de laatste week heb ik gekeken naar de Swiper.js library en nu heb ik spijt dat ik deze niet eerder heb gebruikt, omdat het er erg gaaf uitziet en waarschijnlijk veel moeite had bespaard.
+
+Deze week heb ik ook onderzocht hoe ik de **Instagram/Facebook API** van Meta kon gebruiken. Voorafgaand aan dit onderzoek heb ik de Embed functie van Instagram gebruikt, maar deze gaf de hele post weer zonder mogelijkheid tot aanpassing van de CSS, wat niet ideaal was. Ik heb ook gekeken naar gratis Instagram-widgets voor websites, maar die hadden beperkte aanpassingsmogelijkheden en abonnementen die maar een paar dagen duurden. Voorbeelden hiervan zijn:
+
+* [ElfSight](https://elfsight.com/blog/how-to-embed-instagram-feed-on-website/)
+* [Flockler](https://flockler.com/embed-instagram-feed-on-any-website)
+* [EmbedSocial](https://embedsocial.com/blog/embed-instagram-feed-for-free/)
+* [Juicer](https://www.juicer.io/blog/embed-instagram-feed-on-website)
+
+Voor de Facebook en Instagram API heb ik de documentatie doorgenomen, maar ik vond het lastig om deze werkend te krijgen en heb daarom besloten er minder tijd aan te besteden, aangezien sociale media geen groot onderdeel uitmaakt van ons concept:
+
+[Facebook/Instagram oEmbed documentatie](https://developers.facebook.com/docs/instagram/oembed/)
+Verder heb ik ook "cards" gemaakt die op verschillende plekken op de website op verschillende manieren worden weergegeven. Om herhaling van code te minimaliseren, heb ik extra klassen toegevoegd aan de impressie slider, categorieën slider, "recommended for you" en de grid op de overzichtspagina. Hierdoor kon ik dezelfde stijl behouden voor de cards en hun elementen, maar als iets er anders uit moest zien, kon ik de standaard code voor die sectie overschrijven.
+
+**Feedback van Danny** over het inloggen/aanmelden scherm was dat hij vroeg: "Waarom heb je een afbeelding als achtergrond?" Ik wilde het mezelf gemakkelijk maken, maar dit bleek niet toegankelijk te zijn voor screenreaders, die de afbeelding moeten kunnen voorlezen. Ook maakte het gebruik van een achtergrondafbeelding het lastiger om het scherm responsief te maken.
+
+Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar grid. Met flexbox positioneerde ik de afbeelding over 50% van de section waarin hij stond, waardoor de tekst en het formulier in de overige 50% terechtkwamen. Maar, bij het schalen van het scherm overlapte de afbeelding soms de tekst en vulde de tekst niet het hele vlak. Door gebruik te maken van grid, werd de responsiviteit automatisch beter. Hier is een voorbeeld van de code...
+
 
 ## Week 8
+**Pagination toegevoegd:**
+Voor de implementatie van de pagination heb ik gebruik gemaakt van de List.js library. Ik koos ervoor om deze als script in te voegen omdat dit eenvoudiger was dan via npm installeren, en het snel integreren mogelijk maakte. We hadden al een ontwerp voor pagina's zoals de profielpagina, waar meerdere evenementen in een wishlist kunnen worden opgeslagen, of de overzichtspagina met meerdere suggesties. Hoewel we geen van beide pagina's volledig hebben kunnen uitwerken, heb ik toch de pagination toegepast. Ik paste de standaardcode aan met behulp van de documentatie van List.js, waarbij ik links toevoegde voor paginering en de <ul> waarin de detailcards stonden juist benoemde, inclusief een extra container. Daarnaast heb ik de standaard CSS van de library vervangen door mijn eigen stijl, voornamelijk voor de stijl van de paginatieknoppen.
 
+**Dynamisch data detailpagina invoeren**
+Tot slot heeft Jeffrey data beschikbaar gemaakt door middel van het fetchen. Deze data heb ik gebruikt om specifieke eigenschappen van het evenement te checken, d.m.v de concole log. En eventueel wanneer nodig gekeken of er meerdere attributen nodig waren. Zoals bij het de datum was er naast het start attribuut ook nog ‘local’ nodig. En vervolg met specificEvent. Toevoegen aan de html om zodoende de inhoud dynamisch op elke detailpagina weertegeven
+
+Wat ik heb gedaan met de code om tot de "duration" te komen, is het berekenen van de tijdsduur tussen het begin en eind van het evenement. Dit heb ik gedaan door eerst de start- en eindtijd van het evenement op te halen uit de ontvangen data. Vervolgens heb ik het verschil in milliseconden berekend tussen deze twee tijdstippen. Daarna heb ik dit verschil omgezet naar minuten en vervolgens naar uren en minuten zodat het weergegeven kon worden als "uren en minuten" in de HTML van de pagina.
 
 
 
