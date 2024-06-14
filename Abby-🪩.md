@@ -426,13 +426,13 @@ Mijn code om de 'wishlist' en 'upcoming events' te laten verdwijnen en verschijn
 Het verdwijnen en verschijnen heb ik gedaan door een class .hidden toe te voegen en af laten halen op 'click' met JavaScript en paste hetzelfde toe voor de microinteractie met een class op de <svg>'s. Toen de microinteractie niet werkte besefte ik mij dat ik de class op de path van de <svg> moet zetten en in JavaScript wel ForEach moet gebruiken. Beetje voor de hand liggend, maar zag mijn fout niet meer door het lange kijken naar code. Chat GPT hielp me de JS fout toch te herkennen. 
 <img width="1840" alt="Screenshot Switchbuttons before path" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/85036a68-7db5-4c24-8cd8-dc80a3ebe172">
 
-
 Bron ChatGPT: https://chatgpt.com/share/f122abc6-d735-4f1e-af98-76150d42548e
 
 **De code met ForEach**
-<img width="800" alt="Screenshot Microinteraction fixed ForEach" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/3bb66cb5-c460-4681-8f04-618cbdd838fe">
+<img width="1840" alt="Screenshot Switchbuttons ForEach" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/844eb1f0-f745-4b92-9ed1-e2dd08e1d09c">
 
 Nadat dit werkte heb ik nog de lijn onder de button toegevoegd, wederom met verdwijnen en verschijnen op dezelfde manier.
+<img width="800" alt="Screenshot Microinteraction fixed ForEach" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/3bb66cb5-c460-4681-8f04-618cbdd838fe">
 
 Switch buttons niet werkend(voordat ik ForEach gebruikte)
 <img width="400" alt="Screenshot Switchbuttons before" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/26eed46a-34ab-4689-bcd1-de6110826517">
@@ -442,8 +442,109 @@ Switch buttons werkend(met ForEach)
 
 #### Lay-out van detailCards in 'upcoming events'
 
-Voor de 'upcoming events' weergave had ik een andere lay-out van de included detailCards bedacht. Hier mijn code hiervoor:
+Voor de 'upcoming events' weergave had ik een andere lay-out van de included detailCards bedacht. Hier mijn Hi-Fi Figma uitwerking hiervan:
+![Account](https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/1d894053-cbfd-4a60-99a4-883970f87f2c)
 
+#### Layout met extra buttons
+
+Allereerst had ik extra buttons bedacht waarmee de gebruiker snel naar de gedetailleerde info van het event kan navigeren en zich makkelijk met één klik kan afmelden voor een event. Deze moeten alleen zichtbaar worden als er op de 'switch button' 'upcoming events' wordt geklikt en alleen op die pagina/dat stuk van de website en niet de hele website. Daarom wilde ik een article toevoegen op de pagina ipv deze standaard bij de detail cards te zetten met een display: none; die getoggeled wordt. Ik heb hierbij een beetje hulp gehad van ChatGPT: https://chatgpt.com/share/cd316894-a29f-4884-8ce8-1c6e76934eaf
+
+Ik heb het article met de buttons eerst in HTML toegevoegd om ze te kunnen stijlen
+<img width="800" alt="Screenshot Profile added buttons" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/0d034e5e-83ed-4c1d-b3a1-0d587d32a475">
+
+En daarna via JS laten toevoegen on 'click'.
+<img width="800" alt="Screenshot Upcoming events article JS" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/cf189a3d-4bfb-4e9a-853d-1718c648a16d">
+
+Zie hier dat het article wordt toegevoegd als je op de 'switch button' klikt
+<img width="800" alt="Screenshot Profile add article buttons EX" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/6ce8a240-e89d-4497-8a38-6714a573fb59">
+
+En deze weer laten verdwijnen met article.remove als er weer op de andere 'switch button' 'wishlist' wordt geklikt.
+<img width="800" alt="Screenshot Upcoming events add section and remove" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/a533e366-45fe-4ee8-86e5-82825c3da9d7">
+
+#### Layout met extra <section>
+
+Voor het makkelijk veranderen van de lay-out heb ik een section als container om de tekst van de detail card gezet, om hiervan één apart flexbox item te kunnen maken binnenin de flexbox container a waarin deze al staat. Iets wat goed werkt, maar de originele detailCard aanpast over de hele website. Ik moest dus iets bedenken waarbij er een nieuwe section werd toegevoegd met dezelfde inhoud als de 'switch button' 'upcoming events' werd geklikt.
+
+**<section> om HTML in originele detailCard**
+<img width="722" alt="Screenshot HTML Section for layout" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/a357d6ab-fe90-4b23-a1a6-56030578f53f">
+
+**CSS layout en styling van deze <section>**
+<img width="767" alt="Screenshot Upcoming events cards lay-out" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/e407ed50-07a4-4a2f-8f57-c9af3ef8c746">
+
+#### Verdwijnen <h3> en <p>'s en toevoegen <section> on 'click'
+
+Ik kon het toevoegen van het article met buttons hier ook toepassen, maar met de section en de originele alleen nog laten verdwijnen. Dit heb ik gedaan door op 'click' de tekst uit de originele card te laten verdwijnen met een class op hun container a .addSection > h3, .addSection > p met display: none; en tegelijkertijd een nieuwe section, met dezelfde inhoud, toe te laten voegen op dezelfde plek. Visueel verandert er dus niks maar aan de achterkant toch een heleboel.
+
+**Verdwijnen <h3> en <p>'s met class**
+<img width="800" alt="Screenshot Upcoming events remove h and   p" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/932b5cc3-1b6c-4d93-904a-ffc182db34ae">
+
+**Toevoegen <section> on 'click'**
+<img width="800" alt="Screenshot Upcoming events add section" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/5b05cac2-e8fe-44ce-9eca-f8c844685b2c">
+
+En dit allemaal weer terug te draaien, ofwel 'section.remove' wanneer er weer op de andere 'switch button' 'wishlist' wordt geklikt.
+<img width="800" alt="Screenshot Upcoming events add section and remove" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/a533e366-45fe-4ee8-86e5-82825c3da9d7">
+
+#### Responsive profile page
+
+Als laatste heb ik de profiel pagina responsive gemaakt. Met de vele aanpassingen die ik heb gedaan was dit behoorlijk veel werk, omdat twee @media queries, één voor klein scherm formaat (max-width: 390px) en één voor er tussenin (max-width: 1400px), niet genoeg was om het mooi te maken. Ik heb daarom ook een derde @media query toegevoegd met (min-width: 768px) and (max-width: 1400px). 
+
+**Profile bio responsive code**
+<img width="765" alt="Screenshot Profile responsive" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/797b2ed9-dd09-4f62-8cd9-64547336842d">
+
+**Wishlist cards responsive code**
+<img width="800" alt="Screenshot Wishlisht cards responsive" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/7ed87662-8ba1-46de-94aa-3c5d6411a2a1">
+
+**Upcoming cards responsive code**
+<img width="1840" alt="Screenshot Upcoming events cards responsive" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/61a704c0-9a9f-4cd5-a19c-1b29eb972027">
+<img width="1840" alt="Screenshot Upcoming events cards responsive 2" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/38b67e2e-3150-4fb5-8e93-976f65d7e417">
+
+**Het responsive eindresultaat**
+
+**(max-width: 390px)**
+<img width="869" alt="Screenshot Screenshot Upcoming events cards responsive 768px EX" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/23081d32-0856-484d-a2b4-c0031729ed9b">
+
+**(min-width: 768px) and (max-width: 1400px)**
+<img width="1493" alt="Screenshot Screenshot Upcoming events cards responsive 768px - 1400px EX" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/41c6efa6-989e-4154-9b72-7fc2d8d8ad73">
+
+**(max-width: 1400px)**
+<img width="1840" alt="Screenshot Upcoming events cards responsive 1400px EX" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/39f03fa5-8b67-4bcb-9b46-50f7dd3905c2">
+
+### D. Evalueren
+
+## Feedbackvragen
+
+* Responsive in één @media tag of per onderdeel een media tag voor goede ordening?
+
+* CSS even ordenen en gelijkstromen?
+
+* Meerdere css files?
+
+## Hulpvragen
+
+## Opbrengst van de feedback
+
+* Per onderdeel/component @media tag onderaan de code daarvan zetten voor overzicht en logische ordening
+
+# 🔥 WEEK 8
+
+## Verslag
+
+Met overzicht van wat ik heb onderzocht of geëxperimenteerd:
+
+### A. Oriënteren en begrijpen
+
+* In de laatste week wilde ik nog graag wat onderzoek doen naar een drag and drop functie en ik heb dit gecombineerd met de library dropzone JS(kwam Tessa tegen). Ik ben het hele stappen proces op de website langs gegaan en heb dropzone geïnstalleerd via de terminal. Ik wilde graag hun aangeleverde CSS bestand gebruiken voor de opmaak en deze aanpassen naar mijn wensen voor de styling. Deze was 'optional' en kon ik niet vinden na het installeren, waardoor ik uiteindelijk maar dropzone heb gebruikt dmv de <script> en <style> tags.
+
+<img width="1604" alt="Dropzone" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/3dad70eb-92b7-4add-b7d6-f483364fea71">
+
+<img width="1840" alt="Screenshot Install " src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/121155006/358f89bf-2f13-4d2b-a4d7-d8a071467894">
+
+
+### B. Verbeelden en conceptualiseren
+
+### C. Prototypen en uitwerken
+
+en heb uiteindelijk een drag en drop field kunnen maken van de profile image, zodat gebruikers een eigen profiel foto kunnen toevoegen. 
 
 ### D. Evalueren
 
