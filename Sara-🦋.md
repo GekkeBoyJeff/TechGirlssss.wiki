@@ -74,6 +74,8 @@ Het is belangrijk dat we duidelijk vaststellen welke essentiële functies we wil
 
 # WEEK 5
 
+Deze week zijn wij verder gegaan met het uitwerken van ons concept.
+
 ## A. Oriënteren en begrijpen
 *
 
@@ -467,7 +469,6 @@ Ik gaf de header een display flex en centreerde de items met align-items: center
 Ik had een class "hidden" toegevoegd aan de dropdown, zodat deze standaard niet zichtbaar is met visibility: hidden en opacity: 0. De dropdown wordt weer zichtbaar wanneer de gebruiker eroverheen hovert.
 
 
-
 /* Hidden state */
 ``
 .hidden {
@@ -574,22 +575,22 @@ Zoiets wilde ik zelf ook toepassen, maar ik wist nog niet precies hoe.
 
 # B. Verbeelden en conceptualiseren
 
-Ik ben zelf eerst begonnen met het maken van een responsive menu door de menu items onder elkaar te plaatsen. 
+Ik begon met het maken van een responsive menu door de menu-items onder elkaar te plaatsen.
 
 <img width="382" alt="Screenshot 2024-06-05 at 14 28 21" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/fb6fa8fc-b56c-4548-ab02-600fbbf7791f">
 
-Ik heb vervolgens hulp gevraagd aan Jeffrey, want ik liep vast met de opbouw van zo'n responsive navigatie. Hij heeft voor mij een voorbeeld opzetje gemaakt in Codepen met een aantal list items om te laten zien hoe het zou moeten werken. Hierdoor begreep ik het veel beter en kon ik dit toepassen.
+Ik vroeg hulp aan Jeffrey, omdat ik vastliep met de opbouw van een responsive navigatie. Hij maakte een voorbeeldopzet in Codepen met een aantal list items om te laten zien hoe het zou moeten werken. Hierdoor begreep ik het beter en kon ik het toepassen.
 
-https://codepen.io/FGamerNL/pen/GRaEJaY 
+[Voorbeeld opzet in Codepen](https://codepen.io/FGamerNL/pen/GRaEJaY)
 
 
 # C. Prototypen en uitwerken
 
-Zo ben ik bezig geweest met het maken van de responsive nav. Het lukte om de menu van de linkerkant open te laten klappen wanneer ik op de hamburger menu klikte. Het enige wat ik nog wou toepassen was een kruis icoon om de menu weer dicht te laten klappen, het logo ook boven de list items te postioneren en dat de dropdown werkt binnen de responsive navigatie. Ook hadden de list items heel veel spacing. Ik probeerde dit te fixen door te kijken naar de padding of margin of de gap die gebruikt was. Heel veel dingen werkte niet en ik zat hier lang mee te worstelen. Ik heb vervolgens gekeken in de inspector en proberen code aan te passen en te verwijderen. Ik heb vervolgens het kunnen fixen met align items en ze iets meer naar boven te plaatsen met margin-top. 
+Ik werkte verder aan het responsive navigatiemenu. Het lukte om het menu vanaf de linkerkant te laten uitklappen wanneer ik op het hamburger menu klikte. Ik wilde nog een kruisicoon toevoegen om het menu weer dicht te klappen, het logo boven de list items positioneren en de dropdown laten werken binnen de responsive navigatie. De list items hadden veel spacing. Ik probeerde dit op te lossen door naar de padding, margin en gap te kijken. Dit werkte niet goed, en ik worstelde hier lang mee. Uiteindelijk fixte ik het door in de inspector code aan te passen en te verwijderen, en de items iets meer naar boven te plaatsen met margin-top.
 
-Daarna heb ik nog geprobeerd om het logo in de responsive uitklapbare menu boven de list items te postioneren en de dropdown elements laten uitklappen wanneer je op het icoon drukt. Ik heb hiervoor hulp gevraagd aan Danny en Ivo omdat ik hier mee vast liep. Danny gaf mij een aantal oplossingen die ik kon gebruiken alleen moest ik zelf dan even kijken hoe ik dit kon gebruiken. je kan namelijk de elements weghalen met display none en ze weer activeren met display block. Alleen was dan het probleem dat ik ze dan niet kan laten animeren. 
+Daarna probeerde ik het logo in de responsive uitklapbare menu boven de list items te positioneren en de dropdown-items uit te klappen wanneer je op het icoon drukt. Hiervoor vroeg ik hulp aan Danny en Ivo. Danny gaf een aantal oplossingen die ik kon gebruiken, maar ik moest zelf kijken hoe ik deze kon implementeren. Je kunt elementen verbergen met display: none en weer zichtbaar maken met display: block. Het probleem was dat ik ze dan niet kon animeren.
 
-Ik heb er vervolgens toch voor gekozen om de dropdown menu dan op display none te zetten en een extra class in CSS te zetten met een display block, zodat ik de items weer tevoorschijn kan halen. Via ChatGPT heb ik JS code gekregen om dit werkend te krijgen. 
+Uiteindelijk koos ik ervoor om de dropdown-menu's op display: none te zetten en een extra class in CSS met display: block, zodat ik de items weer tevoorschijn kon halen. Via ChatGPT kreeg ik JavaScript code om dit werkend te krijgen: 
 
   /* Dropdown phone */
 ```
@@ -604,10 +605,9 @@ Ik heb er vervolgens toch voor gekozen om de dropdown menu dan op display none t
       });
     });
 ```
+Dit werkte prima en ik was tevreden met het resultaat.
 
-Dit werkte prima en ik was tevreden met het resultaat. 
-
-Het probleem waar ik nu mee vast liep was het close icoon en het logo. Ik heb tijdens dit proces om het te fixen gekeken naar andere websites die ook dezelfde uitklapbare menu hebben. Ik zag vaker dat er gebruik werd gemaakt van een overlay die dan de rest van de content minder laat opvallen wanneer deze menu is uitgeklapt op kleiner formaat. Ook hadden ze gebruik gemaakt van een extra mobile overlay stukje om daar nog andere elementen in te plaatsen zoals een logo. Voor meer duidelijkheid heb ik Chat GPT gevraagd om tips hiervoor te geven. Die gaf mij dus als tip om een mobile header class toe te voegen waar je een extra logo in zet en een close icoon. Dit is erg handig want hierdoor kon ik deze twee elementen beter postioneren. 
+Het probleem waar ik nu mee vastliep was het close-icoon en het logo. Ik keek naar andere websites met dezelfde uitklapbare menu's. Vaak gebruikten ze een overlay die de rest van de content minder opvallend maakt wanneer het menu is uitgeklapt op kleiner formaat. Ze gebruikten ook een extra mobile overlay om andere elementen zoals een logo in te plaatsen. Voor meer duidelijkheid vroeg ik ChatGPT om tips. Hij gaf de tip om een mobile header class toe te voegen met een extra logo en een close-icoon. Dit was handig omdat ik hierdoor deze twee elementen beter kon positioneren.
 
 ```
 <div class="page-overlay"></div>
@@ -673,7 +673,7 @@ document.addEventListener('DOMContentLoaded', function() {
     overlay.addEventListener('click', closeMenu);
 ```
 
-Tot slot wou ik nog dat het menu niet alleen smooth open gaat maar ook met een smooth transition dicht kan gaan. Dit heb ik kunnen fixen met deze CSS code:
+Tot slot wilde ik ervoor zorgen dat het menu niet alleen soepel opent, maar ook met een vloeiende overgang kan sluiten. Ik heb dit opgelost met de volgende CSS-code:
 
 ``
 }
@@ -690,7 +690,10 @@ transition: transform 0.3s ease-in-out;
 
 ## **ZOEKBALK EN FILTERS**
 
-Als volgende onderdeel ben ik bezig geweest met de zoekbalk en de filters. Voor de zoekbalk heb ik meerdere websites bezocht voor inspiratie maar ook voor voorbeeld code. Het is een simpel maar grote zoekbalk met een search icon in de zoekbalk. Het creëren en het stylen van de zoekbalk was niet lastig en ging best soepel. Het enige wat vervelend was, was het plaatsen van een icoon in de zoekbalk. De ene keer zat het er wel goed in maar werkte de zoekbalk niet meer en wanneer die buiten de input stond was de icoon raar gepositioneerd. Ik heb het kunnen fixen door het icoon in de form te plaatsen. Ik moest het natuurlijk wel een position absolute geven zodat het op de zoekbalk kwam te staan. Verder heb ik nog naar wat tips gekeken online om de search bar nog beter te maken. Zo heb ik het search suggestions gegeven zodat er een aantal resultaten te zien (heb voorbeelden gebruikt omdat we nog niet bezig waren met de data) zijn wanneer de gebruiker op de zoekbalk klikt. Ook heb ik deze zoekbalk een aria label gegeven om het gebruiksvriendelijker te maken. 
+Vervolgens ben ik aan de slag gegaan met het ontwerpen van de zoekbalk en de filters. Voor de zoekbalk heb ik inspiratie opgedaan op verschillende websites en voorbeeldcodes bekeken. Het ontwerpen en stylen van de zoekbalk verliep vrij vlot, hoewel het plaatsen van een icoon in de zoekbalk uitdagend was. Soms werkte de zoekbalk niet meer goed als het icoon binnen de input stond, dus heb ik het icoon uiteindelijk in het formulier geplaatst met een position
+om het correct te positioneren.
+
+Ik heb online tips gezocht om de zoekbalk verder te verbeteren, zoals het toevoegen van zoeksuggesties, hoewel we op dat moment nog niet met echte data werkten. Ook heb ik de zoekbalk een aria-label gegeven om de toegankelijkheid te verbeteren.
 
 * https://pagedart.com/blog/how-to-add-a-search-bar-in-html/
 * https://webdesign.tutsplus.com/how-to-build-a-search-bar-with-javascript--cms-107227t
@@ -720,8 +723,7 @@ Als volgende onderdeel ben ik bezig geweest met de zoekbalk en de filters. Voor 
 ```
 # C. Prototypen en uitwerken
 
-Het uitwerken filters was een ingewikkeld proces. Ik wou namelijk allemaal dropdown buttons maken waarin allemaal filter keuzes in zitten.
-Als eerste wou ik ervoor zorgen dat ze allemaal konden uitklappen en dat er ook ruimte kwam tussen deze filters zodat ze elkaar niet gaan overlappen. Ik heb hulp gevraagd aan chat GPT. De eerste keren ging dat niet helemaal zoals ik gad gehoopt. De eerste keren gingen de items elkaar nog steeds overlappen. Vervolgens heeft ChatGPT zijn code aangepast en toen heb ik het werkend gekregen. Als laatste heb ik zelf nog wat styling aan deze filters toegepast. 
+Voor het ontwikkelen van de filters heb ik een complex proces doorlopen. Ik wilde dropdown-menu's maken waarin verschillende filteropties beschikbaar zijn. Het was belangrijk dat deze dropdowns goed uitklapbaar waren en dat er voldoende ruimte tussen de filters was om overlapping te voorkomen. Ik heb hierbij hulp gevraagd aan ChatGPT, maar in eerste instantie bleven de items elkaar overlappen. Na aanpassingen in de code door ChatGPT, kreeg ik het uiteindelijk werkend. Tot slot heb ik zelf nog verdere styling toegepast op deze filters.
 
 ### **Chat GPT antwoord:**
 
@@ -825,13 +827,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ***
 
-Hiervoor was er nog geen duidelijk beeld met hoe we de filters precies wouden hebben. Zo heb ik eigenlijk zelf wat toegepast. Zo wou ik gebruik maken van verschillende input velden. Zoals price ranges en het toevoegen van getallen door een plus en min knop te maken binnen een dropdown. Ik heb hiervoor verschillende video's gekeken en ChatGPT om hulp voor gevraagd. Zo had ik deze video gebruikt (https://www.youtube.com/watch?v=FShnKqPXknI) om een price range opzet te maken voor de filter price. Alles werkte mee tot we bij het JS gedeelte kwamen. Ik heb vaker de code bekeken om te zien of ik fouten had gemaakt en de video opnieuw bekeken. Niks werkte en hierdoor raakte ik erg gefrustreerd.   
+Hiervoor was er nog geen duidelijk beeld van hoe we precies wilden dat de filters eruit zouden zien. Ik besloot om zelf aan de slag te gaan. Mijn plan was om verschillende soorten invoervelden te gebruiken, zoals prijsklassen en het toevoegen van getallen door middel van plus- en minknoppen binnen een dropdown. Ik heb verschillende video's bekeken en ook ChatGPT om hulp gevraagd. Voor de prijsfilter heb ik deze video (https://www.youtube.com/watch?v=FShnKqPXknI) gebruikt als leidraad. Alles verliep vlot totdat we bij het JavaScript-gedeelte kwamen. Ondanks herhaaldelijk controleren op fouten en het opnieuw bekijken van de video, kreeg ik het niet werkend en raakte ik gefrustreerd.
 
 <img width="257" alt="Screenshot 2024-06-10 at 14 59 03" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/426cc9c3-83d3-4c83-af69-79d830895011">
 
 # D. Evalueren
 
-Wij hebben meerdere keren samen afgesproken om aan de code te werken of om feedback te vragen. Zo had ik dus gevraagd over de filters en dat ik gefrustreerd raakte door dat sommige input velden niet goed werkte en teveel tijd koste. Zo hebben Abby en Tessa gezegd dat het prima is als er alleen tekst opties komen te staan waar op je kan filteren, zoals bij amount of people dat er dan 3 opties komen met hoe groot een groep kan zijn. Hierdoor was ik opgelucht en kon ik weer verder. 
+We hebben meerdere keren samengezeten om aan de code te werken en feedback te vragen. Tijdens een van deze sessies heb ik mijn frustratie geuit over de problemen met sommige invoervelden, die veel tijd kostten en niet goed werkten. Abby en Tessa stelden voor om alleen tekstopties toe te voegen waarop gefilterd kan worden, zoals bijvoorbeeld de grootte van een groep. Dit was een opluchting voor mij en stelde me in staat om verder te gaan.
 
 <img width="1205" alt="Screenshot 2024-06-09 at 13 33 17" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/5e1bebce-4f7d-4746-991b-9fd44947c807">
 
@@ -842,19 +844,19 @@ Wij hebben meerdere keren samen afgesproken om aan de code te werken of om feedb
 
 ## **DETAIL BESCHRIJVING**
 
-Bij het onderdeel detail beschrijving gaat het om een informatie van een event. Zo wou ik een opzet maken die heel simpel is maar waar wel makkelijk API data ingezet kan worden. Ik heb op de website van stedelijk museum gekeken en die hebben een eenvoudig opzetje gebruikt om alle informatie te laten zien. Ik heb in de inspector gekeken hoe ze dit hebben aangepakt. Ze hebben gebruik gemaakt van een data tabel.
+Voor het onderdeel detailbeschrijving wilde ik een eenvoudige opzet maken die gemakkelijk API-data kon integreren. Ik heb gekeken naar de website van het Stedelijk Museum en de inspector gebruikt om te zien hoe zij informatie over een evenement presenteren. Ze maken gebruik van een datatabel, wat ik een effectieve aanpak vond.
 
 <img width="898" alt="Screenshot 2024-06-14 at 01 56 51" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/328da57c-dd85-40f5-a8ba-fa207ab3b219">
 
 # C. Prototypen en uitwerken
 
-Ik ben begonnen met een opzetje maken en heb daar dummy data ingezet om een idee te geven. Ik heb styling toegepast zodat ze naast elkaar gepositioneerd zijn en ik heb het tabel responsive gemaakt.
+Ik ben begonnen met het maken van een opzet en heb dummydata gebruikt om een idee te geven van hoe het eruit zou zien. Ik heb styling toegepast om de gegevens naast elkaar te positioneren en het tabel responsief gemaakt. Deze aanpak heb ik ook toegepast bij het programma-onderdeel.
 
 <img width="821" alt="Screenshot 2024-06-09 at 22 50 44" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/e39d79e5-7169-4c51-b56a-96198e3e5fa6">
 
-Dit heb ik zo ook toegepast bij het program onderdeel.
+Ik heb ook een knop "Toon kaart" met een icoon toegevoegd. Wanneer de gebruiker op de knop drukt, wordt de kaart weergegeven. Met behulp van de classes die ik heb gemaakt zoals 'hideMap', 'map' en 'expanded', kon ik ervoor zorgen dat de kaart verschijnt en extra ruimte wordt gecreëerd. Het weghalen van de classes zorgt ervoor dat de kaart weer verborgen wordt. 
 
-Als volgende stap heb ik ook een 'show map' button met een icoon aangemaakt en toegevoegd. De bedoeling was om een map te laten zien wanneer de gebruiker op de knop drukt. Dit heb ik kunnen fixen met hulp van ChatGPT. Met hulp van de classes die ik had aangemaakt zoals hideMap, map en expanded kon ik ervoor zorgen dat wanneer er op de button geklikt werd dat de map tevoorschijn wordt gehaald en dat er extra ruimte wordt gecreëerd. Ook kan dit weer weggehaald worden met het weghalen van de classes. 
+(hulp van ChatGPT)
 
 ```
   document.querySelector('.toggle-map').addEventListener('click', function() {
@@ -873,11 +875,12 @@ Als volgende stap heb ik ook een 'show map' button met een icoon aangemaakt en t
 
 # E. Samen ontwerpen
 
-Tijdens het werken in de lessen en op school heb ik ook hulp aangeboden aan Tessa met het helpen van het opzetten van een grid. Ik heb samen met haar problemen opgelost en haar geholpen het werkend te krijgen. Naast dat ben ik ook begonnen met het maken van de progress bars voor op de vragen pages die Tessa aan het opmaken was. 
+Tijdens lessen en op school heb ik ook Tessa geholpen bij het opzetten van een grid. We hebben samen problemen opgelost en haar geholpen om het werkend te krijgen. Daarnaast ben ik begonnen met het maken van voortgangsbalken voor de vragenpagina's die Tessa aan het ontwerpen was.
 
 <img width="1080" alt="Screenshot 2024-06-14 at 02 22 31" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/38166ab4-b830-4674-a941-728d078455da">
 
-Verder heb ik ook meegekeken hoe Tessa deze vragen pages responsive kon maken. 
+Verder heb ik ook meegekeken en Tessa geholpen om de vragenpagina's responsive te maken.
+
 
 
 ## Feedback vragen
@@ -894,13 +897,13 @@ Verder heb ik ook meegekeken hoe Tessa deze vragen pages responsive kon maken.
 
 # WEEK 8
 
-In deze week zijn wij als team hard gaan werken om ons website af te krijgen en de belangrijkste functies te laten werken. Wij vaak samen afgesproken om feedback te geven, om samen problemen op te lossen en onderdelen af te maken. 
+Deze week hebben we als team hard gewerkt om onze website af te ronden en ervoor te zorgen dat de belangrijkste functies werken. We hebben regelmatig bij elkaar gezeten om feedback te geven, problemen samen op te lossen en verschillende onderdelen af te ronden.
 
 # A. Oriënteren en begrijpen
 
 ## **FILTER PROCES**
 
-Ik wou mij graag verdiepen in het laten werken van de filters, maar er was nog vrij weinig tijd. Ik wou graag de filters laten werken zodat de gebruiker zoekresultaten kan sorteren. Ik heb wat hulp gekregen bij het opzetten van hoe je filters kan laten werken. Hij was zelf nog bezig met het ophalen van de data uit de API dus ik kon nog niks doen met echte data. Omdat de filters allemaal buttons waren en de filters geselecteerd moeten worden, moest ik daarbuiten een form maken waarin checkboxes zitten. Deze checkboxes moest ik dan classes en namen geven zodat ik ze uiteindelijk kan linken met de filter buttons. Jeffrey had het erg druk dus ik ben vervolgens hulp gaan vragen aan ChatGPT. ChatGPT gaf mij aan dat ik de buttons data attributen moest geven die dezelfde benaming hadden als de classes of ids van de checkboxes. Hierdoor kon ik ze makkelijk oproepen via de JS code. Ik moest er dus voor zorgen dat de filters te zien zijn in de URL en dat ze worden opgeslagen wanneer de gebruiker op een filter klikt. Maar dit moet je zien opslaan in de checkboxes. Ook wanneer de page refreshed moeten de filters nog steeds aan staan. 
+Ik wilde me graag verdiepen in het laten werken van de filters, maar had beperkte tijd. Het doel was om filters te laten werken zodat gebruikers zoekresultaten kunnen sorteren. Ik kreeg wat hulp bij het opzetten van hoe je filters kunt laten werken. Omdat de filters allemaal knoppen waren en deze geselecteerd moesten worden, moest ik ook een formulier maken met checkboxes. Deze checkboxes moesten klassen en namen krijgen zodat ik ze later kon koppelen aan de filterknoppen. Jeffrey had het erg druk, dus ik vroeg ChatGPT om hulp. ChatGPT gaf aan dat ik de knoppen data-attributen moest geven met dezelfde namen als de klassen of IDs van de checkboxes. Hierdoor kon ik ze gemakkelijk oproepen via de JS-code. Het was belangrijk dat de filters zichtbaar waren in de URL en dat ze werden opgeslagen wanneer een gebruiker op een filter klikte, maar deze instellingen moesten ook worden opgeslagen in de checkboxes. Ook na een pagina refresh moesten de geselecteerde filters behouden blijven.
 
 >Code: 
 ```
@@ -1179,8 +1182,7 @@ document.addEventListener('DOMContentLoaded', initializeCheckboxes);
 ```
 # C. Prototypen en uitwerken
 
-Zoals je kan zien had ik de local storage code uitgezet, want Jeffrey gaf aan dat we dat niet willen hebben. Uiteindelijk werkte het en werden de filters die ik geselecteerd had toegepast aan de checkboxes. Er ontstond wel een probleem, namelijk dat de dropdown buttons niet meer gingen uitklappen, maar wanneer je de page af en toe refreshed dan wel soms. Ik heb er samen met Jeffrey naar gekeken en ook alleen en het had waarschijnlijk te maken met dat ik elke button aria expanded=false had gegeven. Ik zag ook deze geactiveerd worden wanneer ik de filters probeerde uit te klappen. Ik raakte hier geïrriteerd van en wist niet meer hoe ik dit moest oplossen. Ik heb dit losgelaten en ben verder gegaan met andere aanpassingen. 
-
+Zoals je kunt zien, had ik de local storage code uitgeschakeld, omdat Jeffrey aangaf dat we dat niet nodig hadden. Uiteindelijk werkte het en werden de filters die ik had geselecteerd toegepast op de checkboxes. Er ontstond echter een probleem: de dropdown-knoppen gingen niet meer uitklappen, maar soms deden ze dat wel na het vernieuwen van de pagina. Ik heb hier samen met Jeffrey naar gekeken en ook alleen, en het leek te maken te hebben met het feit dat ik elke knop aria-expanded="false" had gegeven. Ik merkte op dat deze geactiveerd werden wanneer ik probeerde de filters uit te klappen. Dit frustreerde me en ik wist niet meer hoe ik dit moest oplossen. Uiteindelijk heb ik besloten om dit probleem los te laten vanwege tijdgebrek en ben ik verder gegaan met andere aanpassingen.
 
 ***
 
@@ -1188,11 +1190,13 @@ Zoals je kan zien had ik de local storage code uitgezet, want Jeffrey gaf aan da
 
 ## **DATA LATEN ZIEN OP DETAIL PAGE**
 
-Ik en Tessa zijn samen bezig geweest om de data die Jeffrey heeft opgehaald en beschikbaar heeft gemaakt door het middel van fetchen toonbaar te maken op de detail event page. Ik had al eerder aangegeven dat ik een tabel had gemaakt met dummy data erin. De bedoeling was dat wij gingen zoeken naar data die passend waren bij de categorieën. Dit deden we door specificEvent te gebruiken in de console log zodat we konden zien welke data er allemaal was. Jeffrey had mij eerst geholpen met de prijzen en de locatie met de map, want dat bleek toch een lastiger onderdeel te zijn en daar was Jeffrey ook een tijdje mee bezig. 
+Ik heb samen met Tessa gewerkt aan het presenteren van de gegevens die Jeffrey heeft opgehaald en beschikbaar heeft gesteld via fetchen, zodat deze zichtbaar worden op de detailpagina van het evenement. Zoals ik al eerder had vermeld, had ik een tabel gemaakt met dummygegevens. Ons doel was om gegevens te vinden die passen bij de verschillende categorieën. Dit deden we door specificEvent te gebruiken in de console-log om te zien welke gegevens beschikbaar waren. Jeffrey heeft me eerst geholpen met de prijzen en de locatie op de kaart, omdat dat toch een lastiger onderdeel bleek te zijn waar hij ook geruime tijd aan heeft besteed.
 
 # C. Prototypen en uitwerken
 
-Ik en Tessa zijn toen elk categorie af gegaan en daar data voor zoeken en dat op de juiste manier in de data tabel te plaatsen. Ik deed dan date & time en Tessa zocht dan naar duration. Aan de hand van ChatGPT zijn we met JS code bepaalde data gaan aanpassen die niet duidelijk werden laten zien via de client side. 
+Daarna zijn Tessa en ik elke categorie langsgegaan om daarvoor gegevens te zoeken en deze op de juiste manier in de datatabel te plaatsen. Ik heb me beziggehouden met datum en tijd, terwijl Tessa op zoek ging naar de duur. Met behulp van ChatGPT zijn we met JavaScript-code bepaalde gegevens gaan aanpassen die niet duidelijk werden weergegeven aan de clientzijde.
+
+Ik moest specifieke eigenschappen selecteren en deze koppelen aan het object specificEvent om te achterhalen welke gegevens beschikbaar waren. Bijvoorbeeld, ik gebruikte specificEvent.start.local en specificEvent.end.local om de begindatum en einddatum van het evenement te kunnen implementeren op de website.
 
 >Ons code samen: 
 
@@ -1330,8 +1334,7 @@ Uiteindelijk konden we de resultaten ook zien verschijnen:
 
 <img width="742" alt="Screenshot 2024-06-13 at 15 47 27" src="https://github.com/GekkeBoyJeff/TechGirlssss/assets/118111104/2255d8ea-304e-455f-9913-c22871ec6d4f">
 
-Hier waren we erg blij mee, omdat dit de eerste keer was dat we zoiets deden en uiteindelijk begrepen we steeds meer hoe het werkte.
-
+We waren hier erg blij mee, omdat dit onze eerste keer was dat we zoiets deden en we steeds beter begrepen hoe alles werkte.
 
 ***
 
