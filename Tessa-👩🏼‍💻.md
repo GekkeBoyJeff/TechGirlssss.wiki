@@ -236,13 +236,31 @@ Verder heb ik ook "cards" gemaakt die op verschillende plekken op de website op 
 
 Daarom heb ik de code van het inloggen/aanmelden scherm omgezet van flexbox naar grid. Met flexbox positioneerde ik de afbeelding over 50% van de section waarin hij stond, waardoor de tekst en het formulier in de overige 50% terechtkwamen. Maar, bij het schalen van het scherm overlapte de afbeelding soms de tekst en vulde de tekst niet het hele vlak. Door gebruik te maken van grid, werd de responsiviteit automatisch beter. Hier is een voorbeeld van de code...
 
+## ~ Feedbacksessie 4 ~
+
+### Hulpvragen
+* Root aanmaken voor onze login/sign up en stappenplan? Andere stijl fonts grote?
+* Plaats je een svg in een img tag?
+* standaard border dikte in de root?
+* Betere manier dan div om mn checkbox inline te krijgen met bijhorende label?
+* Als ik nu op de content van de checkbox klik wordt de checkbox ook geslecteerd: "dat is een browser instelling voor toegankelijkheid" -Danny
+
+### Feedbackvragen
+* Class met max-with aanmaken: die ervoor zorgt dat als je je scherm op computer formaat zet er ruimte aan de zijkant overblijft
+* Twijfels of p, geen h2 moet zijn?
+
+### Mijn opmerkingen
+* Niet handiger om 1x de fontfamily + weegt te doen en daarna alleen nog apart per h1 h2 etc de grote?
+* Font-weigt werkt toch niet als de font zelf al regular of bold is? Dus kan dan weg
+* Backup font’s toevoegen? 
+* Jeffrey: al een idee welke parameters gebruikt kunnen worden voor filteren via url of anders toch data zo binnenhalen? Want dan weet ik hoe dat ongeveer moet en dat is iets waar ik dan naar wil kijken ?
 
 ## Week 8
 **Pagination toegevoegd:**
 Voor de implementatie van de pagination heb ik gebruik gemaakt van de List.js library. Ik koos ervoor om deze als script in te voegen omdat dit eenvoudiger was dan via npm installeren, en het snel integreren mogelijk maakte. We hadden al een ontwerp voor pagina's zoals de profielpagina, waar meerdere evenementen in een wishlist kunnen worden opgeslagen, of de overzichtspagina met meerdere suggesties. Hoewel we geen van beide pagina's volledig hebben kunnen uitwerken, heb ik toch de pagination toegepast. Ik paste de standaardcode aan met behulp van de documentatie van List.js, waarbij ik links toevoegde voor paginering en de <ul> waarin de detailcards stonden juist benoemde, inclusief een extra container. Daarnaast heb ik de standaard CSS van de library vervangen door mijn eigen stijl, voornamelijk voor de stijl van de paginatieknoppen.
 
 **Dynamisch data detailpagina invoeren**
-Tot slot heeft Jeffrey data beschikbaar gemaakt door middel van het fetchen. Deze data heb ik gebruikt om specifieke eigenschappen van het evenement te checken, d.m.v de concole log. En eventueel wanneer nodig gekeken of er meerdere attributen nodig waren. Zoals bij het de datum was er naast het start attribuut ook nog ‘local’ nodig. En vervolg met specificEvent. Toevoegen aan de html om zodoende de inhoud dynamisch op elke detailpagina weertegeven
+Tot slot heeft Jeffrey data beschikbaar gemaakt door middel van het fetchen. Deze data heb ik gebruikt om specifieke eigenschappen van het evenement te checken, d.m.v de concole log. En eventueel wanneer nodig gekeken of er meerdere attributen nodig waren. Zoals bij het de datum was er naast het start attribuut ook nog ‘local’ nodig. En vervolg met specificEvent. Toevoegen aan de html om zodoende de inhoud dynamisch op elke detailpagina weer te geven. 
 
 Wat ik heb gedaan met de code om tot de "duration" te komen, is het berekenen van de tijdsduur tussen het begin en eind van het evenement. Dit heb ik gedaan door eerst de start- en eindtijd van het evenement op te halen uit de ontvangen data. Vervolgens heb ik het verschil in milliseconden berekend tussen deze twee tijdstippen. Daarna heb ik dit verschil omgezet naar minuten en vervolgens naar uren en minuten zodat het weergegeven kon worden als "uren en minuten" in de HTML van de pagina.
 
